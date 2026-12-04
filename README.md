@@ -24,7 +24,7 @@ Requires Node.js. There are no dependencies to install.
 | → / Enter | Next card |
 | S | Play Mandarin audio |
 
-**Source:** [Mandarin Zest TOCFL vocabulary lists](https://www.mandarinzest.com/tocfl-vocab-lists-pdf/), parsed from the PDFs.
+**Source:** [Mandarin Zest TOCFL vocabulary lists](https://www.mandarinzest.com/tocfl-vocab-lists-pdf/)
 
 ## Known issues
 - A few definitions are wrong in the source lists themselves, for example 處 chǔ "MW for places". They are kept as published.
