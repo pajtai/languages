@@ -242,7 +242,7 @@
     }
 
     try {
-      const res = await fetch('/tocfl-dictionary.csv');
+      const res = await fetch('tocfl-dictionary.csv');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const rows = parseCSV(await res.text());
       const header = rows.shift();

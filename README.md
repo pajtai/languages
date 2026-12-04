@@ -24,17 +24,6 @@ Requires Node.js. There are no dependencies to install.
 | → / Enter | Next card |
 | S | Play Mandarin audio |
 
-## Files
-
-| Path | Purpose |
-|---|---|
-| `server.js` | Minimal static server for `public/` and the CSV |
-| `public/index.html` | Page markup and the pinyin guide |
-| `public/app.js` | CSV parsing, deck logic, card rendering, speech |
-| `public/style.css` | Styles, including the CSS 3D card flip |
-| `tocfl-dictionary.csv` | Word list used by the app |
-| `tocfl-dictionary.md` | The same list as Markdown tables, ordered by level, for reading |
-
 **Source:** [Mandarin Zest TOCFL vocabulary lists](https://www.mandarinzest.com/tocfl-vocab-lists-pdf/), parsed from the PDFs.
 
 ## Known issues
