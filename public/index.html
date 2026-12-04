@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOCFL Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>TOCFL Flashcards</h1>
+
+    <section class="settings">
+      <fieldset id="languages">
+        <legend>Show on front</legend>
+        <label><input type="checkbox" value="english" checked> English</label>
+        <label><input type="checkbox" value="mandarin" checked> Mandarin</label>
+      </fieldset>
+      <fieldset id="levels">
+        <legend>Levels</legend>
+      </fieldset>
+      <fieldset id="audio">
+        <legend>Audio</legend>
+        <label><input type="checkbox" id="autoplay"> Auto-play Mandarin when it is shown</label>
+        <p id="voice-info" class="voice-info"></p>
+      </fieldset>
+    </section>
+
+    <p id="status" class="status">Loading words…</p>
+
+    <div id="card" class="card" role="button" tabindex="0" aria-live="polite" aria-disabled="true">
+      <div class="card-inner">
+        <div class="face front"></div>
+        <div class="face back"></div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="next" type="button" disabled>Next card →</button>
+    </div>
+    <p class="hint">Click the card (or press Space) to flip. Press → or Enter for the next card. Press S or 🔊 to hear the Mandarin.</p>
+    <p class="hint">Answers include <button type="button" id="pinyin-link" class="link">pinyin</button>, the spelling of the Mandarin pronunciation in Latin letters with tone marks.</p>
+  </main>
+
+  <dialog id="pinyin-guide" class="guide" aria-labelledby="guide-title">
+    <div class="guide-head">
+      <h2 id="guide-title">How to read pinyin</h2>
+      <button type="button" class="guide-close" aria-label="Close">✕</button>
+    </div>
+
+    <p>Each Mandarin syllable has three parts: an <strong>initial</strong> (the starting consonant), a <strong>final</strong> (the vowel sound, sometimes ending in <i>n</i> or <i>ng</i>) and a <strong>tone</strong> (the pitch pattern). In <b>mǎ</b>, the initial is <i>m</i>, the final is <i>a</i>, and the mark ˇ is the 3rd tone. Many letters do not sound the way they do in English, so the tables below matter.</p>
+
+    <h3>Tones</h3>
+    <p>The tone changes the meaning: these five syllables are different words. Press 🔊 to hear each one.</p>
+    <table class="tones">
+      <thead><tr><th>Tone</th><th>Mark</th><th>How it sounds</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>1st</td><td>ā</td><td>High and level, held steady, as if singing one note.</td><td>媽 mā (mother) <button type="button" class="say" data-speak="媽">🔊</button></td></tr>
+        <tr><td>2nd</td><td>á</td><td>Rises from middle to high, like asking "What?"</td><td>麻 má (hemp) <button type="button" class="say" data-speak="麻">🔊</button></td></tr>
+        <tr><td>3rd</td><td>ǎ</td><td>Low. Said alone it dips and comes back up; inside a phrase it usually just stays low.</td><td>馬 mǎ (horse) <button type="button" class="say" data-speak="馬">🔊</button></td></tr>
+        <tr><td>4th</td><td>à</td><td>Falls sharply from high to low, like a firm "No!"</td><td>罵 mà (to scold) <button type="button" class="say" data-speak="罵">🔊</button></td></tr>
+        <tr><td>Neutral</td><td>ma</td><td>No mark: short and light, pitched off the syllable before it.</td><td>好嗎 hǎo ma (OK?) <button type="button" class="say" data-speak="好嗎">🔊</button></td></tr>
+      </tbody>
+    </table>
+    <p class="note">The mark sits on the vowel: on <i>a</i> or <i>e</i> if there is one, on the <i>o</i> in <i>ou</i>, and otherwise on the last vowel (<i>guó</i>, <i>duì</i>, <i>liù</i>).</p>
+
+    <h4>Tone changes in speech</h4>
+    <p>Words are listed with their dictionary tones, but a few change when spoken:</p>
+    <ul>
+      <li><b>Two 3rd tones in a row:</b> the first becomes a 2nd tone. 你好 nǐ hǎo is said <i>ní hǎo</i>. <button type="button" class="say" data-speak="你好">🔊</button></li>
+      <li><b>不 bù</b> becomes <i>bú</i> before a 4th tone: 不是 <i>bú shì</i>. <button type="button" class="say" data-speak="不是">🔊</button></li>
+      <li><b>一 yī</b> becomes <i>yí</i> before a 4th tone (一個 <i>yí ge</i>) and <i>yì</i> before other tones (一天 <i>yì tiān</i>). It stays <i>yī</i> when counting or at the end of a word. <button type="button" class="say" data-speak="一個">🔊</button> <button type="button" class="say" data-speak="一天">🔊</button></li>
+    </ul>
+
+    <h3>Initials (consonants)</h3>
+    <table>
+      <thead><tr><th>Pinyin</th><th>Sounds like</th></tr></thead>
+      <tbody>
+        <tr><td>b, d, g</td><td>No puff of air: like the <i>p, t, k</i> in "s<u>p</u>y, s<u>t</u>y, s<u>k</u>y". Halfway between English b/p, d/t, g/k.</td></tr>
+        <tr><td>p, t, k</td><td>A strong puff of air: like "<u>p</u>ie, <u>t</u>ie, <u>k</u>ite".</td></tr>
+        <tr><td>m, f, n, l</td><td>As in English.</td></tr>
+        <tr><td>h</td><td>Rougher than English <i>h</i>, closer to the <i>ch</i> in Scottish "lo<u>ch</u>".</td></tr>
+        <tr><td>j</td><td>Like "<u>j</u>eep", with the tongue tip down behind the lower teeth.</td></tr>
+        <tr><td>q</td><td>Like "<u>ch</u>eese", with a puff of air. Never "kw".</td></tr>
+        <tr><td>x</td><td>Like "<u>sh</u>eep" with the tongue flat and forward, between <i>s</i> and <i>sh</i>.</td></tr>
+        <tr><td>zh</td><td>Like "<u>j</u>ug" with the tongue tip curled back.</td></tr>
+        <tr><td>ch</td><td>Like "<u>ch</u>urch" with the tongue curled back, plus a puff of air.</td></tr>
+        <tr><td>sh</td><td>Like "<u>sh</u>irt" with the tongue curled back.</td></tr>
+        <tr><td>r</td><td>Between the <i>r</i> in "<u>r</u>un" and the <i>s</i> in "plea<u>s</u>ure", tongue curled back.</td></tr>
+        <tr><td>z</td><td>Like the <i>ds</i> in "ki<u>ds</u>".</td></tr>
+        <tr><td>c</td><td>Like the <i>ts</i> in "ca<u>ts</u>", with a puff of air.</td></tr>
+        <tr><td>s</td><td>Like "<u>s</u>un".</td></tr>
+        <tr><td>y, w</td><td>Like English <i>y</i> and <i>w</i>.</td></tr>
+      </tbody>
+    </table>
+    <p class="note">In Taiwan, where TOCFL is set, <i>zh, ch, sh</i> are often said with little curl, close to <i>z, c, s</i>.</p>
+
+    <h3>Finals (vowel sounds)</h3>
+    <table>
+      <thead><tr><th>Pinyin</th><th>Sounds like</th></tr></thead>
+      <tbody>
+        <tr><td>a</td><td>"f<u>a</u>ther"</td></tr>
+        <tr><td>o</td><td>"w<u>o</u>re", a short "wo" (bo, po, mo, fo).</td></tr>
+        <tr><td>e</td><td>A "uh" from the back of the throat, as in "d<u>uh</u>".</td></tr>
+        <tr><td>i</td><td>"s<u>ee</u>". <b>Exceptions:</b> after <i>z, c, s</i> it is a buzzing continuation of the consonant (<i>zi</i> ≈ "dzz"); after <i>zh, ch, sh, r</i> it sounds like a short "r" (<i>shi</i> ≈ "shrr").</td></tr>
+        <tr><td>u</td><td>"f<u>oo</u>d". <b>Exception:</b> after <i>j, q, x, y</i> it is <i>ü</i> (see below).</td></tr>
+        <tr><td>ü</td><td>Say "ee" with your lips rounded for "oo", as in French <i>tu</i> or German <i>über</i>. Written <i>ü</i> only after <i>n</i> and <i>l</i> (nǚ, lǜ), and <i>u</i> after <i>j, q, x, y</i> (jù, qù, xué, yú).</td></tr>
+        <tr><td>ai</td><td>"<u>eye</u>"</td></tr>
+        <tr><td>ei</td><td>"s<u>ay</u>"</td></tr>
+        <tr><td>ao</td><td>"c<u>ow</u>"</td></tr>
+        <tr><td>ou</td><td>"g<u>o</u>"</td></tr>
+        <tr><td>an / en</td><td>"<u>ahn</u>" / "tak<u>en</u>"</td></tr>
+        <tr><td>ang / eng</td><td>"<u>ahng</u>" / "s<u>ung</u>"</td></tr>
+        <tr><td>ong</td><td>"<u>oong</u>", <i>oo</i> + <i>ng</i></td></tr>
+        <tr><td>er</td><td>American "<u>are</u>"; also the <i>-r</i> ending on words like 一點兒 yīdiǎnr.</td></tr>
+        <tr><td>in / ing</td><td>"<u>een</u>" / "s<u>ing</u>"</td></tr>
+        <tr><td>ia / ie</td><td>"<u>yah</u>" / "<u>ye</u>s"</td></tr>
+        <tr><td>ian</td><td>"<u>yen</u>", not "yahn"</td></tr>
+        <tr><td>iao / iu</td><td>"<u>yow</u>" (meow) / "<u>yo</u>"</td></tr>
+        <tr><td>iang / iong</td><td>"<u>yahng</u>" / "<u>yoong</u>"</td></tr>
+        <tr><td>ua / uo</td><td>"<u>wah</u>" / "<u>wo</u>re"</td></tr>
+        <tr><td>uai / ui</td><td>"<u>why</u>" / "<u>way</u>"</td></tr>
+        <tr><td>uan / un</td><td>"<u>wahn</u>" / "<u>won</u>". After <i>j, q, x, y</i> these are ü sounds: <i>yuan</i> ≈ "ywen", <i>jun</i> ≈ "jün".</td></tr>
+        <tr><td>ue</td><td>Only after <i>j, q, x, y, n, l</i>: ü + "eh", as in xué.</td></tr>
+      </tbody>
+    </table>
+    <p class="note">The English sounds above are approximations. Use 🔊 on the cards to hear real examples.</p>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+(() => {
+  const LEVELS = ['Novice 1', 'Novice 2', 'Level 1', 'Level 2', 'Level 3', 'Level 4'];
+  const STORAGE_KEY = 'tocfl-flashcards-settings';
+
+  const card = document.getElementById('card');
+  const front = card.querySelector('.front');
+  const back = card.querySelector('.back');
+  const nextBtn = document.getElementById('next');
+  const statusEl = document.getElementById('status');
+  const languagesEl = document.getElementById('languages');
+  const levelsEl = document.getElementById('levels');
+  const autoplayEl = document.getElementById('autoplay');
+  const voiceInfoEl = document.getElementById('voice-info');
+  const speech = 'speechSynthesis' in window ? window.speechSynthesis : null;
+
+  let words = [];
+  let deck = [];
+  let deckSize = 0;
+  let current = null;
+  let currentPrompt = null;
+  let voice = null;
+
+  // Parses CSV with quoted fields ("a, b" and "" escapes).
+  function parseCSV(text) {
+    const rows = [];
+    let row = [];
+    let field = '';
+    let inQuotes = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (inQuotes) {
+        if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
+        else if (c === '"') inQuotes = false;
+        else field += c;
+      } else if (c === '"') inQuotes = true;
+      else if (c === ',') { row.push(field); field = ''; }
+      else if (c === '\n' || c === '\r') {
+        if (c === '\r' && text[i + 1] === '\n') i++;
+        row.push(field); field = '';
+        if (row.length > 1 || row[0] !== '') rows.push(row);
+        row = [];
+      } else field += c;
+    }
+    if (field !== '' || row.length) { row.push(field); rows.push(row); }
+    return rows;
+  }
+
+  function loadSettings() {
+    try {
+      const s = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      if (s && s.languages && s.languages.length && s.levels && s.levels.length) return s;
+    } catch (e) { /* ignore bad saved settings */ }
+    return { languages: ['english', 'mandarin'], levels: ['Novice 1'], autoplay: false };
+  }
+
+  function checkedValues(container) {
+    return [...container.querySelectorAll('input:checked')].map((i) => i.value);
+  }
+
+  function saveSettings() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      languages: checkedValues(languagesEl),
+      levels: checkedValues(levelsEl),
+      autoplay: autoplayEl.checked,
+    }));
+  }
+
+  function shuffle(arr) {
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  // Builds a shuffled deck so no card repeats until every selected word has been shown.
+  function buildDeck() {
+    const levels = new Set(checkedValues(levelsEl));
+    deck = shuffle(words.filter((w) => levels.has(w.level)));
+    deckSize = deck.length;
+  }
+
+  function el(cls, text) {
+    const span = document.createElement('span');
+    span.className = cls;
+    span.textContent = text;
+    return span;
+  }
+
+  // Prefers a Taiwan Mandarin voice (matches TOCFL), then any other Mandarin voice.
+  function pickVoice() {
+    if (!speech) return;
+    const voices = speech.getVoices();
+    const lang = (v) => v.lang.replace('_', '-').toLowerCase();
+    voice = voices.find((v) => lang(v) === 'zh-tw')
+      || voices.find((v) => lang(v) === 'zh-cn')
+      || voices.find((v) => lang(v).startsWith('zh') && !lang(v).includes('hk'))
+      || null;
+    if (voice) voiceInfoEl.textContent = `Voice: ${voice.name} (${voice.lang})`;
+    else if (voices.length) voiceInfoEl.textContent = 'No Mandarin voice found on this device; the browser will try its default.';
+  }
+
+  // Speaks the first listed form, with optional parts included: 小孩(子) -> 小孩子.
+  function speak(word) {
+    if (!word) return;
+    speakText(word.traditional.split(' / ')[0].replace(/[()（）]/g, ''));
+  }
+
+  function speakText(text) {
+    if (!speech || !text) return;
+    speech.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = voice ? voice.lang : 'zh-TW';
+    if (voice) u.voice = voice;
+    u.rate = 0.8;
+    speech.speak(u);
+  }
+
+  function speakButton() {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'speak';
+    btn.textContent = '🔊';
+    btn.title = 'Play Mandarin audio (S)';
+    btn.setAttribute('aria-label', 'Play Mandarin audio');
+    btn.hidden = !speech;
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      speak(current);
+    });
+    return btn;
+  }
+
+  function renderFace(face, word, side, label) {
+    face.replaceChildren(el('meta', word.level), el('label', label));
+    if (side === 'english') {
+      face.append(el('en', word.english), speakButton());
+    } else if (side === 'mandarin') {
+      face.append(el('zh', word.traditional), speakButton());
+    } else {
+      // Answer side for an English prompt: characters plus pinyin.
+      face.append(el('zh', word.traditional), el('pinyin', word.pinyin), speakButton());
+    }
+  }
+
+  function showNext() {
+    if (!deck.length) buildDeck();
+    if (!deck.length) return;
+    current = deck.pop();
+
+    const languages = checkedValues(languagesEl);
+    const prompt = languages[Math.floor(Math.random() * languages.length)];
+    currentPrompt = prompt;
+    if (speech) speech.cancel();
+
+    // Reset to the front without animating, so the new answer is never glimpsed.
+    const inner = card.querySelector('.card-inner');
+    inner.style.transition = 'none';
+    card.classList.remove('flipped');
+    void inner.offsetWidth;
+    inner.style.transition = '';
+
+    if (prompt === 'english') {
+      renderFace(front, current, 'english', 'English');
+      renderFace(back, current, 'answer', 'Mandarin');
+    } else {
+      renderFace(front, current, 'mandarin', 'Mandarin');
+      back.replaceChildren(el('meta', current.level), el('label', 'English'),
+        el('pinyin', current.pinyin), el('en', current.english), speakButton());
+    }
+
+    const seen = deckSize - deck.length;
+    statusEl.textContent = `Card ${seen} of ${deckSize} in this round`;
+    if (prompt === 'mandarin' && autoplayEl.checked) speak(current);
+  }
+
+  function flip() {
+    if (!current) return;
+    const flipped = card.classList.toggle('flipped');
+    // With an English prompt the Mandarin is on the back, so play it on reveal.
+    if (flipped && currentPrompt === 'english' && autoplayEl.checked) speak(current);
+  }
+
+  // Keeps at least one box checked in a group; returns false if the change was undone.
+  function enforceOne(container, input) {
+    if (!container.querySelector('input:checked')) {
+      input.checked = true;
+      return false;
+    }
+    return true;
+  }
+
+  function buildLevelCheckboxes(settings) {
+    for (const level of LEVELS) {
+      const count = words.filter((w) => w.level === level).length;
+      const label = document.createElement('label');
+      const input = document.createElement('input');
+      input.type = 'checkbox';
+      input.value = level;
+      input.checked = settings.levels.includes(level);
+      label.append(input, ` ${level} `, el('count', `(${count})`));
+      levelsEl.append(label);
+    }
+  }
+
+  const guide = document.getElementById('pinyin-guide');
+
+  function setupGuide() {
+    document.getElementById('pinyin-link').addEventListener('click', () => {
+      guide.showModal();
+      guide.scrollTop = 0;
+    });
+    guide.querySelector('.guide-close').addEventListener('click', () => guide.close());
+    // Backdrop clicks target the dialog itself, but so do clicks on its padding,
+    // so close only when the click is outside the dialog's box.
+    guide.addEventListener('click', (e) => {
+      if (e.target === guide) {
+        const r = guide.getBoundingClientRect();
+        const outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        if (outside) guide.close();
+        return;
+      }
+      const say = e.target.closest('[data-speak]');
+      if (say) speakText(say.dataset.speak);
+    });
+    if (!speech) guide.querySelectorAll('.say').forEach((b) => { b.hidden = true; });
+  }
+
+  async function init() {
+    const settings = loadSettings();
+    for (const input of languagesEl.querySelectorAll('input')) {
+      input.checked = settings.languages.includes(input.value);
+    }
+    autoplayEl.checked = !!settings.autoplay;
+    autoplayEl.addEventListener('change', saveSettings);
+    if (speech) {
+      pickVoice();
+      speech.addEventListener('voiceschanged', pickVoice);
+    } else {
+      autoplayEl.disabled = true;
+      voiceInfoEl.textContent = 'This browser does not support speech playback.';
+    }
+
+    try {
+      const res = await fetch('/tocfl-dictionary.csv');
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const rows = parseCSV(await res.text());
+      const header = rows.shift();
+      const idx = (name) => header.indexOf(name);
+      words = rows.map((r) => ({
+        english: r[idx('English')],
+        pinyin: r[idx('Pinyin')],
+        traditional: r[idx('Traditional')],
+        level: r[idx('Level')],
+      }));
+    } catch (err) {
+      statusEl.textContent = `Could not load the word list (${err.message}).`;
+      return;
+    }
+
+    buildLevelCheckboxes(settings);
+
+    languagesEl.addEventListener('change', (e) => {
+      if (!enforceOne(languagesEl, e.target)) {
+        statusEl.textContent = 'At least one language must stay checked.';
+        return;
+      }
+      saveSettings();
+      showNext();
+    });
+
+    levelsEl.addEventListener('change', (e) => {
+      if (!enforceOne(levelsEl, e.target)) {
+        statusEl.textContent = 'At least one level must stay checked.';
+        return;
+      }
+      saveSettings();
+      buildDeck();
+      showNext();
+    });
+
+    card.addEventListener('click', flip);
+    setupGuide();
+    nextBtn.addEventListener('click', showNext);
+    document.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'INPUT' || guide.open) return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === ' ') { e.preventDefault(); flip(); }
+      else if (e.key === 's' || e.key === 'S') { e.preventDefault(); speak(current); }
+      else if (e.key === 'ArrowRight' || e.key === 'Enter') { e.preventDefault(); showNext(); }
+    });
+
+    card.setAttribute('aria-disabled', 'false');
+    nextBtn.disabled = false;
+    buildDeck();
+    showNext();
+  }
+
+  init();
+})();

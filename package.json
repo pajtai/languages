@@ -1,0 +1,9 @@
+{
+  "name": "tocfl-flashcards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flashcard quiz for TOCFL vocabulary (Novice 1 to Level 4)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
