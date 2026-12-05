@@ -1,0 +1,420 @@
+(() => {
+  const STORAGE_KEY = 'hungarian-flashcards-settings';
+  const PROGRESS_KEY = 'hungarian-flashcards-progress';
+
+  const card = document.getElementById('card');
+  const front = card.querySelector('.front');
+  const back = card.querySelector('.back');
+  const nextBtn = document.getElementById('next');
+  const resetBtn = document.getElementById('reset');
+  const statusEl = document.getElementById('status');
+  const languagesEl = document.getElementById('languages');
+  const listsEl = document.getElementById('lists');
+  const autoplayEl = document.getElementById('autoplay');
+  const voiceInfoEl = document.getElementById('voice-info');
+  const speech = 'speechSynthesis' in window ? window.speechSynthesis : null;
+
+  let words = [];
+  let lists = [];
+  let deck = [];
+  let deckSize = 0;
+  let current = null;
+  let currentPrompt = null;
+  let voice = null;
+
+  // Parses CSV with quoted fields ("a, b" and "" escapes).
+  function parseCSV(text) {
+    const rows = [];
+    let row = [];
+    let field = '';
+    let inQuotes = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (inQuotes) {
+        if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
+        else if (c === '"') inQuotes = false;
+        else field += c;
+      } else if (c === '"') inQuotes = true;
+      else if (c === ',') { row.push(field); field = ''; }
+      else if (c === '\n' || c === '\r') {
+        if (c === '\r' && text[i + 1] === '\n') i++;
+        row.push(field); field = '';
+        if (row.length > 1 || row[0] !== '') rows.push(row);
+        row = [];
+      } else field += c;
+    }
+    if (field !== '' || row.length) { row.push(field); rows.push(row); }
+    return rows;
+  }
+
+  // Lists are saved by number ("1" to "14"). With no saved settings every list is selected.
+  function loadSettings() {
+    try {
+      const s = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      if (s && s.languages && s.languages.length && s.lists && s.lists.length) return s;
+    } catch (e) { /* ignore bad saved settings */ }
+    return { languages: ['english', 'hungarian'], lists: null, autoplay: false };
+  }
+
+  function checkedValues(container) {
+    return [...container.querySelectorAll('input:checked')].map((i) => i.value);
+  }
+
+  function saveSettings() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      languages: checkedValues(languagesEl),
+      lists: checkedValues(listsEl),
+      autoplay: autoplayEl.checked,
+    }));
+  }
+
+  function shuffle(arr) {
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  // Builds a shuffled deck so no card repeats until every selected word has been shown.
+  // Some words are in several lists (e.g. the animals in Zoo); each English-Hungarian
+  // pair goes in the deck only once.
+  function buildDeck() {
+    const selected = new Set(checkedValues(listsEl));
+    const seen = new Set();
+    const picked = [];
+    for (const w of words) {
+      if (!selected.has(w.list)) continue;
+      const key = `${w.english}\u0000${w.hungarian}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      picked.push(w);
+    }
+    deck = shuffle(picked);
+    deckSize = deck.length;
+  }
+
+  // Progress is stored per list combination, so switching lists and back resumes the round.
+  function comboKey() {
+    return checkedValues(listsEl).join(',');
+  }
+
+  function readProgress() {
+    try {
+      return JSON.parse(localStorage.getItem(PROGRESS_KEY)) || {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function saveProgress() {
+    if (!current) return;
+    const all = readProgress();
+    all[comboKey()] = {
+      size: deckSize,
+      remaining: deck.map((w) => w.id),
+      current: current.id,
+      prompt: currentPrompt,
+    };
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+  }
+
+  function clearProgress() {
+    const all = readProgress();
+    delete all[comboKey()];
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+  }
+
+  // Restores the saved round for the selected lists; returns false if there is none
+  // or it no longer matches the word list (e.g. the CSV was edited).
+  function restoreProgress() {
+    const saved = readProgress()[comboKey()];
+    if (!saved || !Array.isArray(saved.remaining)) return false;
+    const byId = new Map(words.map((w) => [w.id, w]));
+    const remaining = saved.remaining.map((id) => byId.get(id));
+    const cur = byId.get(saved.current);
+    if (!cur || remaining.some((w) => !w) || remaining.length >= saved.size) return false;
+    deck = remaining;
+    deckSize = saved.size;
+    current = cur;
+    const languages = checkedValues(languagesEl);
+    renderCard(languages.includes(saved.prompt) ? saved.prompt : pickPrompt());
+    return true;
+  }
+
+  // Shows the saved round if there is one, otherwise starts a new one.
+  function startOrResume() {
+    if (!restoreProgress()) {
+      buildDeck();
+      showNext();
+    }
+  }
+
+  function el(cls, text) {
+    const span = document.createElement('span');
+    span.className = cls;
+    span.textContent = text;
+    return span;
+  }
+
+  // Prefers a Hungarian voice (e.g. Tünde on macOS).
+  function pickVoice() {
+    if (!speech) return;
+    const voices = speech.getVoices();
+    const lang = (v) => v.lang.replace('_', '-').toLowerCase();
+    voice = voices.find((v) => lang(v) === 'hu-hu')
+      || voices.find((v) => lang(v).startsWith('hu'))
+      || null;
+    if (voice) voiceInfoEl.textContent = `Voice: ${voice.name} (${voice.lang})`;
+    else if (voices.length) voiceInfoEl.textContent = 'No Hungarian voice found on this device; the browser will try its default.';
+  }
+
+  // Makes an entry speakable: drops notes in parentheses and reads both
+  // alternatives of a pair ("a / b" -> "a, b").
+  function speechText(hungarian) {
+    return hungarian
+      .replace(/\([^)]*\)/g, ' ')
+      .replace(/\s*\/\s*/g, ', ')
+      .replace(/\s+/g, ' ')
+      .replace(/^[\s,]+|[\s,]+$/g, '');
+  }
+
+  function speak(word) {
+    if (!word) return;
+    speakText(speechText(word.hungarian));
+  }
+
+  function speakText(text) {
+    if (!speech || !text) return;
+    speech.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = voice ? voice.lang : 'hu-HU';
+    if (voice) u.voice = voice;
+    u.rate = 0.85;
+    speech.speak(u);
+  }
+
+  function speakButton() {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'speak';
+    btn.textContent = '🔊';
+    btn.title = 'Play Hungarian audio (S)';
+    btn.setAttribute('aria-label', 'Play Hungarian audio');
+    btn.hidden = !speech;
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      speak(current);
+    });
+    return btn;
+  }
+
+  function hungarian(word) {
+    const span = el('hu', word.hungarian);
+    span.lang = 'hu';
+    return span;
+  }
+
+  // The list's topic, plus the list name when the topic is only part of it
+  // ("Seasons" is in "Numbers, Seasons, Days, Months").
+  function meta(word) {
+    return word.topic === word.listName ? word.listName : `${word.listName} · ${word.topic}`;
+  }
+
+  function renderFace(face, word, side, label) {
+    face.replaceChildren(el('meta', meta(word)), el('label', label));
+    if (side === 'english') {
+      face.append(el('en', word.english), speakButton());
+    } else if (side === 'hungarian') {
+      face.append(hungarian(word), speakButton());
+    } else if (side === 'hungarian-answer') {
+      face.append(hungarian(word), el('type', word.type), speakButton());
+    } else {
+      face.append(el('en', word.english), el('type', word.type), speakButton());
+    }
+  }
+
+  function pickPrompt() {
+    const languages = checkedValues(languagesEl);
+    return languages[Math.floor(Math.random() * languages.length)];
+  }
+
+  function showNext() {
+    if (!deck.length) buildDeck();
+    if (!deck.length) return;
+    current = deck.pop();
+    renderCard(pickPrompt());
+    saveProgress();
+  }
+
+  function renderCard(prompt) {
+    currentPrompt = prompt;
+    if (speech) speech.cancel();
+
+    // Reset to the front without animating, so the new answer is never glimpsed.
+    const inner = card.querySelector('.card-inner');
+    inner.style.transition = 'none';
+    card.classList.remove('flipped');
+    void inner.offsetWidth;
+    inner.style.transition = '';
+
+    if (prompt === 'english') {
+      renderFace(front, current, 'english', 'English');
+      renderFace(back, current, 'hungarian-answer', 'Hungarian');
+    } else {
+      renderFace(front, current, 'hungarian', 'Hungarian');
+      renderFace(back, current, 'english-answer', 'English');
+    }
+
+    const seen = deckSize - deck.length;
+    statusEl.textContent = `Card ${seen} of ${deckSize} in this round`;
+    if (prompt === 'hungarian' && autoplayEl.checked) speak(current);
+  }
+
+  function flip() {
+    if (!current) return;
+    const flipped = card.classList.toggle('flipped');
+    // With an English prompt the Hungarian is on the back, so play it on reveal.
+    if (flipped && currentPrompt === 'english' && autoplayEl.checked) speak(current);
+  }
+
+  // Keeps at least one box checked in a group; returns false if the change was undone.
+  function enforceOne(container, input) {
+    if (!container.querySelector('input:checked')) {
+      input.checked = true;
+      return false;
+    }
+    return true;
+  }
+
+  function buildListCheckboxes(settings) {
+    const actions = listsEl.querySelector('.list-actions');
+    for (const list of lists) {
+      const count = words.filter((w) => w.list === list.num).length;
+      const label = document.createElement('label');
+      const input = document.createElement('input');
+      input.type = 'checkbox';
+      input.value = list.num;
+      input.checked = !settings.lists || settings.lists.includes(list.num);
+      label.append(input, ` ${list.name} `, el('count', `(${count})`));
+      listsEl.insertBefore(label, actions);
+    }
+    if (!listsEl.querySelector('input:checked')) listsEl.querySelector('input').checked = true;
+  }
+
+  const guide = document.getElementById('pron-guide');
+
+  function setupGuide() {
+    document.getElementById('guide-link').addEventListener('click', () => {
+      guide.showModal();
+      guide.scrollTop = 0;
+    });
+    guide.querySelector('.guide-close').addEventListener('click', () => guide.close());
+    // Backdrop clicks target the dialog itself, but so do clicks on its padding,
+    // so close only when the click is outside the dialog's box.
+    guide.addEventListener('click', (e) => {
+      if (e.target === guide) {
+        const r = guide.getBoundingClientRect();
+        const outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        if (outside) guide.close();
+        return;
+      }
+      const say = e.target.closest('[data-speak]');
+      if (say) speakText(say.dataset.speak);
+    });
+    if (!speech) guide.querySelectorAll('.say').forEach((b) => { b.hidden = true; });
+  }
+
+  async function init() {
+    const settings = loadSettings();
+    for (const input of languagesEl.querySelectorAll('input')) {
+      input.checked = settings.languages.includes(input.value);
+    }
+    autoplayEl.checked = !!settings.autoplay;
+    autoplayEl.addEventListener('change', saveSettings);
+    if (speech) {
+      pickVoice();
+      speech.addEventListener('voiceschanged', pickVoice);
+    } else {
+      autoplayEl.disabled = true;
+      voiceInfoEl.textContent = 'This browser does not support speech playback.';
+    }
+
+    try {
+      const res = await fetch('hungarian-dictionary.csv');
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const rows = parseCSV(await res.text());
+      const header = rows.shift();
+      const idx = (name) => header.indexOf(name);
+      words = rows.map((r) => ({
+        english: r[idx('English')],
+        hungarian: r[idx('Hungarian')],
+        listName: r[idx('Category')],
+        list: r[idx('Category Order')],
+        topic: r[idx('Topic')],
+        type: r[idx('Word Type')],
+        listNum: r[idx('List #')],
+      }));
+      // Stable id for saved progress: list number plus position in that list.
+      words.forEach((w, i) => { w.id = w.listNum ? `${w.list}#${w.listNum}` : `#${i}`; });
+      const byNum = new Map();
+      for (const w of words) if (!byNum.has(w.list)) byNum.set(w.list, w.listName);
+      lists = [...byNum].map(([num, name]) => ({ num, name })).sort((a, b) => a.num - b.num);
+    } catch (err) {
+      statusEl.textContent = `Could not load the word list (${err.message}).`;
+      return;
+    }
+
+    buildListCheckboxes(settings);
+
+    languagesEl.addEventListener('change', (e) => {
+      if (!enforceOne(languagesEl, e.target)) {
+        statusEl.textContent = 'At least one language must stay checked.';
+        return;
+      }
+      saveSettings();
+      // Re-draw the current card with the new language choice rather than skipping it.
+      renderCard(pickPrompt());
+      saveProgress();
+    });
+
+    listsEl.addEventListener('change', (e) => {
+      if (!enforceOne(listsEl, e.target)) {
+        statusEl.textContent = 'At least one list must stay checked.';
+        return;
+      }
+      saveSettings();
+      startOrResume();
+    });
+
+    document.getElementById('all-lists').addEventListener('click', () => {
+      listsEl.querySelectorAll('input').forEach((i) => { i.checked = true; });
+      saveSettings();
+      startOrResume();
+    });
+
+    card.addEventListener('click', flip);
+    setupGuide();
+    nextBtn.addEventListener('click', showNext);
+    resetBtn.addEventListener('click', () => {
+      if (!window.confirm('Reset progress and start a new shuffled round for the selected lists?')) return;
+      clearProgress();
+      buildDeck();
+      showNext();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'INPUT' || guide.open) return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === ' ') { e.preventDefault(); flip(); }
+      else if (e.key === 's' || e.key === 'S') { e.preventDefault(); speak(current); }
+      else if (e.key === 'ArrowRight' || e.key === 'Enter') { e.preventDefault(); showNext(); }
+    });
+
+    card.setAttribute('aria-disabled', 'false');
+    nextBtn.disabled = false;
+    resetBtn.disabled = false;
+    startOrResume();
+  }
+
+  init();
+})();

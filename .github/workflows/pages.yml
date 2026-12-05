@@ -25,10 +25,10 @@ jobs:
       - uses: actions/checkout@v4
 
       # Each app is static: its public/ files plus its word list CSV.
-      # Published as /mandarin/, /french/ and /spanish/, with a landing page at the root.
+      # Published as /mandarin/, /french/, /spanish/ and /hungarian/, with a landing page at the root.
       - name: Assemble site
         run: |
-          mkdir -p _site/mandarin _site/french _site/spanish
+          mkdir -p _site/mandarin _site/french _site/spanish _site/hungarian
           cp index.html _site/
           cp -R mandarin/public/. _site/mandarin/
           cp mandarin/tocfl-dictionary.csv _site/mandarin/
@@ -36,6 +36,8 @@ jobs:
           cp french/cefr-dictionary.csv _site/french/
           cp -R spanish/public/. _site/spanish/
           cp spanish/cefr-dictionary.csv _site/spanish/
+          cp -R hungarian/public/. _site/hungarian/
+          cp hungarian/hungarian-dictionary.csv _site/hungarian/
 
       - uses: actions/configure-pages@v5
 

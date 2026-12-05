@@ -1,0 +1,9 @@
+{
+  "name": "hungarian-flashcards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flashcard quiz for Hungarian vocabulary in 14 themed lists",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

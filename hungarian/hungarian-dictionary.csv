@@ -1,0 +1,976 @@
+English,Hungarian,Category,Category Order,Topic,Word Type,List #
+alarm clock,ébresztőóra,Around the House,1,Around the House,noun,1
+ashtray,hamutartó,Around the House,1,Around the House,noun,2
+bag,táska,Around the House,1,Around the House,noun,3
+bath (tub),fürdőkád,Around the House,1,Around the House,noun,4
+bed,ágy,Around the House,1,Around the House,noun,5
+blanket,takaró,Around the House,1,Around the House,noun,6
+bookcase,könyvszekrény,Around the House,1,Around the House,noun,7
+bottle,üveg,Around the House,1,Around the House,noun,8
+bowl,tál,Around the House,1,Around the House,noun,9
+box,doboz,Around the House,1,Around the House,noun,10
+broom,seprű,Around the House,1,Around the House,noun,11
+cabinet,szekrény,Around the House,1,Around the House,noun,12
+carpet,szőnyeg,Around the House,1,Around the House,noun,13
+ceiling,plafon,Around the House,1,Around the House,noun,14
+chair,szék,Around the House,1,Around the House,noun,15
+clock,falióra,Around the House,1,Around the House,noun,16
+clothes dryer,szárítógép,Around the House,1,Around the House,noun,17
+coffee pot,kávéskanna,Around the House,1,Around the House,noun,18
+couch,heverő,Around the House,1,Around the House,noun,19
+cup,csésze,Around the House,1,Around the House,noun,20
+curtain,függöny,Around the House,1,Around the House,noun,21
+dish,tányér,Around the House,1,Around the House,noun,22
+dishwasher,mosogatógép,Around the House,1,Around the House,noun,23
+door,ajtó,Around the House,1,Around the House,noun,24
+drawer,fiók,Around the House,1,Around the House,noun,25
+dresser,komód,Around the House,1,Around the House,noun,26
+drinking glass,pohár,Around the House,1,Around the House,noun,27
+floor (ground),padló,Around the House,1,Around the House,noun,28
+fork,villa,Around the House,1,Around the House,noun,29
+freezer,mélyhűtő,Around the House,1,Around the House,noun,30
+frying pan,serpenyő,Around the House,1,Around the House,noun,31
+furniture,bútor,Around the House,1,Around the House,noun,32
+glass,pohár,Around the House,1,Around the House,noun,33
+handbag,táska,Around the House,1,Around the House,noun,34
+hoover,porszívó,Around the House,1,Around the House,noun,35
+house,ház,Around the House,1,Around the House,noun,36
+image,kép,Around the House,1,Around the House,noun,37
+kettle,vízforraló,Around the House,1,Around the House,noun,38
+key,kulcs,Around the House,1,Around the House,noun,39
+kitchen,konyha,Around the House,1,Around the House,noun,40
+knife,kés,Around the House,1,Around the House,noun,41
+lamp,lámpa,Around the House,1,Around the House,noun,42
+loo,vécé,Around the House,1,Around the House,noun,43
+mirror,tükör,Around the House,1,Around the House,noun,44
+mixer,háztartási robotgép,Around the House,1,Around the House,noun,45
+napkin,szalvéta,Around the House,1,Around the House,noun,46
+pail,vödör,Around the House,1,Around the House,noun,47
+painting,festmény,Around the House,1,Around the House,noun,48
+picture,kép,Around the House,1,Around the House,noun,49
+pillow,párna,Around the House,1,Around the House,noun,50
+plate,tányér,Around the House,1,Around the House,noun,51
+pot,edény,Around the House,1,Around the House,noun,52
+purse,pénztárca,Around the House,1,Around the House,noun,53
+radio,rádió,Around the House,1,Around the House,noun,54
+refrigerator,hűtőszekrény,Around the House,1,Around the House,noun,55
+roof,tető,Around the House,1,Around the House,noun,56
+rubbish bag,szemeteszsák,Around the House,1,Around the House,noun,57
+rubbish can,szemetesláda,Around the House,1,Around the House,noun,58
+sheet,lepedő,Around the House,1,Around the House,noun,59
+shelf,polc,Around the House,1,Around the House,noun,60
+shower,zuhany,Around the House,1,Around the House,noun,61
+shower curtain,zuhanyfüggöny,Around the House,1,Around the House,noun,62
+sleeping bag,hálózsák,Around the House,1,Around the House,noun,63
+soap,szappan,Around the House,1,Around the House,noun,64
+spoon,kanál,Around the House,1,Around the House,noun,65
+staircase,lépcsőház,Around the House,1,Around the House,noun,66
+stove,tűzhely,Around the House,1,Around the House,noun,67
+switch,kapcsoló,Around the House,1,Around the House,noun,68
+table,asztal,Around the House,1,Around the House,noun,69
+tap,vízcsap,Around the House,1,Around the House,noun,70
+telephone,telefon,Around the House,1,Around the House,noun,71
+television,tévékészülék,Around the House,1,Around the House,noun,72
+tin,konzervdoboz,Around the House,1,Around the House,noun,73
+toaster,kenyérpirító,Around the House,1,Around the House,noun,74
+toilet,mosdó,Around the House,1,Around the House,noun,75
+torch (flashlight),elemlámpa,Around the House,1,Around the House,noun,76
+vase,váza,Around the House,1,Around the House,noun,77
+wall,fal,Around the House,1,Around the House,noun,78
+wallet,tárca,Around the House,1,Around the House,noun,79
+wardrobe,szekrény,Around the House,1,Around the House,noun,80
+washing machine,mosógép,Around the House,1,Around the House,noun,81
+water,víz,Around the House,1,Around the House,noun,82
+window,ablak,Around the House,1,Around the House,noun,83
+number,szám,"Numbers, Seasons, Days, Months",2,Numbers,noun,1
+zero,nulla,"Numbers, Seasons, Days, Months",2,Numbers,number,2
+one,egy,"Numbers, Seasons, Days, Months",2,Numbers,number,3
+two,kettő,"Numbers, Seasons, Days, Months",2,Numbers,number,4
+three,három,"Numbers, Seasons, Days, Months",2,Numbers,number,5
+four,négy,"Numbers, Seasons, Days, Months",2,Numbers,number,6
+five,öt,"Numbers, Seasons, Days, Months",2,Numbers,number,7
+six,hat,"Numbers, Seasons, Days, Months",2,Numbers,number,8
+seven,hét,"Numbers, Seasons, Days, Months",2,Numbers,number,9
+eight,nyolc,"Numbers, Seasons, Days, Months",2,Numbers,number,10
+nine,kilenc,"Numbers, Seasons, Days, Months",2,Numbers,number,11
+ten,tíz,"Numbers, Seasons, Days, Months",2,Numbers,number,12
+eleven,tizenegy,"Numbers, Seasons, Days, Months",2,Numbers,number,13
+twelve,tizenkettő,"Numbers, Seasons, Days, Months",2,Numbers,number,14
+thirteen,tizenhárom,"Numbers, Seasons, Days, Months",2,Numbers,number,15
+fourteen,tizennégy,"Numbers, Seasons, Days, Months",2,Numbers,number,16
+fifteen,tizenöt,"Numbers, Seasons, Days, Months",2,Numbers,number,17
+sixteen,tizenhat,"Numbers, Seasons, Days, Months",2,Numbers,number,18
+seventeen,tizenhét,"Numbers, Seasons, Days, Months",2,Numbers,number,19
+eighteen,tizennyolc,"Numbers, Seasons, Days, Months",2,Numbers,number,20
+nineteen,tizenkilenc,"Numbers, Seasons, Days, Months",2,Numbers,number,21
+twenty,húsz,"Numbers, Seasons, Days, Months",2,Numbers,number,22
+thirty,harminc,"Numbers, Seasons, Days, Months",2,Numbers,number,23
+forty,negyven,"Numbers, Seasons, Days, Months",2,Numbers,number,24
+fifty,ötven,"Numbers, Seasons, Days, Months",2,Numbers,number,25
+sixty,hatvan,"Numbers, Seasons, Days, Months",2,Numbers,number,26
+seventy,hetven,"Numbers, Seasons, Days, Months",2,Numbers,number,27
+eighty,nyolcvan,"Numbers, Seasons, Days, Months",2,Numbers,number,28
+ninety,kilencven,"Numbers, Seasons, Days, Months",2,Numbers,number,29
+one hundred,száz,"Numbers, Seasons, Days, Months",2,Numbers,number,30
+two hundred,kétszáz,"Numbers, Seasons, Days, Months",2,Numbers,number,31
+three hundred,háromszáz,"Numbers, Seasons, Days, Months",2,Numbers,number,32
+four hundred,négyszáz,"Numbers, Seasons, Days, Months",2,Numbers,number,33
+five hundred,ötszáz,"Numbers, Seasons, Days, Months",2,Numbers,number,34
+six hundred,hatszáz,"Numbers, Seasons, Days, Months",2,Numbers,number,35
+seven hundred,hétszáz,"Numbers, Seasons, Days, Months",2,Numbers,number,36
+eight hundred,nyolcszáz,"Numbers, Seasons, Days, Months",2,Numbers,number,37
+nine hundred,kilencszáz,"Numbers, Seasons, Days, Months",2,Numbers,number,38
+one thousand,ezer,"Numbers, Seasons, Days, Months",2,Numbers,number,39
+one million,egymillió,"Numbers, Seasons, Days, Months",2,Numbers,number,40
+one billion,egymilliárd,"Numbers, Seasons, Days, Months",2,Numbers,number,41
+season,évszak,"Numbers, Seasons, Days, Months",2,Seasons,noun,42
+spring,tavasz,"Numbers, Seasons, Days, Months",2,Seasons,noun,43
+summer,nyár,"Numbers, Seasons, Days, Months",2,Seasons,noun,44
+autumn,ősz,"Numbers, Seasons, Days, Months",2,Seasons,noun,45
+winter,tél,"Numbers, Seasons, Days, Months",2,Seasons,noun,46
+day,nap,"Numbers, Seasons, Days, Months",2,Days,noun,47
+Monday,hétfő,"Numbers, Seasons, Days, Months",2,Days,noun,48
+Tuesday,kedd,"Numbers, Seasons, Days, Months",2,Days,noun,49
+Wednesday,szerda,"Numbers, Seasons, Days, Months",2,Days,noun,50
+Thursday,csütörtök,"Numbers, Seasons, Days, Months",2,Days,noun,51
+Friday,péntek,"Numbers, Seasons, Days, Months",2,Days,noun,52
+Saturday,szombat,"Numbers, Seasons, Days, Months",2,Days,noun,53
+Sunday,vasárnap,"Numbers, Seasons, Days, Months",2,Days,noun,54
+month,hónap,"Numbers, Seasons, Days, Months",2,Months,noun,55
+January,január,"Numbers, Seasons, Days, Months",2,Months,noun,56
+February,február,"Numbers, Seasons, Days, Months",2,Months,noun,57
+March,március,"Numbers, Seasons, Days, Months",2,Months,noun,58
+April,április,"Numbers, Seasons, Days, Months",2,Months,noun,59
+May,május,"Numbers, Seasons, Days, Months",2,Months,noun,60
+June,június,"Numbers, Seasons, Days, Months",2,Months,noun,61
+July,július,"Numbers, Seasons, Days, Months",2,Months,noun,62
+August,augusztus,"Numbers, Seasons, Days, Months",2,Months,noun,63
+September,szeptember,"Numbers, Seasons, Days, Months",2,Months,noun,64
+October,október,"Numbers, Seasons, Days, Months",2,Months,noun,65
+November,november,"Numbers, Seasons, Days, Months",2,Months,noun,66
+December,december,"Numbers, Seasons, Days, Months",2,Months,noun,67
+aardvark,földimalac,"Animals, Birds",3,Animals,noun,1
+alligator,aligátor,"Animals, Birds",3,Animals,noun,2
+animal,állat,"Animals, Birds",3,Animals,noun,3
+anteater,hangyász,"Animals, Birds",3,Animals,noun,4
+armadillo,tatu,"Animals, Birds",3,Animals,noun,5
+baboon,pávián,"Animals, Birds",3,Animals,noun,6
+badger,borz,"Animals, Birds",3,Animals,noun,7
+bear,medve,"Animals, Birds",3,Animals,noun,8
+beaver,hód,"Animals, Birds",3,Animals,noun,9
+bobcat,vörös hiúz,"Animals, Birds",3,Animals,noun,10
+buffalo,bivaly,"Animals, Birds",3,Animals,noun,11
+bull,bika,"Animals, Birds",3,Animals,noun,12
+camel,teve,"Animals, Birds",3,Animals,noun,13
+cat,macska,"Animals, Birds",3,Animals,noun,14
+cheetah,gepárd,"Animals, Birds",3,Animals,noun,15
+chipmunk,csíkos mókus,"Animals, Birds",3,Animals,noun,16
+cougar,puma,"Animals, Birds",3,Animals,noun,17
+cow,tehén,"Animals, Birds",3,Animals,noun,18
+crocodile,krokodil,"Animals, Birds",3,Animals,noun,19
+deer,szarvas,"Animals, Birds",3,Animals,noun,20
+dog,kutya,"Animals, Birds",3,Animals,noun,21
+donkey,szamár,"Animals, Birds",3,Animals,noun,22
+elephant,elefánt,"Animals, Birds",3,Animals,noun,23
+fox,róka,"Animals, Birds",3,Animals,noun,24
+frog,béka,"Animals, Birds",3,Animals,noun,25
+gazelle,gazella,"Animals, Birds",3,Animals,noun,26
+giraffe,zsiráf,"Animals, Birds",3,Animals,noun,27
+goat,kecske,"Animals, Birds",3,Animals,noun,28
+gorilla,gorilla,"Animals, Birds",3,Animals,noun,29
+hippopotamus,víziló,"Animals, Birds",3,Animals,noun,30
+horse,ló,"Animals, Birds",3,Animals,noun,31
+hyena,hiéna,"Animals, Birds",3,Animals,noun,32
+jaguar,jaguár,"Animals, Birds",3,Animals,noun,33
+kangaroo,kenguru,"Animals, Birds",3,Animals,noun,34
+koala,koala,"Animals, Birds",3,Animals,noun,35
+lamb (animal),bárány,"Animals, Birds",3,Animals,noun,36
+leopard,leopárd,"Animals, Birds",3,Animals,noun,37
+lion,oroszlán,"Animals, Birds",3,Animals,noun,38
+llama,láma,"Animals, Birds",3,Animals,noun,39
+lynx,hiúz,"Animals, Birds",3,Animals,noun,40
+monkey,majom,"Animals, Birds",3,Animals,noun,41
+mouse,egér,"Animals, Birds",3,Animals,noun,42
+mule,öszvér,"Animals, Birds",3,Animals,noun,43
+panda,panda,"Animals, Birds",3,Animals,noun,44
+panther,párduc,"Animals, Birds",3,Animals,noun,45
+pig,disznó,"Animals, Birds",3,Animals,noun,46
+porcupine,tarajos sül,"Animals, Birds",3,Animals,noun,47
+rabbit,nyúl,"Animals, Birds",3,Animals,noun,48
+rat,patkány,"Animals, Birds",3,Animals,noun,49
+rhinoceros,orrszarvú,"Animals, Birds",3,Animals,noun,50
+sheep,juh,"Animals, Birds",3,Animals,noun,51
+snake,kígyó,"Animals, Birds",3,Animals,noun,52
+squirrel,mókus,"Animals, Birds",3,Animals,noun,53
+tiger,tigris,"Animals, Birds",3,Animals,noun,54
+toad,varangy,"Animals, Birds",3,Animals,noun,55
+tortoise,teknősbéka,"Animals, Birds",3,Animals,noun,56
+wolf,farkas,"Animals, Birds",3,Animals,noun,57
+zebra,zebra,"Animals, Birds",3,Animals,noun,58
+bird,madár,"Animals, Birds",3,Birds,noun,59
+crow,varjú,"Animals, Birds",3,Birds,noun,60
+dove,galamb,"Animals, Birds",3,Birds,noun,61
+duck,kacsa,"Animals, Birds",3,Birds,noun,62
+eagle,sas,"Animals, Birds",3,Birds,noun,63
+flamingo,flamingó,"Animals, Birds",3,Birds,noun,64
+goose,liba,"Animals, Birds",3,Birds,noun,65
+hawk,héja,"Animals, Birds",3,Birds,noun,66
+hen,tyúk,"Animals, Birds",3,Birds,noun,67
+heron,gém,"Animals, Birds",3,Birds,noun,68
+nightingale,csalogány,"Animals, Birds",3,Birds,noun,69
+ostrich,strucc,"Animals, Birds",3,Birds,noun,70
+owl,bagoly,"Animals, Birds",3,Birds,noun,71
+parrot,papagáj,"Animals, Birds",3,Birds,noun,72
+pelican,pelikán,"Animals, Birds",3,Birds,noun,73
+pheasant,fácán,"Animals, Birds",3,Birds,noun,74
+pigeon,galamb,"Animals, Birds",3,Birds,noun,75
+rooster,kakas,"Animals, Birds",3,Birds,noun,76
+seagull,sirály,"Animals, Birds",3,Birds,noun,77
+sparrow,veréb,"Animals, Birds",3,Birds,noun,78
+stork,gólya,"Animals, Birds",3,Birds,noun,79
+swan,hattyú,"Animals, Birds",3,Birds,noun,80
+turkey,pulyka,"Animals, Birds",3,Birds,noun,81
+vulture,keselyű,"Animals, Birds",3,Birds,noun,82
+ashtray,hamutartó,"Restaurant, Beverages",4,Restaurant,noun,1
+beverage,ital,"Restaurant, Beverages",4,Restaurant,noun,2
+bill,számla,"Restaurant, Beverages",4,Restaurant,noun,3
+booking,foglalás,"Restaurant, Beverages",4,Restaurant,noun,4
+bowl,tál,"Restaurant, Beverages",4,Restaurant,noun,5
+breakfast,reggeli,"Restaurant, Beverages",4,Restaurant,noun,6
+chair,szék,"Restaurant, Beverages",4,Restaurant,noun,7
+cheap,olcsó,"Restaurant, Beverages",4,Restaurant,adjective,8
+cup,csésze,"Restaurant, Beverages",4,Restaurant,noun,9
+dessert,desszert,"Restaurant, Beverages",4,Restaurant,noun,10
+dinner,vacsora,"Restaurant, Beverages",4,Restaurant,noun,11
+dish,tányér,"Restaurant, Beverages",4,Restaurant,noun,12
+expensive,drága,"Restaurant, Beverages",4,Restaurant,adjective,13
+fork,villa,"Restaurant, Beverages",4,Restaurant,noun,14
+glass,pohár,"Restaurant, Beverages",4,Restaurant,noun,15
+hungry,éhes,"Restaurant, Beverages",4,Restaurant,adjective,16
+knife,kés,"Restaurant, Beverages",4,Restaurant,noun,17
+lunch,ebéd,"Restaurant, Beverages",4,Restaurant,noun,18
+main course,főétel,"Restaurant, Beverages",4,Restaurant,noun,19
+meal,étkezés,"Restaurant, Beverages",4,Restaurant,noun,20
+menu,étlap,"Restaurant, Beverages",4,Restaurant,noun,21
+napkin,szalvéta,"Restaurant, Beverages",4,Restaurant,noun,22
+price,ár,"Restaurant, Beverages",4,Restaurant,noun,23
+restaurant,étterem,"Restaurant, Beverages",4,Restaurant,noun,24
+salad bowl,salátástál,"Restaurant, Beverages",4,Restaurant,noun,25
+salad fork,salátavilla,"Restaurant, Beverages",4,Restaurant,noun,26
+soup bowl,levesestál,"Restaurant, Beverages",4,Restaurant,noun,27
+soup spoon,leveseskanál,"Restaurant, Beverages",4,Restaurant,noun,28
+spoon,kanál,"Restaurant, Beverages",4,Restaurant,noun,29
+table,asztal,"Restaurant, Beverages",4,Restaurant,noun,30
+tablecloth,abrosz,"Restaurant, Beverages",4,Restaurant,noun,31
+thirsty,szomjas,"Restaurant, Beverages",4,Restaurant,adjective,32
+to drink,inni,"Restaurant, Beverages",4,Restaurant,verb,33
+to eat,enni,"Restaurant, Beverages",4,Restaurant,verb,34
+to order,rendelni,"Restaurant, Beverages",4,Restaurant,verb,35
+to reserve,foglalni,"Restaurant, Beverages",4,Restaurant,verb,36
+waiter,pincér,"Restaurant, Beverages",4,Restaurant,noun,37
+waitress,pincérnő,"Restaurant, Beverages",4,Restaurant,noun,38
+wine list,borlap,"Restaurant, Beverages",4,Restaurant,noun,39
+apple juice,almalé,"Restaurant, Beverages",4,Beverages,noun,40
+beer,sör,"Restaurant, Beverages",4,Beverages,noun,41
+beverage,ital,"Restaurant, Beverages",4,Beverages,noun,42
+cider,almabor,"Restaurant, Beverages",4,Beverages,noun,43
+coffee,kávé,"Restaurant, Beverages",4,Beverages,noun,44
+fruit juice,gyümölcslé,"Restaurant, Beverages",4,Beverages,noun,45
+hot chocolate,kakaó,"Restaurant, Beverages",4,Beverages,noun,46
+iced tea,jeges tea,"Restaurant, Beverages",4,Beverages,noun,47
+lemonade,limonádé,"Restaurant, Beverages",4,Beverages,noun,48
+milk,tej,"Restaurant, Beverages",4,Beverages,noun,49
+milkshake,turmix,"Restaurant, Beverages",4,Beverages,noun,50
+mineral water,ásványvíz,"Restaurant, Beverages",4,Beverages,noun,51
+orange juice,narancslé,"Restaurant, Beverages",4,Beverages,noun,52
+pineapple juice,ananászlé,"Restaurant, Beverages",4,Beverages,noun,53
+red wine,vörösbor,"Restaurant, Beverages",4,Beverages,noun,54
+soda,szóda,"Restaurant, Beverages",4,Beverages,noun,55
+tea,tea,"Restaurant, Beverages",4,Beverages,noun,56
+tomato juice,paradicsomlé,"Restaurant, Beverages",4,Beverages,noun,57
+tonic water,tonik,"Restaurant, Beverages",4,Beverages,noun,58
+vodka,vodka,"Restaurant, Beverages",4,Beverages,noun,59
+water,víz,"Restaurant, Beverages",4,Beverages,noun,60
+white wine,fehérbor,"Restaurant, Beverages",4,Beverages,noun,61
+wine,bor,"Restaurant, Beverages",4,Beverages,noun,62
+bread,kenyér,"Food, Meat, Seafood",5,Food,noun,1
+butter,vaj,"Food, Meat, Seafood",5,Food,noun,2
+cake,torta,"Food, Meat, Seafood",5,Food,noun,3
+cheese,sajt,"Food, Meat, Seafood",5,Food,noun,4
+chocolate bar,csoki,"Food, Meat, Seafood",5,Food,noun,5
+cookie,süti,"Food, Meat, Seafood",5,Food,noun,6
+cracker,keksz,"Food, Meat, Seafood",5,Food,noun,7
+egg,tojás,"Food, Meat, Seafood",5,Food,noun,8
+food,étel,"Food, Meat, Seafood",5,Food,noun,9
+ice-cream,fagylalt,"Food, Meat, Seafood",5,Food,noun,10
+mustard,mustár,"Food, Meat, Seafood",5,Food,noun,11
+olive oil,olívaolaj,"Food, Meat, Seafood",5,Food,noun,12
+pastry,cukrászsütemény,"Food, Meat, Seafood",5,Food,noun,13
+salad,saláta,"Food, Meat, Seafood",5,Food,noun,14
+salt,só,"Food, Meat, Seafood",5,Food,noun,15
+sugar,cukor,"Food, Meat, Seafood",5,Food,noun,16
+vegetable soup,zöldségleves,"Food, Meat, Seafood",5,Food,noun,17
+vinegar,ecet,"Food, Meat, Seafood",5,Food,noun,18
+yoghurt,joghurt,"Food, Meat, Seafood",5,Food,noun,19
+bacon,szalonna,"Food, Meat, Seafood",5,Meat,noun,20
+beef,marhahús,"Food, Meat, Seafood",5,Meat,noun,21
+cutlet,kotlett,"Food, Meat, Seafood",5,Meat,noun,22
+frankfurter,virsli,"Food, Meat, Seafood",5,Meat,noun,23
+ham,sonka,"Food, Meat, Seafood",5,Meat,noun,24
+kidney,vese,"Food, Meat, Seafood",5,Meat,noun,25
+liver,máj,"Food, Meat, Seafood",5,Meat,noun,26
+loin,bélszín,"Food, Meat, Seafood",5,Meat,noun,27
+meat,hús,"Food, Meat, Seafood",5,Meat,noun,28
+meatballs,húsgombócok,"Food, Meat, Seafood",5,Meat,noun,29
+mutton,birkahús,"Food, Meat, Seafood",5,Meat,noun,30
+pork,sertéshús,"Food, Meat, Seafood",5,Meat,noun,31
+rib roast,sült borda,"Food, Meat, Seafood",5,Meat,noun,32
+roast,sült,"Food, Meat, Seafood",5,Meat,noun,33
+roast beef,sült marhahús,"Food, Meat, Seafood",5,Meat,noun,34
+salami,szalámi,"Food, Meat, Seafood",5,Meat,noun,35
+sausage,kolbász,"Food, Meat, Seafood",5,Meat,noun,36
+steak,bifsztek,"Food, Meat, Seafood",5,Meat,noun,37
+tongue,nyelv,"Food, Meat, Seafood",5,Meat,noun,38
+tripe,pacal,"Food, Meat, Seafood",5,Meat,noun,39
+veal,borjúhús,"Food, Meat, Seafood",5,Meat,noun,40
+anchovies,szardella,"Food, Meat, Seafood",5,Seafood,noun (plural),41
+bass,sügér,"Food, Meat, Seafood",5,Seafood,noun,42
+carp,ponty,"Food, Meat, Seafood",5,Seafood,noun,43
+clam,kagyló,"Food, Meat, Seafood",5,Seafood,noun,44
+cod,tőkehal,"Food, Meat, Seafood",5,Seafood,noun,45
+crab,rák,"Food, Meat, Seafood",5,Seafood,noun,46
+crayfish,folyami rák,"Food, Meat, Seafood",5,Seafood,noun,47
+eel,angolna,"Food, Meat, Seafood",5,Seafood,noun,48
+fish,hal,"Food, Meat, Seafood",5,Seafood,noun,49
+herring,hering,"Food, Meat, Seafood",5,Seafood,noun,50
+lobster,homár,"Food, Meat, Seafood",5,Seafood,noun,51
+mackerel,makréla,"Food, Meat, Seafood",5,Seafood,noun,52
+mussels,kagyló,"Food, Meat, Seafood",5,Seafood,noun,53
+octopus,polip,"Food, Meat, Seafood",5,Seafood,noun,54
+oysters,osztriga,"Food, Meat, Seafood",5,Seafood,noun,55
+perch,sügér,"Food, Meat, Seafood",5,Seafood,noun,56
+plaice,lepényhal,"Food, Meat, Seafood",5,Seafood,noun,57
+prawns,garnélarák,"Food, Meat, Seafood",5,Seafood,noun (plural),58
+salmon,lazac,"Food, Meat, Seafood",5,Seafood,noun,59
+sardine,szardínia,"Food, Meat, Seafood",5,Seafood,noun,60
+scallops,fésűkagyló,"Food, Meat, Seafood",5,Seafood,noun,61
+sea urchin,tengeri sün,"Food, Meat, Seafood",5,Seafood,noun,62
+seafood,tenger gyümölcsei,"Food, Meat, Seafood",5,Seafood,noun,63
+shrimp,garnélarák,"Food, Meat, Seafood",5,Seafood,noun,64
+sole,nyelvhal,"Food, Meat, Seafood",5,Seafood,noun,65
+squid,tintahal,"Food, Meat, Seafood",5,Seafood,noun,66
+sturgeon,tokhal,"Food, Meat, Seafood",5,Seafood,noun,67
+swordfish,kardhal,"Food, Meat, Seafood",5,Seafood,noun,68
+trout,pisztráng,"Food, Meat, Seafood",5,Seafood,noun,69
+tuna,tonhal,"Food, Meat, Seafood",5,Seafood,noun,70
+almond,mandula,"Fruit, Vegetables",6,Fruit,noun,1
+apple,alma,"Fruit, Vegetables",6,Fruit,noun,2
+apricot,sárgabarack,"Fruit, Vegetables",6,Fruit,noun,3
+banana,banán,"Fruit, Vegetables",6,Fruit,noun,4
+blackberry,feketeszeder,"Fruit, Vegetables",6,Fruit,noun,5
+blueberry,áfonya,"Fruit, Vegetables",6,Fruit,noun,6
+cherry,cseresznye,"Fruit, Vegetables",6,Fruit,noun,7
+chestnut,gesztenye,"Fruit, Vegetables",6,Fruit,noun,8
+coconut,kókusz,"Fruit, Vegetables",6,Fruit,noun,9
+date,datolya,"Fruit, Vegetables",6,Fruit,noun,10
+fig,füge,"Fruit, Vegetables",6,Fruit,noun,11
+fruit,gyümölcs,"Fruit, Vegetables",6,Fruit,noun,12
+grape,szőlő,"Fruit, Vegetables",6,Fruit,noun,13
+grapefruit,grépfrút,"Fruit, Vegetables",6,Fruit,noun,14
+hazelnut,mogyoró,"Fruit, Vegetables",6,Fruit,noun,15
+lemon,citrom,"Fruit, Vegetables",6,Fruit,noun,16
+lime,zöldcitrom,"Fruit, Vegetables",6,Fruit,noun,17
+melon,sárgadinnye,"Fruit, Vegetables",6,Fruit,noun,18
+orange,narancs,"Fruit, Vegetables",6,Fruit,noun,19
+peach,őszibarack,"Fruit, Vegetables",6,Fruit,noun,20
+peanut,földimogyoró,"Fruit, Vegetables",6,Fruit,noun,21
+pear,körte,"Fruit, Vegetables",6,Fruit,noun,22
+pineapple,ananász,"Fruit, Vegetables",6,Fruit,noun,23
+plum,szilva,"Fruit, Vegetables",6,Fruit,noun,24
+prune,aszalt szilva,"Fruit, Vegetables",6,Fruit,noun,25
+raisin,mazsola,"Fruit, Vegetables",6,Fruit,noun,26
+raspberry,málna,"Fruit, Vegetables",6,Fruit,noun,27
+strawberry,eper,"Fruit, Vegetables",6,Fruit,noun,28
+tangerine,mandarin,"Fruit, Vegetables",6,Fruit,noun,29
+tomato,paradicsom,"Fruit, Vegetables",6,Fruit,noun,30
+walnut,dió,"Fruit, Vegetables",6,Fruit,noun,31
+watermelon,görögdinnye,"Fruit, Vegetables",6,Fruit,noun,32
+artichoke,articsóka,"Fruit, Vegetables",6,Vegetables,noun,33
+asparagus,spárga,"Fruit, Vegetables",6,Vegetables,noun,34
+aubergine,padlizsán,"Fruit, Vegetables",6,Vegetables,noun,35
+beans,bab,"Fruit, Vegetables",6,Vegetables,noun (plural),36
+beet,cékla,"Fruit, Vegetables",6,Vegetables,noun,37
+broccoli,brokkoli,"Fruit, Vegetables",6,Vegetables,noun,38
+cabbage,káposzta,"Fruit, Vegetables",6,Vegetables,noun,39
+carrot,sárgarépa,"Fruit, Vegetables",6,Vegetables,noun,40
+cauliflower,karfiol,"Fruit, Vegetables",6,Vegetables,noun,41
+celery,zeller,"Fruit, Vegetables",6,Vegetables,noun,42
+chickpeas,csicseriborsó,"Fruit, Vegetables",6,Vegetables,noun (plural),43
+corn,kukorica,"Fruit, Vegetables",6,Vegetables,noun,44
+cucumber,uborka,"Fruit, Vegetables",6,Vegetables,noun,45
+fennel,édeskömény,"Fruit, Vegetables",6,Vegetables,noun,46
+garlic,fokhagyma,"Fruit, Vegetables",6,Vegetables,noun,47
+gherkins,csemegeuborka,"Fruit, Vegetables",6,Vegetables,noun (plural),48
+lettuce,saláta,"Fruit, Vegetables",6,Vegetables,noun,49
+mushroom,gomba,"Fruit, Vegetables",6,Vegetables,noun,50
+onion,hagyma,"Fruit, Vegetables",6,Vegetables,noun,51
+parsley,petrezselyem,"Fruit, Vegetables",6,Vegetables,noun,52
+peas,zöldborsó,"Fruit, Vegetables",6,Vegetables,noun (plural),53
+pepper,paprika,"Fruit, Vegetables",6,Vegetables,noun,54
+potato,burgonya,"Fruit, Vegetables",6,Vegetables,noun,55
+pumpkin,tök,"Fruit, Vegetables",6,Vegetables,noun,56
+radish,retek,"Fruit, Vegetables",6,Vegetables,noun,57
+rhubarb,rebarbara,"Fruit, Vegetables",6,Vegetables,noun,58
+spinach,spenót,"Fruit, Vegetables",6,Vegetables,noun,59
+vegetable,zöldség,"Fruit, Vegetables",6,Vegetables,noun,60
+zucchini,cukkini,"Fruit, Vegetables",6,Vegetables,noun,61
+ankle,boka,Parts of the Body,7,Parts of the Body,noun,1
+appendix,vakbél,Parts of the Body,7,Parts of the Body,noun,2
+arm,kar,Parts of the Body,7,Parts of the Body,noun,3
+artery,artéria,Parts of the Body,7,Parts of the Body,noun,4
+back,hát,Parts of the Body,7,Parts of the Body,noun,5
+backbone,gerinc,Parts of the Body,7,Parts of the Body,noun,6
+beard,szakáll,Parts of the Body,7,Parts of the Body,noun,7
+belly,has,Parts of the Body,7,Parts of the Body,noun,8
+bladder,húgyhólyag,Parts of the Body,7,Parts of the Body,noun,9
+blood,vér,Parts of the Body,7,Parts of the Body,noun,10
+body,test,Parts of the Body,7,Parts of the Body,noun,11
+bone,csont,Parts of the Body,7,Parts of the Body,noun,12
+brain,agy,Parts of the Body,7,Parts of the Body,noun,13
+breast,mell,Parts of the Body,7,Parts of the Body,noun,14
+cheek,arc,Parts of the Body,7,Parts of the Body,noun,15
+chin,áll,Parts of the Body,7,Parts of the Body,noun,16
+ear,fül,Parts of the Body,7,Parts of the Body,noun,17
+elbow,könyök,Parts of the Body,7,Parts of the Body,noun,18
+eye,szem,Parts of the Body,7,Parts of the Body,noun,19
+eyebrow,szemöldök,Parts of the Body,7,Parts of the Body,noun,20
+eyelash,szempilla,Parts of the Body,7,Parts of the Body,noun,21
+eyelid,szemhéj,Parts of the Body,7,Parts of the Body,noun,22
+face,arc,Parts of the Body,7,Parts of the Body,noun,23
+feet,láb,Parts of the Body,7,Parts of the Body,noun,24
+finger,ujj,Parts of the Body,7,Parts of the Body,noun,25
+fingernail,köröm,Parts of the Body,7,Parts of the Body,noun,26
+fist,ököl,Parts of the Body,7,Parts of the Body,noun,27
+foot,lábfej,Parts of the Body,7,Parts of the Body,noun,28
+forehead,homlok,Parts of the Body,7,Parts of the Body,noun,29
+freckles,szeplő,Parts of the Body,7,Parts of the Body,noun,30
+gland,mirigy,Parts of the Body,7,Parts of the Body,noun,31
+hair,haj,Parts of the Body,7,Parts of the Body,noun,32
+hand,kéz,Parts of the Body,7,Parts of the Body,noun,33
+head,fej,Parts of the Body,7,Parts of the Body,noun,34
+heart,szív,Parts of the Body,7,Parts of the Body,noun,35
+hip,csípő,Parts of the Body,7,Parts of the Body,noun,36
+iris,írisz,Parts of the Body,7,Parts of the Body,noun,37
+jaw,állkapocs,Parts of the Body,7,Parts of the Body,noun,38
+joint,ízület,Parts of the Body,7,Parts of the Body,noun,39
+kidney,vese,Parts of the Body,7,Parts of the Body,noun,40
+knee,térd,Parts of the Body,7,Parts of the Body,noun,41
+knuckle,ujjperc,Parts of the Body,7,Parts of the Body,noun,42
+leg,láb,Parts of the Body,7,Parts of the Body,noun,43
+lip,ajak,Parts of the Body,7,Parts of the Body,noun,44
+liver,máj,Parts of the Body,7,Parts of the Body,noun,45
+lung,tüdő,Parts of the Body,7,Parts of the Body,noun,46
+moustache,bajusz,Parts of the Body,7,Parts of the Body,noun,47
+mouth,száj,Parts of the Body,7,Parts of the Body,noun,48
+muscle,izom,Parts of the Body,7,Parts of the Body,noun,49
+neck,nyak,Parts of the Body,7,Parts of the Body,noun,50
+nerve,ideg,Parts of the Body,7,Parts of the Body,noun,51
+nose,orr,Parts of the Body,7,Parts of the Body,noun,52
+parts of the body,testrészek,Parts of the Body,7,Parts of the Body,phrase,53
+rib,borda,Parts of the Body,7,Parts of the Body,noun,54
+shoulder,váll,Parts of the Body,7,Parts of the Body,noun,55
+skin,bőr,Parts of the Body,7,Parts of the Body,noun,56
+stomach,gyomor,Parts of the Body,7,Parts of the Body,noun,57
+teeth,fogak,Parts of the Body,7,Parts of the Body,noun (plural),58
+tendon,ín,Parts of the Body,7,Parts of the Body,noun,59
+thigh,comb,Parts of the Body,7,Parts of the Body,noun,60
+throat,torok,Parts of the Body,7,Parts of the Body,noun,61
+thumb,hüvelykujj,Parts of the Body,7,Parts of the Body,noun,62
+toe,lábujj,Parts of the Body,7,Parts of the Body,noun,63
+tongue,nyelv,Parts of the Body,7,Parts of the Body,noun,64
+tonsils,mandulák,Parts of the Body,7,Parts of the Body,noun (plural),65
+tooth,fog,Parts of the Body,7,Parts of the Body,noun,66
+vein,véna,Parts of the Body,7,Parts of the Body,noun,67
+waist,derék,Parts of the Body,7,Parts of the Body,noun,68
+wrist,csukló,Parts of the Body,7,Parts of the Body,noun,69
+aunt,nagynéni,"Family, Shopping",8,Family,noun,1
+bride,menyasszony,"Family, Shopping",8,Family,noun,2
+brother,fiútestvér,"Family, Shopping",8,Family,noun,3
+cousin,unokatestvér,"Family, Shopping",8,Family,noun,4
+dad,apu,"Family, Shopping",8,Family,noun,5
+daughter,lány,"Family, Shopping",8,Family,noun,6
+family,család,"Family, Shopping",8,Family,noun,7
+father,apa,"Family, Shopping",8,Family,noun,8
+grandchild,unoka,"Family, Shopping",8,Family,noun,9
+grandfather,nagyapa,"Family, Shopping",8,Family,noun,10
+grandmother,nagymama,"Family, Shopping",8,Family,noun,11
+husband,férj,"Family, Shopping",8,Family,noun,12
+mother,anya,"Family, Shopping",8,Family,noun,13
+mum,anyu,"Family, Shopping",8,Family,noun,14
+nephew,unokaöcs,"Family, Shopping",8,Family,noun,15
+niece,unokahúg,"Family, Shopping",8,Family,noun,16
+parent,szülő,"Family, Shopping",8,Family,noun,17
+parents,szülők,"Family, Shopping",8,Family,noun,18
+relative,rokon,"Family, Shopping",8,Family,noun,19
+relatives,rokonok,"Family, Shopping",8,Family,noun,20
+sister,lánytestvér,"Family, Shopping",8,Family,noun,21
+son,fiú,"Family, Shopping",8,Family,noun,22
+stepbrother,mostohabáty,"Family, Shopping",8,Family,noun,23
+stepdaughter,mostohalány,"Family, Shopping",8,Family,noun,24
+stepfather,mostohaapa,"Family, Shopping",8,Family,noun,25
+stepmother,mostohaanya,"Family, Shopping",8,Family,noun,26
+stepsister,mostohanővér,"Family, Shopping",8,Family,noun,27
+stepson,mostohafiú,"Family, Shopping",8,Family,noun,28
+uncle,nagybácsi,"Family, Shopping",8,Family,noun,29
+wife,feleség,"Family, Shopping",8,Family,noun,30
+bag,táska,"Family, Shopping",8,Shopping,noun,31
+bin,kuka,"Family, Shopping",8,Shopping,noun,32
+box,doboz,"Family, Shopping",8,Shopping,noun,33
+cashier,pénztáros,"Family, Shopping",8,Shopping,noun,34
+checkout,pénztár,"Family, Shopping",8,Shopping,noun,35
+cost,költség,"Family, Shopping",8,Shopping,noun,36
+counter,pult,"Family, Shopping",8,Shopping,noun,37
+fresh,friss,"Family, Shopping",8,Shopping,adjective,38
+gram,gramm,"Family, Shopping",8,Shopping,noun,39
+groceries,élelmiszerek,"Family, Shopping",8,Shopping,noun,40
+item,tétel,"Family, Shopping",8,Shopping,noun,41
+kilogram,kilogramm,"Family, Shopping",8,Shopping,noun,42
+label,címke,"Family, Shopping",8,Shopping,noun,43
+litre,liter,"Family, Shopping",8,Shopping,noun,44
+market,piac,"Family, Shopping",8,Shopping,noun,45
+ripe,érett,"Family, Shopping",8,Shopping,adjective,46
+sale,akció,"Family, Shopping",8,Shopping,noun,47
+shelf,polc,"Family, Shopping",8,Shopping,noun,48
+shop,bolt,"Family, Shopping",8,Shopping,noun,49
+shopping,vásárlás,"Family, Shopping",8,Shopping,noun,50
+supermarket,élelmiszer-áruház,"Family, Shopping",8,Shopping,noun,51
+trolley,bevásárlókocsi,"Family, Shopping",8,Shopping,noun,52
+weight,súly,"Family, Shopping",8,Shopping,noun,53
+bathing suit,fürdőruha,"Clothing, Colours",9,Clothing,noun,1
+belt,öv,"Clothing, Colours",9,Clothing,noun,2
+bikini,bikini,"Clothing, Colours",9,Clothing,noun,3
+blouse,blúz,"Clothing, Colours",9,Clothing,noun,4
+bow tie,csokornyakkendő,"Clothing, Colours",9,Clothing,noun,5
+bra,melltartó,"Clothing, Colours",9,Clothing,noun,6
+briefs,alsónadrág,"Clothing, Colours",9,Clothing,noun,7
+cap,sapka,"Clothing, Colours",9,Clothing,noun,8
+cardigan,kardigán,"Clothing, Colours",9,Clothing,noun,9
+clothes,ruha,"Clothing, Colours",9,Clothing,noun,10
+coat,kabát,"Clothing, Colours",9,Clothing,noun,11
+corset,fűző,"Clothing, Colours",9,Clothing,noun,12
+dress,ruha,"Clothing, Colours",9,Clothing,noun,13
+dressing gown,fürdőköpeny,"Clothing, Colours",9,Clothing,noun,14
+glove,kesztyű,"Clothing, Colours",9,Clothing,noun,15
+gloves,kesztyűk,"Clothing, Colours",9,Clothing,noun,16
+handkerchief,zsebkendő,"Clothing, Colours",9,Clothing,noun,17
+hat,kalap,"Clothing, Colours",9,Clothing,noun,18
+hiking boots,túracipő,"Clothing, Colours",9,Clothing,noun,19
+jacket,zakó,"Clothing, Colours",9,Clothing,noun,20
+jeans,farmer,"Clothing, Colours",9,Clothing,noun,21
+jumper,pulóver,"Clothing, Colours",9,Clothing,noun,22
+jumpsuit,kezeslábas,"Clothing, Colours",9,Clothing,noun,23
+knickers,bugyi,"Clothing, Colours",9,Clothing,noun,24
+necktie,nyakkendő,"Clothing, Colours",9,Clothing,noun,25
+overalls,szerelőruha,"Clothing, Colours",9,Clothing,noun,26
+overcoat,felöltő,"Clothing, Colours",9,Clothing,noun,27
+pyjamas,pizsama,"Clothing, Colours",9,Clothing,noun,28
+running shoes,tornacipő,"Clothing, Colours",9,Clothing,noun,29
+sandals,szandál,"Clothing, Colours",9,Clothing,noun,30
+scarf,sál,"Clothing, Colours",9,Clothing,noun,31
+shirt,ing,"Clothing, Colours",9,Clothing,noun,32
+size,méret,"Clothing, Colours",9,Clothing,noun,33
+skirt,szoknya,"Clothing, Colours",9,Clothing,noun,34
+slippers,papucs,"Clothing, Colours",9,Clothing,noun,35
+socks,zokni,"Clothing, Colours",9,Clothing,noun,36
+stockings,harisnya,"Clothing, Colours",9,Clothing,noun,37
+suit,öltöny,"Clothing, Colours",9,Clothing,noun,38
+sweatshirt,sportos pulóver,"Clothing, Colours",9,Clothing,noun,39
+T-shirt,póló,"Clothing, Colours",9,Clothing,noun,40
+tights,harisnya,"Clothing, Colours",9,Clothing,noun,41
+trousers,nadrág,"Clothing, Colours",9,Clothing,noun,42
+umbrella,esernyő,"Clothing, Colours",9,Colours,noun,43
+waistcoat,mellény,"Clothing, Colours",9,Colours,noun,44
+zip,cipzár,"Clothing, Colours",9,Colours,noun,45
+beige,drapp,"Clothing, Colours",9,Colours,adjective,46
+black,fekete,"Clothing, Colours",9,Colours,adjective,47
+blond,szőke,"Clothing, Colours",9,Colours,adjective,48
+blue,kék,"Clothing, Colours",9,Colours,adjective,49
+bright,világos,"Clothing, Colours",9,Colours,adjective,50
+brown,barna,"Clothing, Colours",9,Colours,adjective,51
+colour,szín,"Clothing, Colours",9,Colours,noun,52
+dark,sötét,"Clothing, Colours",9,Colours,adjective,53
+green,zöld,"Clothing, Colours",9,Colours,adjective,54
+grey,szürke,"Clothing, Colours",9,Colours,adjective,55
+maroon,bordó,"Clothing, Colours",9,Colours,adjective,56
+orange,narancssárga,"Clothing, Colours",9,Colours,adjective,57
+pink,rózsaszín,"Clothing, Colours",9,Colours,adjective,58
+purple,lila,"Clothing, Colours",9,Colours,adjective,59
+red,vörös,"Clothing, Colours",9,Colours,adjective,60
+white,fehér,"Clothing, Colours",9,Colours,adjective,61
+yellow,sárga,"Clothing, Colours",9,Colours,adjective,62
+account,bankszámla,Bank,10,Bank,noun,1
+account balance,számlaegyenleg,Bank,10,Bank,noun,2
+alarm,riasztó,Bank,10,Bank,noun,3
+amount,összeg,Bank,10,Bank,noun,4
+ATM,ATM,Bank,10,Bank,noun,5
+balance,egyenleg,Bank,10,Bank,noun,6
+bank,bank,Bank,10,Bank,noun,7
+bank account,bankszámla,Bank,10,Bank,noun,8
+bank statement,bankszámlakivonat,Bank,10,Bank,noun,9
+capital,tőke,Bank,10,Bank,noun,10
+cash,kézpénz,Bank,10,Bank,noun,11
+cashier,pénztáros,Bank,10,Bank,noun,12
+change,aprópénz,Bank,10,Bank,noun,13
+cheque,csekk,Bank,10,Bank,noun,14
+chequebook,csekkfüzet,Bank,10,Bank,noun,15
+coin,érme,Bank,10,Bank,noun,16
+contract,szerződés,Bank,10,Bank,noun,17
+credit,hitel,Bank,10,Bank,noun,18
+credit card,hitelkártya,Bank,10,Bank,noun,19
+currency,pénznem,Bank,10,Bank,noun,20
+current account,folyószámla,Bank,10,Bank,noun,21
+customer,ügyfél,Bank,10,Bank,noun,22
+debit card,betéti kártya,Bank,10,Bank,noun,23
+debt,adósság,Bank,10,Bank,noun,24
+deposit,betét,Bank,10,Bank,noun,25
+deposit slip,befizetési bizonylat,Bank,10,Bank,noun,26
+dollars,dollár,Bank,10,Bank,noun (plural),27
+euros,euró,Bank,10,Bank,noun (plural),28
+exchange rate,árfolyam,Bank,10,Bank,noun,29
+expenses,költségek,Bank,10,Bank,noun (plural),30
+fee,illeték,Bank,10,Bank,noun,31
+funds transfer,pénzátutalás,Bank,10,Bank,noun,32
+guard,őr,Bank,10,Bank,noun,33
+interest,kamat,Bank,10,Bank,noun,34
+invoice,számla,Bank,10,Bank,noun,35
+loan,hitel,Bank,10,Bank,noun,36
+loss,veszteség,Bank,10,Bank,noun,37
+manager,igazgató,Bank,10,Bank,noun,38
+money,pénz,Bank,10,Bank,noun,39
+money exchanger,pénzváltó,Bank,10,Bank,noun,40
+mortgage,jelzálog,Bank,10,Bank,noun,41
+payment,fizetés,Bank,10,Bank,noun,42
+percentage,százalék,Bank,10,Bank,noun,43
+profit,nyereség,Bank,10,Bank,noun,44
+purchase,vásárlás,Bank,10,Bank,noun,45
+receipt,blokk,Bank,10,Bank,noun,46
+safe,széf,Bank,10,Bank,noun,47
+safe deposit box,értékmegőrző,Bank,10,Bank,noun,48
+savings,megtakarítás,Bank,10,Bank,noun (plural),49
+savings account,megtakarítási számla,Bank,10,Bank,noun,50
+share,részvény,Bank,10,Bank,noun,51
+teller,pénztáros,Bank,10,Bank,noun,52
+to borrow,kölcsönkérni,Bank,10,Bank,verb,53
+to cash,beváltani,Bank,10,Bank,verb,54
+to change,felváltani,Bank,10,Bank,verb,55
+to deposit,letétbe helyezni,Bank,10,Bank,verb,56
+to lend,kölcsönadni,Bank,10,Bank,verb,57
+to pay,fizetni,Bank,10,Bank,verb,58
+to sign,aláírni,Bank,10,Bank,verb,59
+to transfer,átutalni,Bank,10,Bank,verb,60
+to withdraw,pénzt felvenni,Bank,10,Bank,verb,61
+transactions,tranzakciók,Bank,10,Bank,noun (plural),62
+travellers cheque,utazási csekk,Bank,10,Bank,noun,63
+value,érték,Bank,10,Bank,noun,64
+vault,páncélterem,Bank,10,Bank,noun,65
+withdrawal,pénzfelvétel,Bank,10,Bank,noun,66
+air hostess,légiutas-kísérő,Airport,11,Airport,noun,1
+airplane,repülőgép,Airport,11,Airport,noun,2
+airport,repülőtér,Airport,11,Airport,noun,3
+altitude,magasság,Airport,11,Airport,noun,4
+arrival,érkezés,Airport,11,Airport,noun,5
+boarding pass,beszállókártya,Airport,11,Airport,noun,6
+cabin,utastér,Airport,11,Airport,noun,7
+check-in,utasfelvétel,Airport,11,Airport,noun,8
+connection,csatlakozás,Airport,11,Airport,noun,9
+copilot,másodpilóta,Airport,11,Airport,noun,10
+crew,legénység,Airport,11,Airport,noun,11
+departure,indulás,Airport,11,Airport,noun,12
+destination,célállomás,Airport,11,Airport,noun,13
+direct,közvetlen,Airport,11,Airport,adjective,14
+domestic,hazai,Airport,11,Airport,adjective,15
+duty-free,vámmentes,Airport,11,Airport,adjective,16
+early,korán,Airport,11,Airport,adverb,17
+economy class,turistaosztály,Airport,11,Airport,noun,18
+emergency,vészhelyzet,Airport,11,Airport,noun,19
+exit,kijárat,Airport,11,Airport,noun,20
+first class,első osztály,Airport,11,Airport,noun,21
+flight,járat,Airport,11,Airport,noun,22
+flying,repülés,Airport,11,Airport,noun,23
+gangway,utaslépcső,Airport,11,Airport,noun,24
+gate,kapu,Airport,11,Airport,noun,25
+hangar,hangár,Airport,11,Airport,noun,26
+headphones,fejhallgató,Airport,11,Airport,noun,27
+helicopter,helikopter,Airport,11,Airport,noun,28
+helipad,helikopter-leszállóhely,Airport,11,Airport,noun,29
+information,információ,Airport,11,Airport,noun,30
+international,nemzetközi,Airport,11,Airport,adjective,31
+land,szárazföld,Airport,11,Airport,noun,32
+late,későn,Airport,11,Airport,adverb,33
+life preserver,mentőmellény,Airport,11,Airport,noun,34
+luggage,poggyász,Airport,11,Airport,noun,35
+metal detector,fémdetektor,Airport,11,Airport,noun,36
+nonstop,leszállás nélkül,Airport,11,Airport,adjective,37
+officer,tiszt,Airport,11,Airport,noun,38
+oxygen,oxigén,Airport,11,Airport,noun,39
+passenger,utas,Airport,11,Airport,noun,40
+passport,útlevél,Airport,11,Airport,noun,41
+pilot,pilóta,Airport,11,Airport,noun,42
+round trip ticket,retúrjegy,Airport,11,Airport,noun,43
+rucksack,hátizsák,Airport,11,Airport,noun,44
+runway,felszállópálya,Airport,11,Airport,noun,45
+seat,ülés,Airport,11,Airport,noun,46
+security,biztonság,Airport,11,Airport,noun,47
+single ticket,egyirányú jegy,Airport,11,Airport,noun,48
+stewardess,légikisasszony,Airport,11,Airport,noun,49
+suitcase,bőrönd,Airport,11,Airport,noun,50
+take off,felszállás,Airport,11,Airport,noun,51
+ticket,jegy,Airport,11,Airport,noun,52
+ticket agent,jegypénztáros,Airport,11,Airport,noun,53
+to board,felszállni,Airport,11,Airport,verb,54
+to book,lefoglalni,Airport,11,Airport,verb,55
+to cancel,lemondani,Airport,11,Airport,verb,56
+to carry,vinni,Airport,11,Airport,verb,57
+to check bags,leadni a poggyászt,Airport,11,Airport,verb,58
+to declare,elvámolni,Airport,11,Airport,verb,59
+to fly,repülni,Airport,11,Airport,verb,60
+to land,landolni,Airport,11,Airport,verb,61
+to sit down,leülni,Airport,11,Airport,verb,62
+to take off,felszállni,Airport,11,Airport,verb,63
+toilet,mosdó,Airport,11,Airport,noun,64
+travel agency,utazási iroda,Airport,11,Airport,noun,65
+tray,tálca,Airport,11,Airport,noun,66
+turbulence,turbulencia,Airport,11,Airport,noun,67
+weight,súly,Airport,11,Airport,noun,68
+wheel,kerék,Airport,11,Airport,noun,69
+window,ablak,Airport,11,Airport,noun,70
+wing,szárny,Airport,11,Airport,noun,71
+Africa,Afrika,"Places, Sightseeing",12,Places,noun,1
+Algeria,Algéria,"Places, Sightseeing",12,Places,noun,2
+Asia,Ázsia,"Places, Sightseeing",12,Places,noun,3
+Australia,Ausztrália,"Places, Sightseeing",12,Places,noun,4
+Austria,Ausztria,"Places, Sightseeing",12,Places,noun,5
+Belgium,Belgium,"Places, Sightseeing",12,Places,noun,6
+Canada,Kanada,"Places, Sightseeing",12,Places,noun,7
+China,Kína,"Places, Sightseeing",12,Places,noun,8
+Denmark,Dánia,"Places, Sightseeing",12,Places,noun,9
+England,Anglia,"Places, Sightseeing",12,Places,noun,10
+Europe,Európa,"Places, Sightseeing",12,Places,noun,11
+Finland,Finnország,"Places, Sightseeing",12,Places,noun,12
+France,Franciaország,"Places, Sightseeing",12,Places,noun,13
+Germany,Németország,"Places, Sightseeing",12,Places,noun,14
+Great Britain,Nagy-Britannia,"Places, Sightseeing",12,Places,noun,15
+Greece,Görögország,"Places, Sightseeing",12,Places,noun,16
+India,India,"Places, Sightseeing",12,Places,noun,17
+Ireland,Írország,"Places, Sightseeing",12,Places,noun,18
+Israel,Izrael,"Places, Sightseeing",12,Places,noun,19
+Italy,Olaszország,"Places, Sightseeing",12,Places,noun,20
+Japan,Japán,"Places, Sightseeing",12,Places,noun,21
+Luxembourg,Luxemburg,"Places, Sightseeing",12,Places,noun,22
+Morocco,Marokkó,"Places, Sightseeing",12,Places,noun,23
+Netherlands,Hollandia,"Places, Sightseeing",12,Places,noun,24
+New Zealand,Új-Zéland,"Places, Sightseeing",12,Places,noun,25
+North America,Észak-Amerika,"Places, Sightseeing",12,Places,noun,26
+Norway,Norvégia,"Places, Sightseeing",12,Places,noun,27
+Portugal,Portugália,"Places, Sightseeing",12,Places,noun,28
+Russia,Oroszország,"Places, Sightseeing",12,Places,noun,29
+Scotland,Skócia,"Places, Sightseeing",12,Places,noun,30
+Slovenia,Szlovénia,"Places, Sightseeing",12,Places,noun,31
+South Africa,Dél-Afrika,"Places, Sightseeing",12,Places,noun,32
+South America,Dél-Amerika,"Places, Sightseeing",12,Places,noun,33
+Spain,Spanyolország,"Places, Sightseeing",12,Places,noun,34
+Sweden,Svédország,"Places, Sightseeing",12,Places,noun,35
+Switzerland,Svájc,"Places, Sightseeing",12,Places,noun,36
+Tunisia,Tunézia,"Places, Sightseeing",12,Places,noun,37
+Turkey,Törökország,"Places, Sightseeing",12,Places,noun,38
+United States,Egyesült Államok,"Places, Sightseeing",12,Places,noun,39
+Wales,Wales,"Places, Sightseeing",12,Places,noun,40
+Yugoslavia,Jugoszlávia,"Places, Sightseeing",12,Places,noun,41
+atmosphere,légkör,"Places, Sightseeing",12,Sightseeing,noun,42
+bay,öböl,"Places, Sightseeing",12,Sightseeing,noun,43
+beach,strand,"Places, Sightseeing",12,Sightseeing,noun,44
+canal,csatorna,"Places, Sightseeing",12,Sightseeing,noun,45
+cape,partfok,"Places, Sightseeing",12,Sightseeing,noun,46
+cave,barlang,"Places, Sightseeing",12,Sightseeing,noun,47
+coast,tengerpart,"Places, Sightseeing",12,Sightseeing,noun,48
+countryside,vidék,"Places, Sightseeing",12,Sightseeing,noun,49
+dam,gát,"Places, Sightseeing",12,Sightseeing,noun,50
+desert,sivatag,"Places, Sightseeing",12,Sightseeing,noun,51
+earthquake,földrengés,"Places, Sightseeing",12,Sightseeing,noun,52
+environment,környezet,"Places, Sightseeing",12,Sightseeing,noun,53
+field,mező,"Places, Sightseeing",12,Sightseeing,noun,54
+forest,erdő,"Places, Sightseeing",12,Sightseeing,noun,55
+grass,fű,"Places, Sightseeing",12,Sightseeing,noun,56
+gulf,öböl,"Places, Sightseeing",12,Sightseeing,noun,57
+hill,domb,"Places, Sightseeing",12,Sightseeing,noun,58
+island,sziget,"Places, Sightseeing",12,Sightseeing,noun,59
+jungle,dzsungel,"Places, Sightseeing",12,Sightseeing,noun,60
+lake,tó,"Places, Sightseeing",12,Sightseeing,noun,61
+land,szárazföld,"Places, Sightseeing",12,Sightseeing,noun,62
+landscape,táj,"Places, Sightseeing",12,Sightseeing,noun,63
+marsh,mocsár,"Places, Sightseeing",12,Sightseeing,noun,64
+meadow,rét,"Places, Sightseeing",12,Sightseeing,noun,65
+mountain,hegy,"Places, Sightseeing",12,Sightseeing,noun,66
+nature,természet,"Places, Sightseeing",12,Sightseeing,noun,67
+ocean,óceán,"Places, Sightseeing",12,Sightseeing,noun,68
+peninsula,félsziget,"Places, Sightseeing",12,Sightseeing,noun,69
+plain,alföld,"Places, Sightseeing",12,Sightseeing,noun,70
+pond,tó,"Places, Sightseeing",12,Sightseeing,noun,71
+river,folyó,"Places, Sightseeing",12,Sightseeing,noun,72
+rock,szikla,"Places, Sightseeing",12,Sightseeing,noun,73
+sand,homok,"Places, Sightseeing",12,Sightseeing,noun,74
+sea,tenger,"Places, Sightseeing",12,Sightseeing,noun,75
+stone,kő,"Places, Sightseeing",12,Sightseeing,noun,76
+tide,árapály,"Places, Sightseeing",12,Sightseeing,noun,77
+air conditioning,légkondi,"Hotel, Postal",13,Hotel,noun,1
+balcony,erkély,"Hotel, Postal",13,Hotel,noun,2
+bed,ágy,"Hotel, Postal",13,Hotel,noun,3
+bellboy,londiner,"Hotel, Postal",13,Hotel,noun,4
+bill,számla,"Hotel, Postal",13,Hotel,noun,5
+blanket,takaró,"Hotel, Postal",13,Hotel,noun,6
+booking,foglalás,"Hotel, Postal",13,Hotel,noun,7
+breakfast,reggeli,"Hotel, Postal",13,Hotel,noun,8
+carpet,szőnyeg,"Hotel, Postal",13,Hotel,noun,9
+chair,szék,"Hotel, Postal",13,Hotel,noun,10
+check-in,bejelentkezés,"Hotel, Postal",13,Hotel,noun,11
+checkout,kijelentkezés,"Hotel, Postal",13,Hotel,noun,12
+complaint,panasz,"Hotel, Postal",13,Hotel,noun,13
+dining room,ebédlő,"Hotel, Postal",13,Hotel,noun,14
+doorman,portás,"Hotel, Postal",13,Hotel,noun,15
+entrance,bejárat,"Hotel, Postal",13,Hotel,noun,16
+exit,kijárat,"Hotel, Postal",13,Hotel,noun,17
+floor (storey),emelet,"Hotel, Postal",13,Hotel,noun,18
+garage,garázs,"Hotel, Postal",13,Hotel,noun,19
+ground floor,földszint,"Hotel, Postal",13,Hotel,noun,20
+hotel,szálloda,"Hotel, Postal",13,Hotel,noun,21
+ice,jég,"Hotel, Postal",13,Hotel,noun,22
+internet,internet,"Hotel, Postal",13,Hotel,noun,23
+key,kulcs,"Hotel, Postal",13,Hotel,noun,24
+lift,lift,"Hotel, Postal",13,Hotel,noun,25
+living room,nappali,"Hotel, Postal",13,Hotel,noun,26
+lobby,előcsarnok,"Hotel, Postal",13,Hotel,noun,27
+loo,vécé,"Hotel, Postal",13,Hotel,noun,28
+luggage,poggyász,"Hotel, Postal",13,Hotel,noun,29
+maid,szobalány,"Hotel, Postal",13,Hotel,noun,30
+manager,igazgató,"Hotel, Postal",13,Hotel,noun,31
+message,üzenet,"Hotel, Postal",13,Hotel,noun,32
+passport,útlevél,"Hotel, Postal",13,Hotel,noun,33
+pillow,párna,"Hotel, Postal",13,Hotel,noun,34
+price,ár,"Hotel, Postal",13,Hotel,noun,35
+receipt,blokk,"Hotel, Postal",13,Hotel,noun,36
+reception desk,recepció,"Hotel, Postal",13,Hotel,noun,37
+receptionist,recepciós,"Hotel, Postal",13,Hotel,noun,38
+recreation,rekreáció,"Hotel, Postal",13,Hotel,noun,39
+room,szoba,"Hotel, Postal",13,Hotel,noun,40
+room service,szobaszerviz,"Hotel, Postal",13,Hotel,noun,41
+staircase,lépcsőház,"Hotel, Postal",13,Hotel,noun,42
+stairs,lépcső,"Hotel, Postal",13,Postal,noun,43
+suite,lakosztály,"Hotel, Postal",13,Postal,noun,44
+swimming pool,uszoda,"Hotel, Postal",13,Postal,noun,45
+table,asztal,"Hotel, Postal",13,Postal,noun,46
+taxi,taxi,"Hotel, Postal",13,Postal,noun,47
+to pay,fizetni,"Hotel, Postal",13,Postal,verb,48
+view,kilátás,"Hotel, Postal",13,Postal,noun,49
+address,cím,"Hotel, Postal",13,Postal,noun,50
+airmail,légiposta,"Hotel, Postal",13,Postal,noun,51
+clerk,hivatalnok,"Hotel, Postal",13,Postal,noun,52
+courier,futár,"Hotel, Postal",13,Postal,noun,53
+envelope,boríték,"Hotel, Postal",13,Postal,noun,54
+export,kivitel,"Hotel, Postal",13,Postal,noun,55
+import,behozatal,"Hotel, Postal",13,Postal,noun,56
+letter,levél,"Hotel, Postal",13,Postal,noun,57
+letterbox,postaláda,"Hotel, Postal",13,Postal,noun,58
+money order,postautalvány,"Hotel, Postal",13,Postal,noun,59
+note,jegyzet,"Hotel, Postal",13,Postal,noun,60
+package,csomag,"Hotel, Postal",13,Postal,noun,61
+post,posta,"Hotel, Postal",13,Postal,noun,62
+post office,posta,"Hotel, Postal",13,Postal,noun,63
+postage stamp,postabélyeg,"Hotel, Postal",13,Postal,noun,64
+postman,postás,"Hotel, Postal",13,Postal,noun,65
+printed item,nyomtatvány,"Hotel, Postal",13,Postal,noun,66
+registered letter,ajánlott levél,"Hotel, Postal",13,Postal,noun,67
+reply,válasz,"Hotel, Postal",13,Postal,noun,68
+sender,küldő,"Hotel, Postal",13,Postal,noun,69
+to post,postázni,"Hotel, Postal",13,Postal,verb,70
+to send,küldeni,"Hotel, Postal",13,Postal,verb,71
+to wait,várni,"Hotel, Postal",13,Postal,verb,72
+to write,írni,"Hotel, Postal",13,Postal,verb,73
+aardvark,földimalac,"Zoo, Pharmacy",14,Zoo,noun,1
+admission,belépés,"Zoo, Pharmacy",14,Zoo,noun,2
+alligator,aligátor,"Zoo, Pharmacy",14,Zoo,noun,3
+amphibian,kétéltű,"Zoo, Pharmacy",14,Zoo,noun,4
+animal,állat,"Zoo, Pharmacy",14,Zoo,noun,5
+anteater,hangyász,"Zoo, Pharmacy",14,Zoo,noun,6
+aquarium,akvárium,"Zoo, Pharmacy",14,Zoo,noun,7
+aquatic,vízi,"Zoo, Pharmacy",14,Zoo,adjective,8
+arboreal,fán élő,"Zoo, Pharmacy",14,Zoo,adjective,9
+armadillo,tatu,"Zoo, Pharmacy",14,Zoo,noun,10
+aviary,madárház,"Zoo, Pharmacy",14,Zoo,noun,11
+baboon,pávián,"Zoo, Pharmacy",14,Zoo,noun,12
+bear,medve,"Zoo, Pharmacy",14,Zoo,noun,13
+carnivore,ragadozó,"Zoo, Pharmacy",14,Zoo,noun,14
+cheetah,gepárd,"Zoo, Pharmacy",14,Zoo,noun,15
+cougar,puma,"Zoo, Pharmacy",14,Zoo,noun,16
+crocodile,krokodil,"Zoo, Pharmacy",14,Zoo,noun,17
+dangerous,veszélyes,"Zoo, Pharmacy",14,Zoo,adjective,18
+diurnal,nappali,"Zoo, Pharmacy",14,Zoo,adjective,19
+elephant,elefánt,"Zoo, Pharmacy",14,Zoo,noun,20
+elephant enclosure,elefántkifutó,"Zoo, Pharmacy",14,Zoo,noun,21
+elephant house,elefántház,"Zoo, Pharmacy",14,Zoo,noun,22
+enclosing wall,elválasztó fal,"Zoo, Pharmacy",14,Zoo,noun,23
+fierce,vad,"Zoo, Pharmacy",14,Zoo,adjective,24
+fox,róka,"Zoo, Pharmacy",14,Zoo,noun,25
+gazelle,gazella,"Zoo, Pharmacy",14,Zoo,noun,26
+giraffe,zsiráf,"Zoo, Pharmacy",14,Zoo,noun,27
+giraffe house,zsiráfház,"Zoo, Pharmacy",14,Zoo,noun,28
+glass case,üvegvitrin,"Zoo, Pharmacy",14,Zoo,noun,29
+gorilla,gorilla,"Zoo, Pharmacy",14,Zoo,noun,30
+herbivore,növényevő,"Zoo, Pharmacy",14,Zoo,noun,31
+hippopotamus,víziló,"Zoo, Pharmacy",14,Zoo,noun,32
+hyena,hiéna,"Zoo, Pharmacy",14,Zoo,noun,33
+jaguar,jaguár,"Zoo, Pharmacy",14,Zoo,noun,34
+kangaroo,kenguru,"Zoo, Pharmacy",14,Zoo,noun,35
+koala,koala,"Zoo, Pharmacy",14,Zoo,noun,36
+leopard,leopárd,"Zoo, Pharmacy",14,Zoo,noun,37
+lion,oroszlán,"Zoo, Pharmacy",14,Zoo,noun,38
+mammal,emlős,"Zoo, Pharmacy",14,Zoo,noun,39
+monkey,majom,"Zoo, Pharmacy",14,Zoo,noun,40
+monkey house,majomház,"Zoo, Pharmacy",14,Zoo,noun,41
+nocturnal,éjszakai,"Zoo, Pharmacy",14,Zoo,adjective,42
+outdoor enclosure,kifutó,"Zoo, Pharmacy",14,Zoo,noun,43
+outside cage,külső ketrec,"Zoo, Pharmacy",14,Zoo,noun,44
+panda,panda,"Zoo, Pharmacy",14,Zoo,noun,45
+panther,párduc,"Zoo, Pharmacy",14,Zoo,noun,46
+poisonous,mérgező,"Zoo, Pharmacy",14,Zoo,adjective,47
+reptile,hüllő,"Zoo, Pharmacy",14,Zoo,noun,48
+reptile enclosure,hüllőház,"Zoo, Pharmacy",14,Zoo,noun,49
+rhinoceros,orrszarvú,"Zoo, Pharmacy",14,Zoo,noun,50
+species,faj,"Zoo, Pharmacy",14,Zoo,noun,51
+terrestrial,szárazföldi,"Zoo, Pharmacy",14,Zoo,adjective,52
+tiger,tigris,"Zoo, Pharmacy",14,Zoo,noun,53
+vertebrate,gerinces,"Zoo, Pharmacy",14,Zoo,noun,54
+wolf,farkas,"Zoo, Pharmacy",14,Zoo,noun,55
+zebra,zebra,"Zoo, Pharmacy",14,Zoo,noun,56
+zoo,állatkert,"Zoo, Pharmacy",14,Zoo,noun,57
+zoo visitor,állatkerti látogató,"Zoo, Pharmacy",14,Zoo,noun,58
+zookeeper,állatgondozó,"Zoo, Pharmacy",14,Zoo,noun,59
+antibiotic,antibiotikum,"Zoo, Pharmacy",14,Pharmacy,noun,60
+aspirin,aszpirin,"Zoo, Pharmacy",14,Pharmacy,noun,61
+bandage,kötés,"Zoo, Pharmacy",14,Pharmacy,noun,62
+cortisone,kortizon,"Zoo, Pharmacy",14,Pharmacy,noun,63
+dental floss,fogselyem,"Zoo, Pharmacy",14,Pharmacy,noun,64
+injection,injekció,"Zoo, Pharmacy",14,Pharmacy,noun,65
+insulin,inzulin,"Zoo, Pharmacy",14,Pharmacy,noun,66
+iodine,jód,"Zoo, Pharmacy",14,Pharmacy,noun,67
+laxative,hashajtó,"Zoo, Pharmacy",14,Pharmacy,noun,68
+medicine,gyógyszer,"Zoo, Pharmacy",14,Pharmacy,noun,69
+ointment,kenőcs,"Zoo, Pharmacy",14,Pharmacy,noun,70
+penicillin,penicillin,"Zoo, Pharmacy",14,Pharmacy,noun,71
+pharmacist,gyógyszerész,"Zoo, Pharmacy",14,Pharmacy,noun,72
+pharmacy,gyógyszertár,"Zoo, Pharmacy",14,Pharmacy,noun,73
+pill,tabletta,"Zoo, Pharmacy",14,Pharmacy,noun,74
+prescription,vény,"Zoo, Pharmacy",14,Pharmacy,noun,75
+syrup,szirup,"Zoo, Pharmacy",14,Pharmacy,noun,76
+tablet,tabletta,"Zoo, Pharmacy",14,Pharmacy,noun,77
+thermometer,lázmérő,"Zoo, Pharmacy",14,Pharmacy,noun,78
+vitamin,vitamin,"Zoo, Pharmacy",14,Pharmacy,noun,79

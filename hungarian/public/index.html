@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hungarian Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Hungarian Flashcards</h1>
+
+    <section class="settings">
+      <fieldset id="languages">
+        <legend>Show on front</legend>
+        <label><input type="checkbox" value="english" checked> English</label>
+        <label><input type="checkbox" value="hungarian" checked> Hungarian</label>
+      </fieldset>
+      <fieldset id="audio">
+        <legend>Audio</legend>
+        <label><input type="checkbox" id="autoplay"> Auto-play Hungarian when it is shown</label>
+        <p id="voice-info" class="voice-info"></p>
+      </fieldset>
+      <fieldset id="lists">
+        <legend>Lists</legend>
+        <div class="list-actions"><button type="button" id="all-lists" class="link">Select all lists</button></div>
+      </fieldset>
+    </section>
+
+    <p id="status" class="status">Loading words…</p>
+
+    <div id="card" class="card" role="button" tabindex="0" aria-live="polite" aria-disabled="true">
+      <div class="card-inner">
+        <div class="face front"></div>
+        <div class="face back"></div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="reset" type="button" class="secondary" disabled>Reset progress</button>
+      <button id="next" type="button" disabled>Next card →</button>
+    </div>
+    <p class="hint">Click the card (or press Space) to flip. Press → or Enter for the next card. Press S or 🔊 to hear the Hungarian.</p>
+    <p class="hint">Answers include the word type. Verbs are given in the infinitive (<i>enni</i> "to eat"). Not sure how a word sounds? Read the <button type="button" id="guide-link" class="link">Hungarian pronunciation guide</button>.</p>
+  </main>
+
+  <dialog id="pron-guide" class="guide" aria-labelledby="guide-title">
+    <div class="guide-head">
+      <h2 id="guide-title">How to read Hungarian</h2>
+      <button type="button" class="guide-close" aria-label="Close">✕</button>
+    </div>
+
+    <p>Hungarian spelling is very regular: each letter or letter group has one sound, and every letter is pronounced. The main things to learn are the <strong>vowel lengths</strong> shown by accents, the <strong>two-letter consonants</strong> (<i>sz, cs, gy</i>…), and that <strong>stress always falls on the first syllable</strong>. Press 🔊 to hear an example.</p>
+
+    <h3>Vowels</h3>
+    <p>Accents mark long vowels. A long vowel is held about twice as long, and for <i>a/á</i> and <i>e/é</i> the sound changes too. Length can change the meaning, so it matters.</p>
+    <table class="examples">
+      <thead><tr><th>Letter</th><th>Sounds like</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>a</td><td>A short, rounded "o" as in British "h<u>o</u>t".</td><td>hat (six) <button type="button" class="say" data-speak="hat">🔊</button></td></tr>
+        <tr><td>á</td><td>"f<u>a</u>ther", long and open.</td><td>ház (house) <button type="button" class="say" data-speak="ház">🔊</button></td></tr>
+        <tr><td>e</td><td>"b<u>e</u>t", a little more open.</td><td>egy (one) <button type="button" class="say" data-speak="egy">🔊</button></td></tr>
+        <tr><td>é</td><td>"caf<u>é</u>" held long, without the glide of English "day".</td><td>kék (blue) <button type="button" class="say" data-speak="kék">🔊</button></td></tr>
+        <tr><td>i, í</td><td>"s<u>i</u>t" / "s<u>ee</u>"</td><td>kilenc, víz <button type="button" class="say" data-speak="kilenc, víz">🔊</button></td></tr>
+        <tr><td>o, ó</td><td>"<u>o</u>r" without the r; <i>ó</i> held long, never "oh-oo".</td><td>bor, ló <button type="button" class="say" data-speak="bor, ló">🔊</button></td></tr>
+        <tr><td>u, ú</td><td>"p<u>u</u>t" / "f<u>oo</u>d"</td><td>kutya, új <button type="button" class="say" data-speak="kutya, új">🔊</button></td></tr>
+        <tr><td>ö, ő</td><td>Say "e" with rounded lips, like German <i>ö</i> or the vowel in French "p<u>eu</u>". <i>ő</i> is the long one.</td><td>öt, ősz <button type="button" class="say" data-speak="öt, ősz">🔊</button></td></tr>
+        <tr><td>ü, ű</td><td>Say "ee" with rounded lips, like German <i>ü</i> or French "t<u>u</u>". <i>ű</i> is the long one.</td><td>fül, tű <button type="button" class="say" data-speak="fül, tű">🔊</button></td></tr>
+      </tbody>
+    </table>
+    <p class="note">Long and short change the word: <i>kor</i> "age" vs <i>kór</i> "disease"; <i>tör</i> "breaks" vs <i>tőr</i> "dagger". <button type="button" class="say" data-speak="kor, kór, tör, tőr">🔊</button></p>
+
+    <h3>Consonants</h3>
+    <p>Most consonants are as in English. These are the ones that differ. Two-letter combinations are single sounds and count as one letter in the alphabet.</p>
+    <table class="examples">
+      <thead><tr><th>Spelling</th><th>Sounds like</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>s</td><td>"<u>sh</u>oe": the opposite of English.</td><td>só (salt) <button type="button" class="say" data-speak="só">🔊</button></td></tr>
+        <tr><td>sz</td><td>"<u>s</u>ee"</td><td>szem (eye) <button type="button" class="say" data-speak="szem">🔊</button></td></tr>
+        <tr><td>zs</td><td>"mea<u>s</u>ure"</td><td>zsiráf <button type="button" class="say" data-speak="zsiráf">🔊</button></td></tr>
+        <tr><td>c</td><td>"ca<u>ts</u>"</td><td>cukor (sugar) <button type="button" class="say" data-speak="cukor">🔊</button></td></tr>
+        <tr><td>cs</td><td>"<u>ch</u>urch"</td><td>csésze (cup) <button type="button" class="say" data-speak="csésze">🔊</button></td></tr>
+        <tr><td>dz, dzs</td><td>"a<u>dz</u>e", "<u>j</u>am"</td><td>edz, dzsungel <button type="button" class="say" data-speak="edz, dzsungel">🔊</button></td></tr>
+        <tr><td>gy</td><td>A soft "d", like the "d y" in "di<u>d y</u>ou" said quickly.</td><td>egy, magyar <button type="button" class="say" data-speak="egy, magyar">🔊</button></td></tr>
+        <tr><td>ty</td><td>A soft "t", like "ge<u>t y</u>ou" said quickly.</td><td>kutya (dog) <button type="button" class="say" data-speak="kutya">🔊</button></td></tr>
+        <tr><td>ny</td><td>"ca<u>ny</u>on"</td><td>nyolc (eight) <button type="button" class="say" data-speak="nyolc">🔊</button></td></tr>
+        <tr><td>j, ly</td><td>Both are "<u>y</u>es".</td><td>jég, folyó <button type="button" class="say" data-speak="jég, folyó">🔊</button></td></tr>
+        <tr><td>g</td><td>Always hard, as in "<u>g</u>o".</td><td>gomba (mushroom) <button type="button" class="say" data-speak="gomba">🔊</button></td></tr>
+        <tr><td>r</td><td>A tapped or rolled r.</td><td>répa, piros <button type="button" class="say" data-speak="répa, piros">🔊</button></td></tr>
+        <tr><td>h</td><td>As in English; silent at the end of a few words.</td><td>hal, méh <button type="button" class="say" data-speak="hal, méh">🔊</button></td></tr>
+      </tbody>
+    </table>
+    <p class="note"><i>szó</i> "word" vs <i>só</i> "salt": mixing up <i>sz</i> and <i>s</i> is the most common learner mistake. <button type="button" class="say" data-speak="szó, só">🔊</button></p>
+
+    <h4>Double consonants</h4>
+    <p>A doubled consonant is held longer, and this can change the word: <i>tol</i> "pushes" vs <i>toll</i> "pen"; <i>kasza</i> "scythe" vs <i>kassza</i> "till". A doubled two-letter sound doubles only its first letter: <i>ssz</i>, <i>ggy</i>, <i>ccs</i>. <button type="button" class="say" data-speak="tol, toll, kasza, kassza">🔊</button></p>
+
+    <h3>Stress and rhythm</h3>
+    <ul>
+      <li><b>Stress is always on the first syllable</b>, however long the word: <i>KÖNYV-szek-rény, TI-zen-ket-tő, MOS-to-ha-a-pa</i>. <button type="button" class="say" data-speak="könyvszekrény, tizenkettő, mostohaapa">🔊</button></li>
+      <li><b>Accents are not stress marks.</b> They show length only, so <i>ká-vé</i> is stressed on <i>ká</i> even though <i>é</i> is long too. <button type="button" class="say" data-speak="kávé">🔊</button></li>
+      <li><b>Unstressed vowels keep their full sound.</b> They are not reduced to "uh" as in English.</li>
+      <li><b>Long compounds</b> are common: <i>hűtő + szekrény</i> = <i>hűtőszekrény</i> "refrigerator". Break them into their parts to read them.</li>
+    </ul>
+
+    <h3>Vowel harmony</h3>
+    <p>Hungarian words are either "back" (with <i>a, á, o, ó, u, ú</i>) or "front" (with <i>e, é, i, í, ö, ő, ü, ű</i>), and endings change to match: <i>házban</i> "in the house" but <i>kertben</i> "in the garden". You will see this as soon as you go beyond single words. <button type="button" class="say" data-speak="házban, kertben">🔊</button></p>
+    <p class="note">The English sounds above are approximations. Use 🔊 on the cards to hear each word.</p>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
