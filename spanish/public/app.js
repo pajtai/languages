@@ -1,0 +1,418 @@
+(() => {
+  const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+  const STORAGE_KEY = 'spanish-cefr-flashcards-settings';
+  const PROGRESS_KEY = 'spanish-cefr-flashcards-progress';
+
+  const card = document.getElementById('card');
+  const front = card.querySelector('.front');
+  const back = card.querySelector('.back');
+  const nextBtn = document.getElementById('next');
+  const resetBtn = document.getElementById('reset');
+  const statusEl = document.getElementById('status');
+  const languagesEl = document.getElementById('languages');
+  const levelsEl = document.getElementById('levels');
+  const autoplayEl = document.getElementById('autoplay');
+  const voiceInfoEl = document.getElementById('voice-info');
+  const speech = 'speechSynthesis' in window ? window.speechSynthesis : null;
+
+  let words = [];
+  let deck = [];
+  let deckSize = 0;
+  let current = null;
+  let currentPrompt = null;
+  let voice = null;
+
+  // Parses CSV with quoted fields ("a, b" and "" escapes).
+  function parseCSV(text) {
+    const rows = [];
+    let row = [];
+    let field = '';
+    let inQuotes = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (inQuotes) {
+        if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
+        else if (c === '"') inQuotes = false;
+        else field += c;
+      } else if (c === '"') inQuotes = true;
+      else if (c === ',') { row.push(field); field = ''; }
+      else if (c === '\n' || c === '\r') {
+        if (c === '\r' && text[i + 1] === '\n') i++;
+        row.push(field); field = '';
+        if (row.length > 1 || row[0] !== '') rows.push(row);
+        row = [];
+      } else field += c;
+    }
+    if (field !== '' || row.length) { row.push(field); rows.push(row); }
+    return rows;
+  }
+
+  function loadSettings() {
+    try {
+      const s = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      if (s && s.languages && s.languages.length && s.levels && s.levels.length) return s;
+    } catch (e) { /* ignore bad saved settings */ }
+    return { languages: ['english', 'spanish'], levels: ['A1'], autoplay: false };
+  }
+
+  function checkedValues(container) {
+    return [...container.querySelectorAll('input:checked')].map((i) => i.value);
+  }
+
+  function saveSettings() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      languages: checkedValues(languagesEl),
+      levels: checkedValues(levelsEl),
+      autoplay: autoplayEl.checked,
+    }));
+  }
+
+  function shuffle(arr) {
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  // Builds a shuffled deck so no card repeats until every selected word has been shown.
+  function buildDeck() {
+    const levels = new Set(checkedValues(levelsEl));
+    deck = shuffle(words.filter((w) => levels.has(w.level)));
+    deckSize = deck.length;
+  }
+
+  // Progress is stored per level combination, so switching levels and back resumes the round.
+  function comboKey() {
+    return checkedValues(levelsEl).join(',');
+  }
+
+  function readProgress() {
+    try {
+      return JSON.parse(localStorage.getItem(PROGRESS_KEY)) || {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function saveProgress() {
+    if (!current) return;
+    const all = readProgress();
+    all[comboKey()] = {
+      size: deckSize,
+      remaining: deck.map((w) => w.id),
+      current: current.id,
+      prompt: currentPrompt,
+    };
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+  }
+
+  function clearProgress() {
+    const all = readProgress();
+    delete all[comboKey()];
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+  }
+
+  // Restores the saved round for the selected levels; returns false if there is none
+  // or it no longer matches the word list (e.g. the CSV was edited).
+  function restoreProgress() {
+    const saved = readProgress()[comboKey()];
+    if (!saved || !Array.isArray(saved.remaining)) return false;
+    const byId = new Map(words.map((w) => [w.id, w]));
+    const remaining = saved.remaining.map((id) => byId.get(id));
+    const cur = byId.get(saved.current);
+    if (!cur || remaining.some((w) => !w) || remaining.length >= saved.size) return false;
+    deck = remaining;
+    deckSize = saved.size;
+    current = cur;
+    const languages = checkedValues(languagesEl);
+    renderCard(languages.includes(saved.prompt) ? saved.prompt : pickPrompt());
+    return true;
+  }
+
+  // Shows the saved round if there is one, otherwise starts a new one.
+  function startOrResume() {
+    if (!restoreProgress()) {
+      buildDeck();
+      showNext();
+    }
+  }
+
+  function el(cls, text) {
+    const span = document.createElement('span');
+    span.className = cls;
+    span.textContent = text;
+    return span;
+  }
+
+  // Prefers a Spain Spanish voice, then any other Spanish voice (e.g. Mexican).
+  function pickVoice() {
+    if (!speech) return;
+    const voices = speech.getVoices();
+    const lang = (v) => v.lang.replace('_', '-').toLowerCase();
+    voice = voices.find((v) => lang(v) === 'es-es')
+      || voices.find((v) => lang(v).startsWith('es'))
+      || null;
+    if (voice) voiceInfoEl.textContent = `Voice: ${voice.name} (${voice.lang})`;
+    else if (voices.length) voiceInfoEl.textContent = 'No Spanish voice found on this device; the browser will try its default.';
+  }
+
+  // Makes a list entry speakable: drops notes in parentheses such as "(de policía)"
+  // and reads both alternatives of a pair ("vacante / puesto" -> "vacante, puesto").
+  function speechText(spanish) {
+    return spanish
+      .replace(/\([^)]*\)/g, ' ')
+      .replace(/\s*\/\s*/g, ', ')
+      .replace(/\.\.\.|…/g, ' … ')
+      .replace(/\s+/g, ' ')
+      .replace(/^[\s,]+|[\s,]+$/g, '');
+  }
+
+  function speak(word) {
+    if (!word) return;
+    speakText(speechText(word.spanish));
+  }
+
+  function speakText(text) {
+    if (!speech || !text) return;
+    speech.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = voice ? voice.lang : 'es-ES';
+    if (voice) u.voice = voice;
+    u.rate = 0.85;
+    speech.speak(u);
+  }
+
+  function speakButton() {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'speak';
+    btn.textContent = '🔊';
+    btn.title = 'Play Spanish audio (S)';
+    btn.setAttribute('aria-label', 'Play Spanish audio');
+    btn.hidden = !speech;
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      speak(current);
+    });
+    return btn;
+  }
+
+  // Word type, example sentence and its translation, shown on the answer side.
+  function details(word) {
+    const parts = [];
+    if (word.type) parts.push(el('type', word.type));
+    if (word.example) {
+      const ex = el('example', word.example);
+      ex.lang = 'es';
+      const say = document.createElement('button');
+      say.type = 'button';
+      say.className = 'say';
+      say.textContent = '🔊';
+      say.title = 'Play the example sentence';
+      say.setAttribute('aria-label', 'Play the example sentence');
+      say.hidden = !speech;
+      say.addEventListener('click', (e) => {
+        e.stopPropagation();
+        speakText(word.example);
+      });
+      ex.append(' ', say);
+      parts.push(ex);
+      if (word.exampleEnglish) parts.push(el('example-en', word.exampleEnglish));
+    }
+    return parts;
+  }
+
+  function spanish(word) {
+    const span = el('es', word.spanish);
+    span.lang = 'es';
+    return span;
+  }
+
+  function renderFace(face, word, side, label) {
+    face.replaceChildren(el('meta', `${word.level} · ${word.topic}`), el('label', label));
+    if (side === 'english') {
+      face.append(el('en', word.english), speakButton());
+    } else if (side === 'spanish') {
+      face.append(spanish(word), speakButton());
+    } else if (side === 'spanish-answer') {
+      face.append(spanish(word), ...details(word), speakButton());
+    } else {
+      face.append(el('en', word.english), ...details(word), speakButton());
+    }
+  }
+
+  function pickPrompt() {
+    const languages = checkedValues(languagesEl);
+    return languages[Math.floor(Math.random() * languages.length)];
+  }
+
+  function showNext() {
+    if (!deck.length) buildDeck();
+    if (!deck.length) return;
+    current = deck.pop();
+    renderCard(pickPrompt());
+    saveProgress();
+  }
+
+  function renderCard(prompt) {
+    currentPrompt = prompt;
+    if (speech) speech.cancel();
+
+    // Reset to the front without animating, so the new answer is never glimpsed.
+    const inner = card.querySelector('.card-inner');
+    inner.style.transition = 'none';
+    card.classList.remove('flipped');
+    void inner.offsetWidth;
+    inner.style.transition = '';
+
+    if (prompt === 'english') {
+      renderFace(front, current, 'english', 'English');
+      renderFace(back, current, 'spanish-answer', 'Spanish');
+    } else {
+      renderFace(front, current, 'spanish', 'Spanish');
+      renderFace(back, current, 'english-answer', 'English');
+    }
+
+    const seen = deckSize - deck.length;
+    statusEl.textContent = `Card ${seen} of ${deckSize} in this round`;
+    if (prompt === 'spanish' && autoplayEl.checked) speak(current);
+  }
+
+  function flip() {
+    if (!current) return;
+    const flipped = card.classList.toggle('flipped');
+    // With an English prompt the Spanish is on the back, so play it on reveal.
+    if (flipped && currentPrompt === 'english' && autoplayEl.checked) speak(current);
+  }
+
+  // Keeps at least one box checked in a group; returns false if the change was undone.
+  function enforceOne(container, input) {
+    if (!container.querySelector('input:checked')) {
+      input.checked = true;
+      return false;
+    }
+    return true;
+  }
+
+  function buildLevelCheckboxes(settings) {
+    for (const level of LEVELS) {
+      const count = words.filter((w) => w.level === level).length;
+      const label = document.createElement('label');
+      const input = document.createElement('input');
+      input.type = 'checkbox';
+      input.value = level;
+      input.checked = settings.levels.includes(level);
+      label.append(input, ` ${level} `, el('count', `(${count})`));
+      levelsEl.append(label);
+    }
+  }
+
+  const guide = document.getElementById('pron-guide');
+
+  function setupGuide() {
+    document.getElementById('guide-link').addEventListener('click', () => {
+      guide.showModal();
+      guide.scrollTop = 0;
+    });
+    guide.querySelector('.guide-close').addEventListener('click', () => guide.close());
+    // Backdrop clicks target the dialog itself, but so do clicks on its padding,
+    // so close only when the click is outside the dialog's box.
+    guide.addEventListener('click', (e) => {
+      if (e.target === guide) {
+        const r = guide.getBoundingClientRect();
+        const outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        if (outside) guide.close();
+        return;
+      }
+      const say = e.target.closest('[data-speak]');
+      if (say) speakText(say.dataset.speak);
+    });
+    if (!speech) guide.querySelectorAll('.say').forEach((b) => { b.hidden = true; });
+  }
+
+  async function init() {
+    const settings = loadSettings();
+    for (const input of languagesEl.querySelectorAll('input')) {
+      input.checked = settings.languages.includes(input.value);
+    }
+    autoplayEl.checked = !!settings.autoplay;
+    autoplayEl.addEventListener('change', saveSettings);
+    if (speech) {
+      pickVoice();
+      speech.addEventListener('voiceschanged', pickVoice);
+    } else {
+      autoplayEl.disabled = true;
+      voiceInfoEl.textContent = 'This browser does not support speech playback.';
+    }
+
+    try {
+      const res = await fetch('cefr-dictionary.csv');
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const rows = parseCSV(await res.text());
+      const header = rows.shift();
+      const idx = (name) => header.indexOf(name);
+      words = rows.map((r) => ({
+        english: r[idx('English')],
+        spanish: r[idx('Spanish')],
+        type: r[idx('Word Type')],
+        topic: r[idx('Topic')],
+        example: r[idx('Example')],
+        exampleEnglish: r[idx('Example (English)')],
+        level: r[idx('Level')],
+        listNum: r[idx('List #')],
+      }));
+      // Stable id for saved progress: level plus position in that level's list.
+      words.forEach((w, i) => { w.id = w.listNum ? `${w.level}#${w.listNum}` : `#${i}`; });
+    } catch (err) {
+      statusEl.textContent = `Could not load the word list (${err.message}).`;
+      return;
+    }
+
+    buildLevelCheckboxes(settings);
+
+    languagesEl.addEventListener('change', (e) => {
+      if (!enforceOne(languagesEl, e.target)) {
+        statusEl.textContent = 'At least one language must stay checked.';
+        return;
+      }
+      saveSettings();
+      // Re-draw the current card with the new language choice rather than skipping it.
+      renderCard(pickPrompt());
+      saveProgress();
+    });
+
+    levelsEl.addEventListener('change', (e) => {
+      if (!enforceOne(levelsEl, e.target)) {
+        statusEl.textContent = 'At least one level must stay checked.';
+        return;
+      }
+      saveSettings();
+      startOrResume();
+    });
+
+    card.addEventListener('click', flip);
+    setupGuide();
+    nextBtn.addEventListener('click', showNext);
+    resetBtn.addEventListener('click', () => {
+      if (!window.confirm('Reset progress and start a new shuffled round for the selected levels?')) return;
+      clearProgress();
+      buildDeck();
+      showNext();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'INPUT' || guide.open) return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === ' ') { e.preventDefault(); flip(); }
+      else if (e.key === 's' || e.key === 'S') { e.preventDefault(); speak(current); }
+      else if (e.key === 'ArrowRight' || e.key === 'Enter') { e.preventDefault(); showNext(); }
+    });
+
+    card.setAttribute('aria-disabled', 'false');
+    nextBtn.disabled = false;
+    resetBtn.disabled = false;
+    startOrResume();
+  }
+
+  init();
+})();

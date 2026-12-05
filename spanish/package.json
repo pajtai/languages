@@ -1,0 +1,9 @@
+{
+  "name": "spanish-cefr-flashcards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flashcard quiz for Spanish CEFR vocabulary (A1 to C1)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

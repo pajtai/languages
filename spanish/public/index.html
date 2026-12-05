@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spanish CEFR Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Spanish CEFR Flashcards</h1>
+
+    <section class="settings">
+      <fieldset id="languages">
+        <legend>Show on front</legend>
+        <label><input type="checkbox" value="english" checked> English</label>
+        <label><input type="checkbox" value="spanish" checked> Spanish</label>
+      </fieldset>
+      <fieldset id="levels">
+        <legend>Levels</legend>
+      </fieldset>
+      <fieldset id="audio">
+        <legend>Audio</legend>
+        <label><input type="checkbox" id="autoplay"> Auto-play Spanish when it is shown</label>
+        <p id="voice-info" class="voice-info"></p>
+      </fieldset>
+    </section>
+
+    <p id="status" class="status">Loading words…</p>
+
+    <div id="card" class="card" role="button" tabindex="0" aria-live="polite" aria-disabled="true">
+      <div class="card-inner">
+        <div class="face front"></div>
+        <div class="face back"></div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="reset" type="button" class="secondary" disabled>Reset progress</button>
+      <button id="next" type="button" disabled>Next card →</button>
+    </div>
+    <p class="hint">Click the card (or press Space) to flip. Press → or Enter for the next card. Press S or 🔊 to hear the Spanish.</p>
+    <p class="hint">Answers include the word type and an example sentence with its translation. Not sure how a word sounds? Read the <button type="button" id="guide-link" class="link">Spanish pronunciation guide</button>.</p>
+  </main>
+
+  <dialog id="pron-guide" class="guide" aria-labelledby="guide-title">
+    <div class="guide-head">
+      <h2 id="guide-title">How to read Spanish</h2>
+      <button type="button" class="guide-close" aria-label="Close">✕</button>
+    </div>
+
+    <p>Spanish is spelled almost exactly as it sounds: once you know the rules below, you can pronounce nearly any word you read. The main things to learn are the <strong>five pure vowels</strong>, a handful of <strong>consonants</strong> that differ from English, and the <strong>stress rules</strong> that written accents mark. Press 🔊 to hear an example.</p>
+
+    <h3>Vowels</h3>
+    <p>There are only five vowel sounds. They are short, pure (no glide, unlike English "go" or "day") and never reduced to "uh", even when unstressed.</p>
+    <table class="examples">
+      <thead><tr><th>Letter</th><th>Sounds like</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>a</td><td>"f<u>a</u>ther", but short.</td><td>casa <button type="button" class="say" data-speak="casa">🔊</button></td></tr>
+        <tr><td>e</td><td>"b<u>e</u>t"</td><td>mesa <button type="button" class="say" data-speak="mesa">🔊</button></td></tr>
+        <tr><td>i, y (alone)</td><td>"s<u>ee</u>", short. The word <i>y</i> ("and") sounds the same.</td><td>libro, y <button type="button" class="say" data-speak="libro, y">🔊</button></td></tr>
+        <tr><td>o</td><td>"<u>o</u>r" without the r: never "oh-oo".</td><td>como <button type="button" class="say" data-speak="como">🔊</button></td></tr>
+        <tr><td>u</td><td>"f<u>oo</u>d", short.</td><td>luna <button type="button" class="say" data-speak="luna">🔊</button></td></tr>
+      </tbody>
+    </table>
+
+    <h4>Vowel pairs</h4>
+    <p>When <i>i</i> or <i>u</i> sits next to another vowel, they usually blend into one syllable: <i>i</i> becomes a "y" sound and <i>u</i> a "w" sound.</p>
+    <table class="examples">
+      <thead><tr><th>Spelling</th><th>Sounds like</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>ie, ia, io</td><td>"<u>ye</u>s", "<u>ya</u>", "<u>yo</u>"</td><td>tiene, familia <button type="button" class="say" data-speak="tiene, familia">🔊</button></td></tr>
+        <tr><td>ue, ua</td><td>"<u>we</u>t", "<u>wa</u>tch"</td><td>bueno, agua <button type="button" class="say" data-speak="bueno, agua">🔊</button></td></tr>
+        <tr><td>ai / ay, ei / ey</td><td>"<u>eye</u>", "s<u>ay</u>"</td><td>hay, rey <button type="button" class="say" data-speak="hay, rey">🔊</button></td></tr>
+        <tr><td>oi / oy, au</td><td>"b<u>oy</u>", "c<u>ow</u>"</td><td>hoy, auto <button type="button" class="say" data-speak="hoy, auto">🔊</button></td></tr>
+      </tbody>
+    </table>
+    <p class="note">An accent on the <i>i</i> or <i>u</i> keeps the two vowels in separate syllables: <i>día</i> is "DEE-a", <i>país</i> is "pa-EES". <button type="button" class="say" data-speak="día, país">🔊</button></p>
+
+    <h3>Consonants</h3>
+    <table class="examples">
+      <thead><tr><th>Spelling</th><th>Sounds like</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>b, v</td><td>The same sound. A normal "b" at the start of a phrase or after <i>m/n</i>; between vowels the lips barely touch, giving a soft "b".</td><td>vamos, uva <button type="button" class="say" data-speak="vamos, uva">🔊</button></td></tr>
+        <tr><td>c (+ e, i), z</td><td>"<u>th</u>ink" in most of Spain; "<u>s</u>" in Latin America and southern Spain. Otherwise <i>c</i> is "k".</td><td>cena, zapato, casa <button type="button" class="say" data-speak="cena, zapato, casa">🔊</button></td></tr>
+        <tr><td>ch</td><td>"<u>ch</u>urch"</td><td>chico <button type="button" class="say" data-speak="chico">🔊</button></td></tr>
+        <tr><td>d</td><td>Tongue against the teeth. Between vowels and at the end of a word it softens to the "th" in "<u>th</u>is".</td><td>dedo, nada, ciudad <button type="button" class="say" data-speak="dedo, nada, ciudad">🔊</button></td></tr>
+        <tr><td>g (+ e, i), j</td><td>A rough "h", like the <i>ch</i> in Scottish "lo<u>ch</u>".</td><td>gente, jamón <button type="button" class="say" data-speak="gente, jamón">🔊</button></td></tr>
+        <tr><td>g, gu</td><td>Hard "<u>g</u>o" before <i>a, o, u</i>. In <i>gue, gui</i> the <i>u</i> is silent; write <i>güe, güi</i> to pronounce it.</td><td>gato, guitarra, pingüino <button type="button" class="say" data-speak="gato, guitarra, pingüino">🔊</button></td></tr>
+        <tr><td>h</td><td>Always silent.</td><td>hola, hacer <button type="button" class="say" data-speak="hola, hacer">🔊</button></td></tr>
+        <tr><td>ll, y</td><td>"<u>y</u>es" in most places (in Argentina and Uruguay closer to "sh").</td><td>llamar, yo <button type="button" class="say" data-speak="llamar, yo">🔊</button></td></tr>
+        <tr><td>ñ</td><td>"<u>ny</u>" as in "ca<u>ny</u>on".</td><td>año, España <button type="button" class="say" data-speak="año, España">🔊</button></td></tr>
+        <tr><td>qu</td><td>"<u>k</u>"; the <i>u</i> is silent.</td><td>queso, quince <button type="button" class="say" data-speak="queso, quince">🔊</button></td></tr>
+        <tr><td>r</td><td>A single quick tap, like the <i>tt</i> in American "be<u>tt</u>er".</td><td>pero, caro <button type="button" class="say" data-speak="pero, caro">🔊</button></td></tr>
+        <tr><td>rr, initial r</td><td>A rolled (trilled) r. A single <i>r</i> is also rolled at the start of a word and after <i>l, n, s</i>.</td><td>perro, rojo <button type="button" class="say" data-speak="perro, rojo">🔊</button></td></tr>
+        <tr><td>s</td><td>Always "<u>s</u>", never "z".</td><td>casa <button type="button" class="say" data-speak="casa">🔊</button></td></tr>
+        <tr><td>x</td><td>"<u>ks</u>". In some place names (<i>México, Oaxaca</i>) it is the rough "h" of <i>j</i>.</td><td>examen, México <button type="button" class="say" data-speak="examen, México">🔊</button></td></tr>
+        <tr><td>p, t, k</td><td>No puff of air, unlike English. <i>t</i> is made with the tongue on the teeth.</td><td>pato, tomate <button type="button" class="say" data-speak="pato, tomate">🔊</button></td></tr>
+      </tbody>
+    </table>
+    <p class="note"><i>pero</i> ("but") vs <i>perro</i> ("dog"): the tap or the trill changes the word. <button type="button" class="say" data-speak="pero, perro">🔊</button></p>
+
+    <h3>Stress and written accents</h3>
+    <ul>
+      <li><b>Ends in a vowel, <i>n</i> or <i>s</i>:</b> stress the second-to-last syllable: <i>CA-sa, HA-blan, LI-bros</i>. <button type="button" class="say" data-speak="casa, hablan, libros">🔊</button></li>
+      <li><b>Ends in any other consonant:</b> stress the last syllable: <i>ha-BLAR, ciu-DAD, es-pa-ÑOL</i>. <button type="button" class="say" data-speak="hablar, ciudad, español">🔊</button></li>
+      <li><b>A written accent overrides both rules</b> and marks the stressed syllable: <i>ca-FÉ, can-CIÓN, ÁR-bol, te-LÉ-fo-no</i>. <button type="button" class="say" data-speak="café, canción, árbol, teléfono">🔊</button></li>
+      <li><b>Accents also tell short words apart</b> without changing the sound: <i>el</i> "the" / <i>él</i> "he", <i>tu</i> "your" / <i>tú</i> "you", <i>si</i> "if" / <i>sí</i> "yes", <i>que</i> "that" / <i>qué</i> "what".</li>
+      <li><b>Moving the stress can change the meaning:</b> <i>papa</i> "potato" vs <i>papá</i> "dad"; <i>hablo</i> "I speak" vs <i>habló</i> "he spoke". <button type="button" class="say" data-speak="papa, papá, hablo, habló">🔊</button></li>
+    </ul>
+
+    <h3>Punctuation</h3>
+    <p>Questions and exclamations open with an upside-down mark, so you know the tone from the start: <i>¿Cómo estás?</i>, <i>¡Qué bien!</i> <button type="button" class="say" data-speak="¿Cómo estás? ¡Qué bien!">🔊</button></p>
+    <p class="note">The English sounds above are approximations. Use 🔊 on the cards to hear each word.</p>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
