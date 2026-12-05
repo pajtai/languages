@@ -35,20 +35,6 @@ All apps work the same way:
 | → / Enter | Next card |
 | S | Play audio |
 
-## Files
-
-| Path | Purpose |
-|---|---|
-| `index.html` | Landing page linking the apps (published site root) |
-| `<language>/server.js` | Minimal static server for `public/` and the CSV |
-| `<language>/public/` | The app: markup and pronunciation guide, JavaScript, styles |
-| `mandarin/tocfl-dictionary.csv` | Mandarin word list loaded by the app |
-| `french/cefr-dictionary.csv` | French word list loaded by the app |
-| `spanish/cefr-dictionary.csv` | Spanish word list loaded by the app |
-| `hungarian/hungarian-dictionary.csv` | Hungarian word list loaded by the app |
-| `*-dictionary.md` | The same lists as Markdown tables, by level or list, for reading |
-| `.github/workflows/pages.yml` | GitHub Pages deployment |
-
 ## Data
 
 Each CSV can be edited or re-exported (for example from Google Sheets) as long as the column headers are kept. Sort on `Level Order` for beginner-to-advanced order (`Category Order` for Hungarian).
