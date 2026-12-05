@@ -1,11 +1,13 @@
 (() => {
   const LEVELS = ['Novice 1', 'Novice 2', 'Level 1', 'Level 2', 'Level 3', 'Level 4'];
   const STORAGE_KEY = 'tocfl-flashcards-settings';
+  const PROGRESS_KEY = 'tocfl-flashcards-progress';
 
   const card = document.getElementById('card');
   const front = card.querySelector('.front');
   const back = card.querySelector('.back');
   const nextBtn = document.getElementById('next');
+  const resetBtn = document.getElementById('reset');
   const statusEl = document.getElementById('status');
   const languagesEl = document.getElementById('languages');
   const levelsEl = document.getElementById('levels');
@@ -80,6 +82,62 @@
     deckSize = deck.length;
   }
 
+  // Progress is stored per level combination, so switching levels and back resumes the round.
+  function comboKey() {
+    return checkedValues(levelsEl).join(',');
+  }
+
+  function readProgress() {
+    try {
+      return JSON.parse(localStorage.getItem(PROGRESS_KEY)) || {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function saveProgress() {
+    if (!current) return;
+    const all = readProgress();
+    all[comboKey()] = {
+      size: deckSize,
+      remaining: deck.map((w) => w.id),
+      current: current.id,
+      prompt: currentPrompt,
+    };
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+  }
+
+  function clearProgress() {
+    const all = readProgress();
+    delete all[comboKey()];
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+  }
+
+  // Restores the saved round for the selected levels; returns false if there is none
+  // or it no longer matches the word list (e.g. the CSV was edited).
+  function restoreProgress() {
+    const saved = readProgress()[comboKey()];
+    if (!saved || !Array.isArray(saved.remaining)) return false;
+    const byId = new Map(words.map((w) => [w.id, w]));
+    const remaining = saved.remaining.map((id) => byId.get(id));
+    const cur = byId.get(saved.current);
+    if (!cur || remaining.some((w) => !w) || remaining.length >= saved.size) return false;
+    deck = remaining;
+    deckSize = saved.size;
+    current = cur;
+    const languages = checkedValues(languagesEl);
+    renderCard(languages.includes(saved.prompt) ? saved.prompt : pickPrompt());
+    return true;
+  }
+
+  // Shows the saved round if there is one, otherwise starts a new one.
+  function startOrResume() {
+    if (!restoreProgress()) {
+      buildDeck();
+      showNext();
+    }
+  }
+
   function el(cls, text) {
     const span = document.createElement('span');
     span.className = cls;
@@ -143,13 +201,20 @@
     }
   }
 
+  function pickPrompt() {
+    const languages = checkedValues(languagesEl);
+    return languages[Math.floor(Math.random() * languages.length)];
+  }
+
   function showNext() {
     if (!deck.length) buildDeck();
     if (!deck.length) return;
     current = deck.pop();
+    renderCard(pickPrompt());
+    saveProgress();
+  }
 
-    const languages = checkedValues(languagesEl);
-    const prompt = languages[Math.floor(Math.random() * languages.length)];
+  function renderCard(prompt) {
     currentPrompt = prompt;
     if (speech) speech.cancel();
 
@@ -252,7 +317,10 @@
         pinyin: r[idx('Pinyin')],
         traditional: r[idx('Traditional')],
         level: r[idx('Level')],
+        listNum: r[idx('List #')],
       }));
+      // Stable id for saved progress: level plus position in that level's list.
+      words.forEach((w, i) => { w.id = w.listNum ? `${w.level}#${w.listNum}` : `#${i}`; });
     } catch (err) {
       statusEl.textContent = `Could not load the word list (${err.message}).`;
       return;
@@ -266,7 +334,9 @@
         return;
       }
       saveSettings();
-      showNext();
+      // Re-draw the current card with the new language choice rather than skipping it.
+      renderCard(pickPrompt());
+      saveProgress();
     });
 
     levelsEl.addEventListener('change', (e) => {
@@ -275,13 +345,18 @@
         return;
       }
       saveSettings();
-      buildDeck();
-      showNext();
+      startOrResume();
     });
 
     card.addEventListener('click', flip);
     setupGuide();
     nextBtn.addEventListener('click', showNext);
+    resetBtn.addEventListener('click', () => {
+      if (!window.confirm('Reset progress and start a new shuffled round for the selected levels?')) return;
+      clearProgress();
+      buildDeck();
+      showNext();
+    });
     document.addEventListener('keydown', (e) => {
       if (e.target.tagName === 'INPUT' || guide.open) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
@@ -292,8 +367,8 @@
 
     card.setAttribute('aria-disabled', 'false');
     nextBtn.disabled = false;
-    buildDeck();
-    showNext();
+    resetBtn.disabled = false;
+    startOrResume();
   }
 
   init();

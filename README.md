@@ -16,7 +16,7 @@ Requires Node.js. There are no dependencies to install.
 - **Cards:** each card has English on one side and Chinese traditional characters on the other. The pinyin is always on the side not intially shown. You can control whether to see as the initial side English, Chinese, or both.
 - **Audio:** 🔊 on both sides of a card plays the Mandarin word through the Web Speech API. It prefers a `zh-TW` voice (for example, Mei-Jia on macOS). Optional auto-play speaks the word when the Mandarin side is shown.
 - **Pinyin guide:** the "pinyin" link in the footer opens an explanation of tones, tone changes, consonants and vowel sounds, with audio examples.
-- **Saved settings:** checkbox choices are stored in `localStorage`.
+- **Saved progress:** checkbox choices and each level combination's round (remaining deck, current card) are stored in `localStorage`, so a reload resumes where you left off. **Reset progress** starts a new shuffled round for the selected levels.
 
 | Key | Action |
 |---|---|
