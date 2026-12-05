@@ -1,0 +1,9 @@
+{
+  "name": "french-cefr-flashcards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flashcard quiz for French CEFR vocabulary (A1 to C2)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

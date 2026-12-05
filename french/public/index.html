@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>French CEFR Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>French CEFR Flashcards</h1>
+
+    <section class="settings">
+      <fieldset id="languages">
+        <legend>Show on front</legend>
+        <label><input type="checkbox" value="english" checked> English</label>
+        <label><input type="checkbox" value="french" checked> French</label>
+      </fieldset>
+      <fieldset id="levels">
+        <legend>Levels</legend>
+      </fieldset>
+      <fieldset id="audio">
+        <legend>Audio</legend>
+        <label><input type="checkbox" id="autoplay"> Auto-play French when it is shown</label>
+        <p id="voice-info" class="voice-info"></p>
+      </fieldset>
+    </section>
+
+    <p id="status" class="status">Loading words…</p>
+
+    <div id="card" class="card" role="button" tabindex="0" aria-live="polite" aria-disabled="true">
+      <div class="card-inner">
+        <div class="face front"></div>
+        <div class="face back"></div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="reset" type="button" class="secondary" disabled>Reset progress</button>
+      <button id="next" type="button" disabled>Next card →</button>
+    </div>
+    <p class="hint">Click the card (or press Space) to flip. Press → or Enter for the next card. Press S or 🔊 to hear the French.</p>
+    <p class="hint">Answers include the word type and, where available, an example sentence. Not sure how a word sounds? Read the <button type="button" id="guide-link" class="link">French pronunciation guide</button>.</p>
+  </main>
+
+  <dialog id="pron-guide" class="guide" aria-labelledby="guide-title">
+    <div class="guide-head">
+      <h2 id="guide-title">How to read French</h2>
+      <button type="button" class="guide-close" aria-label="Close">✕</button>
+    </div>
+
+    <p>French spelling is more regular than it looks: once you know the patterns, most words can be read correctly. The big differences from English are <strong>silent letters</strong>, <strong>nasal vowels</strong>, sounds that <strong>link across words</strong>, and an <strong>even rhythm</strong>. Press 🔊 to hear an example.</p>
+
+    <h3>Rhythm and stress</h3>
+    <p>Syllables are all about the same length, and the stress falls lightly on the <b>last syllable</b> of a word or phrase: <i>res-tau-<b>rant</b></i>, <i>je voudrais un ca-<b>fé</b></i>. Vowels keep their full sound even when unstressed, and do not glide (French <i>é</i> is a pure "ay", not "ay-ee").</p>
+
+    <h3>Vowels</h3>
+    <table class="examples">
+      <thead><tr><th>Spelling</th><th>Sounds like</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>a, à, â</td><td>"f<u>a</u>ther", but short.</td><td>ami <button type="button" class="say" data-speak="ami">🔊</button></td></tr>
+        <tr><td>é, -er, -ez</td><td>"<u>ay</u>" with no glide.</td><td>été, parler, nez <button type="button" class="say" data-speak="été, parler, nez">🔊</button></td></tr>
+        <tr><td>è, ê, ai, -et</td><td>"b<u>e</u>d"</td><td>mère, fête, lait <button type="button" class="say" data-speak="mère, fête, lait">🔊</button></td></tr>
+        <tr><td>e (no accent)</td><td>A weak "uh" at the end of a syllable (<i>le, petit</i>), often dropped in speech. Silent at the end of a word (<i>table</i>). Before two consonants it is "eh" (<i>merci</i>).</td><td>le petit, table <button type="button" class="say" data-speak="le petit, table">🔊</button></td></tr>
+        <tr><td>i, î, y</td><td>"s<u>ee</u>"</td><td>lit, stylo <button type="button" class="say" data-speak="lit, stylo">🔊</button></td></tr>
+        <tr><td>o, ô, au, eau</td><td>"<u>oh</u>" with no glide. In a syllable ending in a consonant, <i>o</i> is more open, like "<u>o</u>r" (<i>porte</i>).</td><td>beau, eau, porte <button type="button" class="say" data-speak="beau, eau, porte">🔊</button></td></tr>
+        <tr><td>u, û</td><td>No English equivalent: say "ee" with your lips rounded for "oo".</td><td>tu, rue <button type="button" class="say" data-speak="tu, rue">🔊</button></td></tr>
+        <tr><td>ou, où</td><td>"f<u>oo</u>d"</td><td>vous, tout <button type="button" class="say" data-speak="vous, tout">🔊</button></td></tr>
+        <tr><td>eu, œu</td><td>"uh" with rounded lips: closed at the end of a word (<i>deux</i>), more open before a consonant (<i>peur, sœur</i>).</td><td>deux, peur <button type="button" class="say" data-speak="deux, peur">🔊</button></td></tr>
+        <tr><td>oi</td><td>"<u>wa</u>"</td><td>moi, trois <button type="button" class="say" data-speak="moi, trois">🔊</button></td></tr>
+        <tr><td>ui</td><td>A quick "<u>wee</u>", starting from French <i>u</i>.</td><td>huit, nuit <button type="button" class="say" data-speak="huit, nuit">🔊</button></td></tr>
+        <tr><td>ill, -il</td><td>Usually "y" after a vowel or in <i>-ille</i>. Exceptions: <i>ville, mille, tranquille</i> have an "l".</td><td>fille, travail <button type="button" class="say" data-speak="fille, travail">🔊</button></td></tr>
+      </tbody>
+    </table>
+
+    <h3>Nasal vowels</h3>
+    <p>When a vowel is followed by <i>n</i> or <i>m</i> in the same syllable, the <i>n/m</i> is not pronounced; instead the vowel goes through the nose.</p>
+    <table class="examples">
+      <thead><tr><th>Spelling</th><th>Sounds like</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>an, am, en, em</td><td>A nasal "ah", as in "<u>on</u>" said through the nose.</td><td>enfant, chambre <button type="button" class="say" data-speak="enfant, chambre">🔊</button></td></tr>
+        <tr><td>on, om</td><td>A nasal "oh", with rounded lips.</td><td>bon, nom <button type="button" class="say" data-speak="bon, nom">🔊</button></td></tr>
+        <tr><td>in, im, ain, ein, un</td><td>A nasal version of the <i>a</i> in "b<u>a</u>nk". Most speakers in France say <i>un</i> the same way.</td><td>vin, pain, un <button type="button" class="say" data-speak="vin, pain, un">🔊</button></td></tr>
+      </tbody>
+    </table>
+    <p class="note">Not nasal when the <i>n/m</i> is followed by a vowel or doubled: <i>bon</i> is nasal but <i>bonne</i> is not; <i>un</i> is nasal but <i>une</i> is not. <button type="button" class="say" data-speak="bon, bonne, un, une">🔊</button></p>
+
+    <h3>Consonants</h3>
+    <table class="examples">
+      <thead><tr><th>Spelling</th><th>Sounds like</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>r</td><td>Made at the back of the throat, close to a light gargle. Never the English tongue-curled <i>r</i>.</td><td>rouge, Paris <button type="button" class="say" data-speak="rouge, Paris">🔊</button></td></tr>
+        <tr><td>j, ge, gi</td><td>The <i>s</i> in "plea<u>s</u>ure".</td><td>je, rouge <button type="button" class="say" data-speak="je, rouge">🔊</button></td></tr>
+        <tr><td>g (+ a, o, u), gu</td><td>Hard "<u>g</u>o". The <i>u</i> in <i>gu</i> before <i>e/i</i> is silent.</td><td>gare, guide <button type="button" class="say" data-speak="gare, guide">🔊</button></td></tr>
+        <tr><td>c (+ e, i, y), ç</td><td>"<u>s</u>". Otherwise <i>c</i> is "k".</td><td>ce, garçon, café <button type="button" class="say" data-speak="ce, garçon, café">🔊</button></td></tr>
+        <tr><td>ch</td><td>"<u>sh</u>"</td><td>chat <button type="button" class="say" data-speak="chat">🔊</button></td></tr>
+        <tr><td>gn</td><td>"<u>ny</u>" as in "ca<u>ny</u>on".</td><td>montagne <button type="button" class="say" data-speak="montagne">🔊</button></td></tr>
+        <tr><td>h</td><td>Always silent.</td><td>homme, hôtel <button type="button" class="say" data-speak="homme, hôtel">🔊</button></td></tr>
+        <tr><td>qu</td><td>"<u>k</u>", not "kw".</td><td>qui, quatre <button type="button" class="say" data-speak="qui, quatre">🔊</button></td></tr>
+        <tr><td>th</td><td>"<u>t</u>"</td><td>thé <button type="button" class="say" data-speak="thé">🔊</button></td></tr>
+        <tr><td>s, ss</td><td>A single <i>s</i> between vowels is "z"; <i>ss</i> is "s".</td><td>poison, poisson <button type="button" class="say" data-speak="poison, poisson">🔊</button></td></tr>
+        <tr><td>-tion</td><td>"<u>s</u>yon"</td><td>nation <button type="button" class="say" data-speak="nation">🔊</button></td></tr>
+        <tr><td>p, t, k</td><td>No puff of air, unlike English.</td><td>petit, table <button type="button" class="say" data-speak="petit, table">🔊</button></td></tr>
+      </tbody>
+    </table>
+
+    <h3>Silent letters</h3>
+    <ul>
+      <li><b>Final consonants</b> are usually silent, especially <i>d, p, s, t, x, z</i>: <i>grand, beaucoup, temps, petit, deux, nez</i>. <button type="button" class="say" data-speak="grand, beaucoup, temps, petit, deux, nez">🔊</button></li>
+      <li><b>"CaReFuL":</b> final <i>c, r, f, l</i> are usually pronounced: <i>sac, mer, neuf, sel</i>. <button type="button" class="say" data-speak="sac, mer, neuf, sel">🔊</button> But the <i>r</i> in the verb ending <i>-er</i> is silent: <i>parler</i>.</li>
+      <li><b>Verb ending -ent</b> (they …) is silent: <i>ils parlent</i> sounds like <i>il parle</i>. <button type="button" class="say" data-speak="ils parlent">🔊</button></li>
+      <li><b>Final -e</b> is silent but makes the consonant before it heard: <i>petit</i> (silent t) vs <i>petite</i> (t heard). <button type="button" class="say" data-speak="petit, petite">🔊</button></li>
+    </ul>
+
+    <h3>Linking words</h3>
+    <ul>
+      <li><b>Liaison:</b> a silent final consonant is pronounced before a word starting with a vowel or silent <i>h</i>. <i>s</i> and <i>x</i> sound like "z", <i>d</i> like "t": <i>les amis</i> (lé-z-ami), <i>vous avez</i>, <i>un grand homme</i>. It is required after articles, pronouns and numbers, and never made after <i>et</i>. <button type="button" class="say" data-speak="les amis, vous avez, un grand homme">🔊</button></li>
+      <li><b>Enchaînement:</b> a pronounced final consonant runs into the next vowel: <i>il a</i> sounds like "i-la", <i>elle arrive</i> like "è-la-rive". <button type="button" class="say" data-speak="il a, elle arrive">🔊</button></li>
+      <li><b>Elision:</b> short words drop their vowel before a vowel and take an apostrophe: <i>le ami → l'ami</i>, <i>je ai → j'ai</i>, <i>ce est → c'est</i>. <button type="button" class="say" data-speak="l'ami, j'ai, c'est">🔊</button></li>
+    </ul>
+
+    <h3>Accents</h3>
+    <table>
+      <thead><tr><th>Mark</th><th>Effect</th></tr></thead>
+      <tbody>
+        <tr><td>é</td><td>Acute: always "ay" (<i>été</i>).</td></tr>
+        <tr><td>è</td><td>Grave on <i>e</i>: open "eh" (<i>mère</i>). On <i>à</i> and <i>où</i> it only tells words apart (<i>a</i> "has" vs <i>à</i> "to").</td></tr>
+        <tr><td>â ê î ô û</td><td>Circumflex: often marks a lost <i>s</i> (<i>forêt</i> ↔ forest, <i>hôpital</i> ↔ hospital). <i>ê</i> is "eh"; <i>ô</i> is a closed "oh".</td></tr>
+        <tr><td>ë ï ü</td><td>Diaeresis: say the vowel separately from the one before it (<i>Noël, naïf</i>).</td></tr>
+        <tr><td>ç</td><td>Cedilla: <i>c</i> sounds like "s" before <i>a, o, u</i> (<i>garçon, ça</i>).</td></tr>
+      </tbody>
+    </table>
+    <p class="note">The English sounds above are approximations. Use 🔊 on the cards to hear each word.</p>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

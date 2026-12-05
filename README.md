@@ -1,37 +1,71 @@
-# Mandard Flashcards (TOCFL)
+# Language Flashcards
 
-A browser flashcard quiz for the [TOCFL](https://lmit.edu.tw/lc/tocfl) vocabulary lists (Novice 1 to Level 4, 4,741 words). It uses Traditional characters, Taiwan pinyin and Mandarin text-to-speech.
+Browser flashcard quizzes with text-to-speech, one app per language:
+
+- **Mandarin:** the [TOCFL](https://lmit.edu.tw/lc/tocfl) vocabulary lists (Novice 1 to Level 4, 4,741 words), with Traditional characters and Taiwan pinyin.
+- **French:** [CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) vocabulary (A1 to C2, 2,068 words), with word types and example sentences.
 
 ## Quick start
 
 ```sh
-npm start            # http://localhost:3000
-PORT=8080 npm start  # use a different port
+cd mandarin && npm start   # http://localhost:3000
+cd french && npm start     # http://localhost:3001
+PORT=8080 npm start        # use a different port
 ```
 
 Requires Node.js. There are no dependencies to install.
 
 ## Features
 
-- **Cards:** each card has English on one side and Chinese traditional characters on the other. The pinyin is always on the side not intially shown. You can control whether to see as the initial side English, Chinese, or both.
-- **Audio:** 🔊 on both sides of a card plays the Mandarin word through the Web Speech API. It prefers a `zh-TW` voice (for example, Mei-Jia on macOS). Optional auto-play speaks the word when the Mandarin side is shown.
-- **Pinyin guide:** the "pinyin" link in the footer opens an explanation of tones, tone changes, consonants and vowel sounds, with audio examples.
+Both apps work the same way:
+
+- **Cards:** each card has English on one side and the target language on the other. Checkboxes choose whether the front shows English, the target language, or a random mix. The answer side adds pronunciation help: pinyin for Mandarin, and the word type plus an example sentence for French.
+- **Levels:** any combination of levels can be selected.
+- **Audio:** 🔊 on both sides of a card plays the word through the Web Speech API. Mandarin prefers a `zh-TW` voice (for example, Mei-Jia on macOS) and French an `fr-FR` voice (for example, Thomas). French example sentences have their own 🔊. Optional auto-play speaks the word when the target-language side is shown.
+- **Pronunciation guide:** the link in the footer opens a guide with audio examples. The Mandarin guide covers tones, tone changes, consonants and vowel sounds. The French guide covers vowels, nasal vowels, consonants, silent letters, liaison and accents.
 - **Saved progress:** checkbox choices and each level combination's round (remaining deck, current card) are stored in `localStorage`, so a reload resumes where you left off. **Reset progress** starts a new shuffled round for the selected levels.
 
 | Key | Action |
 |---|---|
 | Space | Flip card |
 | → / Enter | Next card |
-| S | Play Mandarin audio |
+| S | Play audio |
 
-**Source:** [Mandarin Zest TOCFL vocabulary lists](https://www.mandarinzest.com/tocfl-vocab-lists-pdf/)
+## Files
+
+| Path | Purpose |
+|---|---|
+| `index.html` | Landing page linking the apps (published site root) |
+| `<language>/server.js` | Minimal static server for `public/` and the CSV |
+| `<language>/public/` | The app: markup and pronunciation guide, JavaScript, styles |
+| `mandarin/tocfl-dictionary.csv` | Mandarin word list loaded by the app |
+| `french/cefr-dictionary.csv` | French word list loaded by the app |
+| `*-dictionary.md` | The same lists as Markdown tables, by level, for reading |
+| `.github/workflows/pages.yml` | GitHub Pages deployment |
+
+## Data
+
+Each CSV can be edited or re-exported (for example from Google Sheets) as long as the column headers are kept. Sort on `Level Order` for beginner-to-advanced order.
+
+- **Mandarin columns:** `English, Pinyin, Traditional, Level, Level Order, Word Type, List #`. Alternate forms are separated by ` / ` (`你 / 妳`) and optional characters are in parentheses (`小孩(子)`). Speech reads the first form with the optional characters included.
+- **French columns:** `English, French, Level, Level Order, Word Type, Topic, Example, List #`. Nouns include an article, with (m)/(f) where the article does not show the gender. Pairs are written `beau / belle`. Speech skips text in parentheses and reads both forms of a pair.
+
+**Sources:**
+- [Mandarin Zest TOCFL vocabulary lists](https://www.mandarinzest.com/tocfl-vocab-lists-pdf/), parsed from the PDFs.
+- [Lexique French vocabulary lists](https://lexiquefrench.com/course/vocabulary). A word that appears at several levels is kept only at the lowest one, and a French word with two meanings gets two entries.
+
+## Publishing
+
+`.github/workflows/pages.yml` deploys to GitHub Pages on every push to `main`: the landing page at the site root, and each app at `/mandarin/` and `/french/`. In the repo settings, Pages must be set to **Source: GitHub Actions**.
 
 ## Known issues
-- A few definitions are wrong in the source lists themselves, for example 處 chǔ "MW for places". They are kept as published.
+
+- A few Mandarin definitions are wrong in the source lists themselves, for example 處 chǔ "MW for places". They are kept as published.
 - The missing definition for 示威 was filled in as "To demonstrate, protest".
 
 ## Limitations
 
 - **Voices:** audio quality and voice choice depend on the operating system and browser. The voice in use is shown in the Audio settings box.
-- **Multiple readings:** text-to-speech can misread characters that have more than one pronunciation (for example 中 zhōng / zhòng). The pinyin on the card is correct.
+- **Multiple readings:** Mandarin text-to-speech can misread characters that have more than one pronunciation (for example 中 zhōng / zhòng). The pinyin on the card is correct.
+- **Liaison:** French text-to-speech reads each card on its own, so it cannot show liaison with a following word.
 - **First card:** Chrome blocks speech until you have interacted with the page, so auto-play may skip the first card after a reload.

@@ -24,12 +24,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # The site is static: the files in public/ plus the word list CSV.
+      # Each app is static: its public/ files plus its word list CSV.
+      # Published as /mandarin/ and /french/, with a landing page at the root.
       - name: Assemble site
         run: |
-          mkdir _site
-          cp -R public/. _site/
-          cp tocfl-dictionary.csv _site/
+          mkdir -p _site/mandarin _site/french
+          cp index.html _site/
+          cp -R mandarin/public/. _site/mandarin/
+          cp mandarin/tocfl-dictionary.csv _site/mandarin/
+          cp -R french/public/. _site/french/
+          cp french/cefr-dictionary.csv _site/french/
 
       - uses: actions/configure-pages@v5
 
