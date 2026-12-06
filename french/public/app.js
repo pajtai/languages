@@ -8,6 +8,7 @@
   const back = card.querySelector('.back');
   const nextBtn = document.getElementById('next');
   const resetBtn = document.getElementById('reset');
+  const prevBtn = document.getElementById('prev');
   const statusEl = document.getElementById('status');
   const languagesEl = document.getElementById('languages');
   const levelsEl = document.getElementById('levels');
@@ -18,6 +19,8 @@
   let words = [];
   let deck = [];
   let deckSize = 0;
+  // Cards already shown this round, oldest first, for the Previous button: { word, prompt }.
+  let history = [];
   let current = null;
   let currentPrompt = null;
   let voice = null;
@@ -80,6 +83,8 @@
     const levels = new Set(checkedValues(levelsEl));
     deck = shuffle(words.filter((w) => levels.has(w.level)));
     deckSize = deck.length;
+    history = [];
+    current = null;
   }
 
   // Progress is stored per level combination, so switching levels and back resumes the round.
@@ -103,6 +108,7 @@
       remaining: deck.map((w) => w.id),
       current: current.id,
       prompt: currentPrompt,
+      history: history.map((h) => ({ id: h.word.id, prompt: h.prompt })),
     };
     localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
   }
@@ -125,6 +131,9 @@
     deck = remaining;
     deckSize = saved.size;
     current = cur;
+    history = (Array.isArray(saved.history) ? saved.history : [])
+      .map((h) => ({ word: byId.get(h.id), prompt: h.prompt }))
+      .filter((h) => h.word);
     const languages = checkedValues(languagesEl);
     renderCard(languages.includes(saved.prompt) ? saved.prompt : pickPrompt());
     return true;
@@ -249,8 +258,20 @@
   function showNext() {
     if (!deck.length) buildDeck();
     if (!deck.length) return;
+    if (current) history.push({ word: current, prompt: currentPrompt });
     current = deck.pop();
     renderCard(pickPrompt());
+    saveProgress();
+  }
+
+  // Goes back one card; the card being left returns to the top of the deck, so Next shows it again.
+  function showPrev() {
+    if (!history.length) return;
+    deck.push(current);
+    const prev = history.pop();
+    current = prev.word;
+    const languages = checkedValues(languagesEl);
+    renderCard(languages.includes(prev.prompt) ? prev.prompt : pickPrompt());
     saveProgress();
   }
 
@@ -275,6 +296,7 @@
 
     const seen = deckSize - deck.length;
     statusEl.textContent = `Card ${seen} of ${deckSize} in this round`;
+    prevBtn.disabled = !history.length;
     if (prompt === 'french' && autoplayEl.checked) speak(current);
   }
 
@@ -392,6 +414,7 @@
     card.addEventListener('click', flip);
     setupGuide();
     nextBtn.addEventListener('click', showNext);
+    prevBtn.addEventListener('click', showPrev);
     resetBtn.addEventListener('click', () => {
       if (!window.confirm('Reset progress and start a new shuffled round for the selected levels?')) return;
       clearProgress();
@@ -404,6 +427,7 @@
       if (e.key === ' ') { e.preventDefault(); flip(); }
       else if (e.key === 's' || e.key === 'S') { e.preventDefault(); speak(current); }
       else if (e.key === 'ArrowRight' || e.key === 'Enter') { e.preventDefault(); showNext(); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); showPrev(); }
     });
 
     card.setAttribute('aria-disabled', 'false');

@@ -33,6 +33,7 @@ All apps work the same way:
 |---|---|
 | Space | Flip card |
 | → / Enter | Next card |
+| ← | Previous card |
 | S | Play audio |
 
 ## Data
