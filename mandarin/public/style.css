@@ -13,7 +13,10 @@ main {
   padding: 24px 16px 48px;
 }
 
-h1 { margin: 0 0 16px; font-size: 1.6rem; }
+h1 { margin: 0 0 16px; font-size: 1.6rem; display: flex; align-items: center; gap: 10px; }
+
+.home { display: inline-flex; color: #888; border-radius: 6px; padding: 2px; }
+.home:hover { color: #333; background: #e6e0d4; }
 
 .settings {
   display: flex;
