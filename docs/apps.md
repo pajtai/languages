@@ -1,0 +1,46 @@
+# How the apps are built
+
+## Layout
+
+```
+index.html                landing page that links to the four apps
+<language>/
+  server.js               minimal static server for public/ plus the CSV (no dependencies)
+  package.json            npm start -> node server.js
+  <dictionary>.csv        the word list (see data.md)
+  public/index.html       page, settings, card, buttons, pronunciation guide
+  public/app.js           all behavior
+  public/style.css        styles; each app has its own accent colour
+```
+
+The four apps are near-copies of each other. They differ in field names, rendering of the answer side, voice choice and the pronunciation guide. **A change to shared behavior (modes, buttons, keys, saved progress) has to be made in all four `public/` folders.**
+
+The Hungarian app uses themed lists (`listsEl`, `w.list`) where the others use levels (`levelsEl`, `w.level`), and it has a **Select all lists** link.
+
+## Ports
+
+| App | Port |
+|---|---|
+| Mandarin | 3000 |
+| French | 3001 |
+| Spanish | 3002 |
+| Hungarian | 3003 |
+
+`PORT=8080 npm start` overrides it. Each app runs on its own, so locally the house icon (`../`) just reloads the same app; it links to the landing page only on GitHub Pages.
+
+## Audio
+
+Speech uses the browser's Web Speech API. Each app picks a voice for its language and shows it in the **Audio** box:
+
+- **Mandarin:** prefers `zh-TW` (for example Mei-Jia on macOS), then `zh-CN`, then any other `zh` voice except Hong Kong ones.
+- **French:** `fr-FR` (for example Thomas).
+- **Spanish:** `es-ES` (for example Jorge or Mónica).
+- **Hungarian:** `hu-HU` (for example Mariska or Tünde).
+
+**Limitations:**
+
+- Audio quality and the available voices depend on the operating system and browser.
+- Mandarin text-to-speech can misread characters with more than one reading (for example 中 zhōng / zhòng). The pinyin on the card is correct.
+- French cards are read on their own, so liaison with a following word is not heard.
+- Chrome blocks speech until you have interacted with the page, so auto-play may skip the first card after a reload.
+- Chrome's speech can stop working without an error after the browser has been running for weeks. Incognito windows share the same process, so they are silent too. Quitting Chrome completely (⌘Q) and reopening it fixes it. On macOS, `say "test"` in a terminal checks whether system speech works.
