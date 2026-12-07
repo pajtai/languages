@@ -2,21 +2,26 @@
   const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
   const STORAGE_KEY = 'spanish-cefr-flashcards-settings';
   const PROGRESS_KEY = 'spanish-cefr-flashcards-progress';
+  const SRS_KEY = 'spanish-cefr-flashcards-srs';
 
   const card = document.getElementById('card');
   const front = card.querySelector('.front');
   const back = card.querySelector('.back');
   const nextBtn = document.getElementById('next');
+  const gotBtn = document.getElementById('got');
+  const repeatBtn = document.getElementById('repeat');
   const resetBtn = document.getElementById('reset');
   const prevBtn = document.getElementById('prev');
   const statusEl = document.getElementById('status');
   const languagesEl = document.getElementById('languages');
   const levelsEl = document.getElementById('levels');
   const autoplayEl = document.getElementById('autoplay');
+  const srsEl = document.getElementById('srs-mode');
   const voiceInfoEl = document.getElementById('voice-info');
   const speech = 'speechSynthesis' in window ? window.speechSynthesis : null;
 
   let words = [];
+  // One shuffled pass (spaced repetition off).
   let deck = [];
   let deckSize = 0;
   // Cards already shown this round, oldest first, for the Previous button: { word, prompt }.
@@ -55,7 +60,7 @@
       const s = JSON.parse(localStorage.getItem(STORAGE_KEY));
       if (s && s.languages && s.languages.length && s.levels && s.levels.length) return s;
     } catch (e) { /* ignore bad saved settings */ }
-    return { languages: ['english', 'spanish'], levels: ['A1'], autoplay: false };
+    return { languages: ['english', 'spanish'], levels: ['A1'], autoplay: false, srs: true };
   }
 
   function checkedValues(container) {
@@ -67,7 +72,120 @@
       languages: checkedValues(languagesEl),
       levels: checkedValues(levelsEl),
       autoplay: autoplayEl.checked,
+      srs: srsEl.checked,
     }));
+  }
+
+  // ---- Spaced repetition ----
+  // Gaps are counted in cards, not time. "Repeat" brings a word back after MIN_GAP
+  // other cards; each "Got it" doubles the word's gap (a new word starts at 2 x MIN_GAP).
+  // A word is one card whichever side is shown first.
+  const MIN_GAP = 5;
+
+  // Saved state:
+  //   count:   cards graded so far; the clock that gaps are measured on
+  //   cards:   { key: [due, gap] } for each word graded at least once
+  //   current, prompt: the card on screen, so a reload shows it again
+  let srs = { count: 0, cards: {}, current: null, prompt: null };
+
+  function loadSrs() {
+    try {
+      const s = JSON.parse(localStorage.getItem(SRS_KEY));
+      if (s && typeof s.count === 'number' && s.cards) srs = { ...srs, ...s };
+    } catch (e) { /* ignore bad saved progress */ }
+  }
+
+  function saveSrs() {
+    srs.current = current ? current.key : null;
+    srs.prompt = currentPrompt;
+    localStorage.setItem(SRS_KEY, JSON.stringify(srs));
+  }
+
+  // One key per English-Spanish pair, so a word listed twice is learned once.
+  function assignKeys() {
+    const first = new Map();
+    for (const w of words) {
+      const pair = `${w.english}\u0000${w.spanish}`;
+      if (!first.has(pair)) first.set(pair, w.id);
+      w.key = first.get(pair);
+    }
+  }
+
+  // The words in the selected levels, one per key.
+  function pool() {
+    const selected = new Set(checkedValues(levelsEl));
+    const m = new Map();
+    for (const w of words) if (selected.has(w.level) && !m.has(w.key)) m.set(w.key, w);
+    return m;
+  }
+
+  // Next card: the most overdue word, else a random new word,
+  // else (all seen, none due) the word due soonest.
+  function pickCard(cards, skipKey) {
+    let soonest = null;
+    const fresh = [];
+    for (const w of cards.values()) {
+      if (w.key === skipKey) continue;
+      const s = srs.cards[w.key];
+      if (!s) fresh.push(w);
+      else if (!soonest || s[0] < srs.cards[soonest.key][0]) soonest = w;
+    }
+    if (soonest && srs.cards[soonest.key][0] <= srs.count) return soonest;
+    if (fresh.length) return fresh[Math.floor(Math.random() * fresh.length)];
+    return soonest || cards.get(skipKey) || null;
+  }
+
+  function showCard(word, prompt) {
+    current = word;
+    const languages = checkedValues(languagesEl);
+    renderCard(languages.includes(prompt) ? prompt : pickPrompt());
+    saveSrs();
+  }
+
+  function nextCard() {
+    showCard(pickCard(pool(), current && current.key));
+  }
+
+  function grade(gotIt) {
+    if (!current) return;
+    const before = srs.cards[current.key] || null;
+    const gap = gotIt ? (before ? before[1] : MIN_GAP) * 2 : MIN_GAP;
+    // Graded as card number `count`; due once `gap` more cards have been graded.
+    srs.cards[current.key] = [srs.count + gap + 1, gap];
+    srs.count++;
+    nextCard();
+  }
+
+  // Forgets the selected levels' words, so they come back as new words.
+  function resetSelected() {
+    const keys = pool();
+    for (const k of keys.keys()) delete srs.cards[k];
+    current = null;
+    nextCard();
+  }
+
+  // After a levels change, keeps the current card if it is still selected.
+  function srsSelectionChanged() {
+    if (current && pool().has(current.key)) srsStatus();
+    else nextCard();
+  }
+
+  function srsResume() {
+    const saved = srs.current && pool().get(srs.current);
+    if (saved) showCard(saved, srs.prompt);
+    else nextCard();
+  }
+
+  function srsStatus() {
+    let seen = 0;
+    let due = 0;
+    const cards = pool();
+    for (const k of cards.keys()) {
+      const s = srs.cards[k];
+      if (s) { seen++; if (s[0] <= srs.count) due++; }
+    }
+    const tag = current && srs.cards[current.key] ? 'Review' : 'New word';
+    statusEl.textContent = `${tag} · ${seen} of ${cards.size} words seen · ${due} due`;
   }
 
   function shuffle(arr) {
@@ -145,6 +263,64 @@
       buildDeck();
       showNext();
     }
+  }
+
+  function showNext() {
+    if (!deck.length) buildDeck();
+    if (!deck.length) return;
+    if (current) history.push({ word: current, prompt: currentPrompt });
+    current = deck.pop();
+    renderCard(pickPrompt());
+    saveProgress();
+  }
+
+  // Goes back one card; the card being left returns to the top of the deck, so Next shows it again.
+  function showPrev() {
+    if (!history.length) return;
+    deck.push(current);
+    const prev = history.pop();
+    current = prev.word;
+    const languages = checkedValues(languagesEl);
+    renderCard(languages.includes(prev.prompt) ? prev.prompt : pickPrompt());
+    saveProgress();
+  }
+
+  function roundStatus() {
+    const seen = deckSize - deck.length;
+    statusEl.textContent = `Card ${seen} of ${deckSize} in this round`;
+    prevBtn.disabled = !history.length;
+  }
+
+  // ---- Mode: spaced repetition (checked) or one shuffled pass through the words ----
+  const useSrs = () => srsEl.checked;
+
+  function updateStatus() {
+    if (useSrs()) srsStatus();
+    else roundStatus();
+  }
+
+  function saveState() {
+    if (useSrs()) saveSrs();
+    else saveProgress();
+  }
+
+  function selectionChanged() {
+    if (useSrs()) srsSelectionChanged();
+    else startOrResume();
+  }
+
+  // Shows the buttons and hint for the mode, and picks up where that mode left off.
+  function applyMode() {
+    const on = useSrs();
+    gotBtn.hidden = !on;
+    repeatBtn.hidden = !on;
+    prevBtn.hidden = on;
+    nextBtn.hidden = on;
+    document.getElementById('hint-srs').hidden = !on;
+    document.getElementById('hint-round').hidden = on;
+    current = null;
+    if (on) srsResume();
+    else startOrResume();
   }
 
   function el(cls, text) {
@@ -256,26 +432,6 @@
     return languages[Math.floor(Math.random() * languages.length)];
   }
 
-  function showNext() {
-    if (!deck.length) buildDeck();
-    if (!deck.length) return;
-    if (current) history.push({ word: current, prompt: currentPrompt });
-    current = deck.pop();
-    renderCard(pickPrompt());
-    saveProgress();
-  }
-
-  // Goes back one card; the card being left returns to the top of the deck, so Next shows it again.
-  function showPrev() {
-    if (!history.length) return;
-    deck.push(current);
-    const prev = history.pop();
-    current = prev.word;
-    const languages = checkedValues(languagesEl);
-    renderCard(languages.includes(prev.prompt) ? prev.prompt : pickPrompt());
-    saveProgress();
-  }
-
   function renderCard(prompt) {
     currentPrompt = prompt;
     if (speech) speech.cancel();
@@ -295,9 +451,7 @@
       renderFace(back, current, 'english-answer', 'English');
     }
 
-    const seen = deckSize - deck.length;
-    statusEl.textContent = `Card ${seen} of ${deckSize} in this round`;
-    prevBtn.disabled = !history.length;
+    updateStatus();
     if (prompt === 'spanish' && autoplayEl.checked) speak(current);
   }
 
@@ -359,6 +513,7 @@
       input.checked = settings.languages.includes(input.value);
     }
     autoplayEl.checked = !!settings.autoplay;
+    srsEl.checked = settings.srs !== false;
     autoplayEl.addEventListener('change', saveSettings);
     if (speech) {
       pickVoice();
@@ -386,6 +541,7 @@
       }));
       // Stable id for saved progress: level plus position in that level's list.
       words.forEach((w, i) => { w.id = w.listNum ? `${w.level}#${w.listNum}` : `#${i}`; });
+      assignKeys();
     } catch (err) {
       statusEl.textContent = `Could not load the word list (${err.message}).`;
       return;
@@ -401,7 +557,7 @@
       saveSettings();
       // Re-draw the current card with the new language choice rather than skipping it.
       renderCard(pickPrompt());
-      saveProgress();
+      saveState();
     });
 
     levelsEl.addEventListener('change', (e) => {
@@ -410,32 +566,50 @@
         return;
       }
       saveSettings();
-      startOrResume();
+      selectionChanged();
     });
 
     card.addEventListener('click', flip);
     setupGuide();
+    gotBtn.addEventListener('click', () => grade(true));
+    repeatBtn.addEventListener('click', () => grade(false));
     nextBtn.addEventListener('click', showNext);
     prevBtn.addEventListener('click', showPrev);
+    srsEl.addEventListener('change', () => {
+      saveSettings();
+      applyMode();
+    });
     resetBtn.addEventListener('click', () => {
-      if (!window.confirm('Reset progress and start a new shuffled round for the selected levels?')) return;
-      clearProgress();
-      buildDeck();
-      showNext();
+      if (useSrs()) {
+        if (!window.confirm('Reset spaced repetition for the selected levels? Their words will come back as new words.')) return;
+        resetSelected();
+      } else {
+        if (!window.confirm('Reset progress and start a new shuffled round for the selected levels?')) return;
+        clearProgress();
+        buildDeck();
+        showNext();
+      }
     });
     document.addEventListener('keydown', (e) => {
       if (e.target.tagName === 'INPUT' || guide.open) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === ' ') { e.preventDefault(); flip(); }
       else if (e.key === 's' || e.key === 'S') { e.preventDefault(); speak(current); }
+      else if (useSrs()) {
+        if (e.key === '1') { e.preventDefault(); grade(true); }
+        else if (e.key === '2') { e.preventDefault(); grade(false); }
+      }
       else if (e.key === 'ArrowRight' || e.key === 'Enter') { e.preventDefault(); showNext(); }
       else if (e.key === 'ArrowLeft') { e.preventDefault(); showPrev(); }
     });
 
     card.setAttribute('aria-disabled', 'false');
     nextBtn.disabled = false;
+    gotBtn.disabled = false;
+    repeatBtn.disabled = false;
     resetBtn.disabled = false;
-    startOrResume();
+    loadSrs();
+    applyMode();
   }
 
   init();

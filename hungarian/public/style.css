@@ -79,7 +79,8 @@ fieldset label {
 .card[aria-disabled="true"] { cursor: default; }
 .card:focus-visible { outline: 3px solid #9a3412; outline-offset: 4px; border-radius: 16px; }
 
-#audio { flex-basis: 100%; }
+#study { flex: 1 1 160px; }
+#audio { flex: 3 1 320px; }
 .voice-info { margin: 6px 0 0; font-size: 0.85rem; color: #888; }
 
 .speak {
@@ -133,9 +134,11 @@ fieldset label {
 .meta { position: absolute; top: 12px; left: 16px; font-size: 0.8rem; color: #999; }
 .label { position: absolute; top: 12px; right: 16px; font-size: 0.8rem; color: #999; }
 
-.actions { display: flex; justify-content: center; gap: 12px; margin-top: 16px; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 16px; }
 
-#reset, #prev {
+.actions kbd { font: inherit; font-size: 0.75rem; opacity: 0.7; margin-left: 4px; }
+
+#reset, #prev, #repeat {
   font: inherit;
   font-size: 1.05rem;
   padding: 10px 18px;
@@ -146,10 +149,10 @@ fieldset label {
   cursor: pointer;
 }
 
-#reset:hover, #prev:hover:not(:disabled) { background: #f8f5ee; }
-#reset:disabled, #prev:disabled { color: #bbb; cursor: default; }
+#reset:hover, #prev:hover:not(:disabled), #repeat:hover:not(:disabled) { background: #f8f5ee; }
+#reset:disabled, #prev:disabled, #repeat:disabled { color: #bbb; cursor: default; }
 
-#next {
+#got, #next {
   font: inherit;
   font-size: 1.05rem;
   padding: 10px 22px;
@@ -160,7 +163,7 @@ fieldset label {
   cursor: pointer;
 }
 
-#next:disabled { background: #ccc; cursor: default; }
+#got:disabled, #next:disabled { background: #ccc; cursor: default; }
 
 .hint { text-align: center; color: #888; font-size: 0.85rem; }
 

@@ -16,6 +16,10 @@
         <label><input type="checkbox" value="english" checked> English</label>
         <label><input type="checkbox" value="hungarian" checked> Hungarian</label>
       </fieldset>
+      <fieldset id="study">
+        <legend>Study</legend>
+        <label><input type="checkbox" id="srs-mode" checked> Spaced repetition</label>
+      </fieldset>
       <fieldset id="audio">
         <legend>Audio</legend>
         <label><input type="checkbox" id="autoplay"> Auto-play Hungarian when it is shown</label>
@@ -38,10 +42,13 @@
 
     <div class="actions">
       <button id="reset" type="button" class="secondary" disabled>Reset progress</button>
-      <button id="prev" type="button" class="secondary" disabled>← Previous card</button>
-      <button id="next" type="button" disabled>Next card →</button>
+      <button id="prev" type="button" class="secondary" disabled hidden>← Previous card</button>
+      <button id="got" type="button" disabled>Got it <kbd>1</kbd></button>
+      <button id="repeat" type="button" class="secondary" disabled>Repeat <kbd>2</kbd></button>
+      <button id="next" type="button" disabled hidden>Next card →</button>
     </div>
-    <p class="hint">Click the card (or press Space) to flip. Press ← for the previous card and → or Enter for the next. Press S or 🔊 to hear the Hungarian.</p>
+    <p class="hint" id="hint-srs">Click the card (or press Space) to flip. Press 1 for Got it or 2 for Repeat: Repeat brings the word back after 5 cards, and each Got it doubles the gap. Press S or 🔊 to hear the Hungarian.</p>
+    <p class="hint" id="hint-round" hidden>Click the card (or press Space) to flip. Press ← for the previous card and → or Enter for the next. Press S or 🔊 to hear the Hungarian.</p>
     <p class="hint">Answers include the word type. Verbs are given in the infinitive (<i>enni</i> "to eat"). Not sure how a word sounds? Read the <button type="button" id="guide-link" class="link">Hungarian pronunciation guide</button>.</p>
   </main>
 
