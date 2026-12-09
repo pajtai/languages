@@ -78,9 +78,10 @@
 
   // ---- Spaced repetition ----
   // Gaps are counted in cards, not time. "Repeat" brings a word back after MIN_GAP
-  // other cards; each "Got it" doubles the word's gap (a new word starts at 2 x MIN_GAP).
+  // other cards; each "Got it" doubles the word's gap (a new word starts at NEW_GAP).
   // A word is one card whichever side is shown first.
   const MIN_GAP = 5;
+  const NEW_GAP = 20;
 
   // Saved state:
   //   count:   cards graded so far; the clock that gaps are measured on
@@ -149,7 +150,7 @@
   function grade(gotIt) {
     if (!current) return;
     const before = srs.cards[current.key] || null;
-    const gap = gotIt ? (before ? before[1] : MIN_GAP) * 2 : MIN_GAP;
+    const gap = gotIt ? (before ? before[1] * 2 : NEW_GAP) : MIN_GAP;
     // Graded as card number `count`; due once `gap` more cards have been graded.
     srs.cards[current.key] = [srs.count + gap + 1, gap];
     srs.count++;

@@ -9,7 +9,7 @@ After each card you answer **Got it** (key 1) or **Repeat** (key 2). The Previou
 The scheduling is a Leitner-style rule with gaps that double. It is not SM-2 or FSRS. Gaps are counted in cards, not time:
 
 - **Repeat** sets the word's gap to 5 cards.
-- **Got it** doubles the gap. A new word answered Got it starts at 10.
+- **Got it** doubles the gap. A new word answered Got it the first time it is seen starts at 20.
 
 So a word answered Repeat, then Got it each time after, comes back after 5, 10, 20, 40, 80, 160, … cards. A Repeat at any point sends the word back to 5.
 
@@ -19,7 +19,7 @@ So a word answered Repeat, then Got it each time after, comes back after 5, 10, 
 2. If nothing is due, a random word that has not been seen yet.
 3. If every word has been seen and none is due, the word due soonest.
 
-Due words always come before new words, so if you answer Got it to the first 10 new words, the next 10 cards are reviews of them.
+Due words always come before new words, so if you answer Got it to the first 20 new words, the next 20 cards are reviews of them.
 
 **What counts as one card:**
 
@@ -30,7 +30,7 @@ Due words always come before new words, so if you answer Got it to the first 10 
 
 **Reset progress** forgets the selected levels' words, so they come back as new words. Other levels keep their schedule.
 
-**Tuning:** `MIN_GAP` (5) is in the spaced-repetition section of each app's `public/app.js`, and the doubling is in `grade()`. Change all four apps together.
+**Tuning:** `MIN_GAP` (5) and `NEW_GAP` (20) are in the spaced-repetition section of each app's `public/app.js`, and the doubling is in `grade()`. Change all four apps together.
 
 ## One pass
 
