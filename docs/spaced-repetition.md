@@ -11,7 +11,7 @@ The scheduling is a Leitner-style rule with gaps that double. It is not SM-2 or 
 - **Repeat** sets the word's gap to 5 cards.
 - **Got it** doubles the gap. A new word answered Got it the first time it is seen starts at 20.
 
-So a word answered Repeat, then Got it each time after, comes back after 5, 10, 20, 40, 80, 160, … cards. A Repeat at any point sends the word back to 5.
+So a word answered Repeat, then Got it each time after, comes back after 5, 10, 20, 40, 80, 160, … cards. A Repeat at any point sends the word back to 5. A new word answered Got it straight away comes back after 20, 40, 80, … cards.
 
 **Choosing the next card:**
 
