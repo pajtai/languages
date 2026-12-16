@@ -72,7 +72,7 @@ neighbor,el vecino,A1,1,noun,Family & Friends,El vecino es muy amable.,The neigh
 pizza,la pizza,A1,1,noun,Food & Drinks,Me gusta comer pizza.,I like eating pizza.,71
 sandwich,el sándwich,A1,1,noun,Food & Drinks,Comí un sándwich de jamón y queso.,I ate a ham and cheese sandwich.,72
 hamburger,la hamburguesa,A1,1,noun,Food & Drinks,Quiero comer una hamburguesa con queso.,I want to eat a hamburger with cheese.,73
-"French fries, fried potatoes",las patatas fritas,A1,1,noun,Food & Drinks,Me gustan las patatas fritas.,I like French fries.,74
+"French fries, fried potatoes",las patatas fritas / las papas fritas,A1,1,noun,Food & Drinks,Me gustan las patatas fritas.,I like French fries.,74
 soup,la sopa,A1,1,noun,Food & Drinks,Me gusta comer la sopa cuando hace frío.,I like to eat soup when it is cold.,75
 salad,la ensalada,A1,1,noun,Food & Drinks,Preparé la ensalada con tomate y lechuga.,I prepared the salad with tomato and lettuce.,76
 tamale,el tamal,A1,1,noun,Food & Drinks,Compré tres tamales de pollo para el desayuno.,I bought three chicken tamales for breakfast.,77
@@ -122,7 +122,7 @@ potato,el papa,A1,1,noun,Fruits & Vegetables,Compré una papa grande.,I bought a
 tomato,el tomate,A1,1,noun,Fruits & Vegetables,Compré tres tomates en el mercado.,I bought three tomatoes at the market.,121
 lettuce,la lechuga,A1,1,noun,Fruits & Vegetables,Compré una lechuga para la ensalada.,I bought a lettuce for the salad.,122
 carrot,la zanahoria,A1,1,noun,Fruits & Vegetables,Comí una zanahoria cruda en el almuerzo.,I ate a raw carrot at lunch.,123
-bell pepper,el pimiento,A1,1,noun,Fruits & Vegetables,Me gusta el pimiento en la ensalada.,I like bell pepper in salad.,124
+bell pepper,el pimiento / el chile morrón,A1,1,noun,Fruits & Vegetables,Me gusta el pimiento en la ensalada.,I like bell pepper in salad.,124
 onion,la cebolla,A1,1,noun,Fruits & Vegetables,Corté una cebolla para la sopa.,I chopped an onion for the soup.,125
 cucumber,el pepino,A1,1,noun,Fruits & Vegetables,El pepino está fresco y verde.,The cucumber is fresh and green.,126
 "food, meal",la comida,A1,1,noun,Meals & Dining,La comida está lista.,The food is ready.,127
@@ -134,7 +134,7 @@ restaurant,el restaurante,A1,1,noun,Meals & Dining,El restaurante está en la ca
 bar,el bar,A1,1,noun,Meals & Dining,Fuimos al bar después del trabajo.,We went to the bar after work.,133
 menu,el menú,A1,1,noun,Meals & Dining,El camarero trae el menú.,The waiter brings the menu.,134
 "bill, check",la cuenta,A1,1,noun,Meals & Dining,"Pide la cuenta, por favor.",Please ask for the bill.,135
-waiter,el camarero,A1,1,noun,Meals & Dining,El camarero nos trajo el menú rápidamente.,The waiter brought us the menu quickly.,136
+waiter,el camarero / el mesero,A1,1,noun,Meals & Dining,El camarero nos trajo el menú rápidamente.,The waiter brought us the menu quickly.,136
 tip,la propina,A1,1,noun,Meals & Dining,Dejé la propina en la mesa después de comer.,I left the tip on the table after eating.,137
 order,pedir,A1,1,verb,Meals & Dining,Quiero pedir una pizza para la cena.,I want to order a pizza for dinner.,138
 pay,pagar,A1,1,verb,Meals & Dining,Tengo que pagar la cuenta del restaurante.,I have to pay the restaurant bill.,139
@@ -144,7 +144,7 @@ knife,el cuchillo,A1,1,noun,Meals & Dining,El cuchillo está en la mesa.,The kni
 plate,el plato,A1,1,noun,Meals & Dining,Puse el plato en la mesa.,I put the plate on the table.,143
 cup,la taza,A1,1,noun,Meals & Dining,Me gusta tomar café en una taza grande.,I like to drink coffee in a big cup.,144
 glass,el vaso,A1,1,noun,Meals & Dining,El vaso está medio lleno.,The glass is half full.,145
-bowl,el bol,A1,1,noun,Meals & Dining,Puse cereal en un bol para el desayuno.,I put cereal in a bowl for breakfast.,146
+bowl,el bol / el tazón,A1,1,noun,Meals & Dining,Puse cereal en un bol para el desayuno.,I put cereal in a bowl for breakfast.,146
 body,el cuerpo,A1,1,noun,Human Body,El cuerpo humano tiene muchos órganos.,The human body has many organs.,147
 arm,el brazo,A1,1,noun,Human Body,El doctor examinó su brazo.,The doctor examined his arm.,148
 hand,la mano,A1,1,noun,Human Body,Me duele la mano derecha.,My right hand hurts.,149
@@ -177,7 +177,7 @@ dead,muerto,A1,1,adjective,Health & Medicine,El perro está muerto.,The dog is d
 nausea,el mareo,A1,1,noun,Health & Medicine,El mareo me causó muchas ganas de vomitar.,The nausea made me feel like vomiting a lot.,176
 nausea,la náusea,A1,1,noun,Health & Medicine,La náusea es un síntoma común durante el embarazo.,Nausea is a common symptom during pregnancy.,177
 health,la salud,A1,1,noun,Health & Medicine,La salud es lo más importante en la vida.,Health is the most important thing in life.,178
-flu,la gripe,A1,1,noun,Health & Medicine,Tengo la gripe y estoy muy cansado.,I have the flu and I am very tired.,179
+flu,la gripe / la gripa,A1,1,noun,Health & Medicine,Tengo la gripe y estoy muy cansado.,I have the flu and I am very tired.,179
 cold,el resfriado,A1,1,noun,Health & Medicine,El resfriado es común en invierno.,The cold is common in winter.,180
 allergy,la alergia,A1,1,noun,Health & Medicine,Su hijo tiene alergia a los frutos secos.,Her son has a nut allergy.,181
 infection,la infección,A1,1,noun,Health & Medicine,Tiene una infección en la garganta.,She has a throat infection.,182
@@ -200,21 +200,21 @@ wash oneself,lavarse,A1,1,verb,Personal Hygiene,Me lavo las manos antes de comer
 "take a shower, shower",ducharse,A1,1,verb,Personal Hygiene,Ella se ducha todos los días.,She takes a shower every day.,199
 "bathe, take a bath or shower",bañarse,A1,1,verb,Personal Hygiene,Me baño todas las mañanas.,I bathe every morning.,200
 "sink, washbasin",el lavabo,A1,1,noun,Personal Hygiene,Me lavé las manos en el lavabo.,I washed my hands in the sink.,201
-shower,la ducha,A1,1,noun,Personal Hygiene,Tomé una ducha esta mañana.,I took a shower this morning.,202
-bathtub,la bañera,A1,1,noun,Personal Hygiene,La bañera está llena de agua caliente.,The bathtub is full of hot water.,203
+shower,la ducha / la regadera,A1,1,noun,Personal Hygiene,Tomé una ducha esta mañana.,I took a shower this morning.,202
+bathtub,la bañera / la tina,A1,1,noun,Personal Hygiene,La bañera está llena de agua caliente.,The bathtub is full of hot water.,203
 detergent,el detergente,A1,1,noun,Personal Hygiene,Compré un detergente nuevo para la ropa.,I bought a new detergent for the laundry.,204
 house,la casa,A1,1,noun,Home,Mi casa está cerca del parque.,My house is near the park.,205
-apartment,el apartamento,A1,1,noun,Home,Vivo en un apartamento pequeño en la ciudad.,I live in a small apartment in the city.,206
+apartment,el apartamento / el departamento,A1,1,noun,Home,Vivo en un apartamento pequeño en la ciudad.,I live in a small apartment in the city.,206
 door,la puerta,A1,1,noun,Home,Cerré la puerta al salir de la casa.,I closed the door when leaving the house.,207
 key,la llave,A1,1,noun,Home,Perdí la llave de mi casa.,I lost my house key.,208
 window,la ventana,A1,1,noun,Home,Miré por la ventana y vi el jardín.,I looked out the window and saw the garden.,209
 ceiling,el techo,A1,1,noun,Home,El techo de la sala es muy alto.,The ceiling of the living room is very high.,210
 wall,la pared,A1,1,noun,Home,La pared de la sala está pintada de azul.,The living room wall is painted blue.,211
-floor,el suelo,A1,1,noun,Home,El vaso cayó al suelo y se rompió.,The glass fell to the floor and broke.,212
+floor,el suelo / el piso,A1,1,noun,Home,El vaso cayó al suelo y se rompió.,The glass fell to the floor and broke.,212
 living room,la sala,A1,1,noun,Home,La sala es grande.,The living room is big.,213
 kitchen,la cocina,A1,1,noun,Home,La cocina está limpia y ordenada.,The kitchen is clean and tidy.,214
-bedroom,el dormitorio,A1,1,noun,Home,El dormitorio es muy cómodo y tranquilo.,The bedroom is very comfortable and quiet.,215
-room,la habitación,A1,1,noun,Home,La habitación es muy grande y luminosa.,The room is very big and bright.,216
+bedroom,el dormitorio / la recámara,A1,1,noun,Home,El dormitorio es muy cómodo y tranquilo.,The bedroom is very comfortable and quiet.,215
+room,la habitación / el cuarto,A1,1,noun,Home,La habitación es muy grande y luminosa.,The room is very big and bright.,216
 "bathroom, restroom",el baño,A1,1,noun,Home,Voy al baño a lavarme las manos.,I'm going to the bathroom to wash my hands.,217
 dining room,el comedor,A1,1,noun,Home,El comedor está al lado de la cocina.,The dining room is next to the kitchen.,218
 attic,el ático,A1,1,noun,Home,Vivo en un ático con mucha luz y vistas bonitas.,I live in an attic with lots of light and nice views.,219
@@ -225,21 +225,21 @@ chair,la silla,A1,1,noun,Furniture & Appliance,La silla está junto a la mesa.,T
 "sofa, couch",el sofá,A1,1,noun,Furniture & Appliance,El sofá es nuevo.,The sofa is new.,224
 "carpet, rug",la alfombra,A1,1,noun,Furniture & Appliance,La alfombra es muy suave.,The carpet is very soft.,225
 mirror,el espejo,A1,1,noun,Furniture & Appliance,Me miro en el espejo todas las mañanas.,I look at myself in the mirror every morning.,226
-"wardrobe, closet",el armario,A1,1,noun,Furniture & Appliance,Guardé la ropa en el armario.,I put the clothes in the wardrobe.,227
+"wardrobe, closet",el armario / el clóset,A1,1,noun,Furniture & Appliance,Guardé la ropa en el armario.,I put the clothes in the wardrobe.,227
 stove,la estufa,A1,1,noun,Furniture & Appliance,Cocino arroz en la estufa.,I cook rice on the stove.,228
-"refrigerator, fridge",la nevera,A1,1,noun,Furniture & Appliance,Puse la leche en la nevera.,I put the milk in the fridge.,229
+"refrigerator, fridge",la nevera / el refrigerador,A1,1,noun,Furniture & Appliance,Puse la leche en la nevera.,I put the milk in the fridge.,229
 microwave,el microondas,A1,1,noun,Furniture & Appliance,Caliento la comida en el microondas.,I heat the food in the microwave.,230
 washing machine,la lavadora,A1,1,noun,Furniture & Appliance,Puse la ropa sucia en la lavadora.,I put the dirty clothes in the washing machine.,231
 iron,la plancha,A1,1,noun,Furniture & Appliance,Voy a usar la plancha para alisar mi camisa.,I'm going to use the iron to smooth my shirt.,232
 television,el televisor,A1,1,noun,Furniture & Appliance,Compramos un televisor nuevo de pantalla plana.,We bought a new flat-screen TV.,233
-t-shirt,la camiseta,A1,1,noun,Clothes,Me compré una camiseta azul para el verano.,I bought a blue T-shirt for the summer.,234
+t-shirt,la camiseta / la playera,A1,1,noun,Clothes,Me compré una camiseta azul para el verano.,I bought a blue T-shirt for the summer.,234
 shirt,la camisa,A1,1,noun,Clothes,Él lleva una camisa blanca y elegante.,He is wearing a white and elegant shirt.,235
 "pants, trousers",el pantalón,A1,1,noun,Clothes,Compré un pantalón nuevo para el trabajo.,I bought new pants for work.,236
-jeans,los vaqueros,A1,1,noun,Clothes,Compré unos vaqueros nuevos para el verano.,I bought new jeans for the summer.,237
+jeans,los vaqueros / los jeans,A1,1,noun,Clothes,Compré unos vaqueros nuevos para el verano.,I bought new jeans for the summer.,237
 skirt,la falda,A1,1,noun,Clothes,Ella lleva una falda roja muy bonita.,She is wearing a very pretty red skirt.,238
 dress,el vestido,A1,1,noun,Clothes,Ella lleva un vestido rojo muy elegante.,She is wearing a very elegant red dress.,239
 "sweater, jumper",el suéter,A1,1,noun,Clothes,Me puse un suéter porque hace frío.,I put on a sweater because it's cold.,240
-jacket,la chaqueta,A1,1,noun,Clothes,Me compré una chaqueta nueva para el invierno.,I bought a new jacket for winter.,241
+jacket,la chaqueta / la chamarra,A1,1,noun,Clothes,Me compré una chaqueta nueva para el invierno.,I bought a new jacket for winter.,241
 coat,el abrigo,A1,1,noun,Clothes,Me puse el abrigo porque hacía mucho frío.,I put on the coat because it was very cold.,242
 shoe,el zapato,A1,1,noun,Clothes,El zapato es nuevo.,The shoe is new.,243
 boot,la bota,A1,1,noun,Clothes,La bota es de cuero.,The boot is made of leather.,244
@@ -250,7 +250,7 @@ cap,la gorra,A1,1,noun,Clothes,La gorra es azul.,The cap is blue.,248
 scarf,la bufanda,A1,1,noun,Clothes,La bufanda es de lana.,The scarf is made of wool.,249
 belt,el cinturón,A1,1,noun,Clothes,Compré un cinturón nuevo para mis pantalones.,I bought a new belt for my pants.,250
 "watch, wristwatch",el reloj,A1,1,noun,Clothes,Mi reloj se rompió ayer.,My wristwatch broke yesterday.,251
-"handbag, purse",el bolso,A1,1,noun,Clothes,El bolso está sobre la mesa.,The handbag is on the table.,252
+"handbag, purse",el bolso / la bolsa,A1,1,noun,Clothes,El bolso está sobre la mesa.,The handbag is on the table.,252
 wake up,despertarse,A1,1,verb,Routines & Chores,Me despierto a las siete.,I wake up at seven.,253
 "to wake up, to get up",levantar,A1,1,verb,Routines & Chores,Me levanto a las siete todos los días.,,254
 "comb, brush",peinarse,A1,1,verb,Routines & Chores,Me peino todas las mañanas.,I comb my hair every morning.,255
@@ -262,23 +262,23 @@ work,trabajar,A1,1,verb,Routines & Chores,Yo trabajo en una oficina.,I work in a
 rest,descansar,A1,1,verb,Routines & Chores,"Después de correr, necesito descansar un poco.","After running, I need to rest a bit.",261
 sleep,dormir,A1,1,verb,Routines & Chores,Me gusta dormir ocho horas cada noche.,I like to sleep eight hours every night.,262
 clean,limpiar,A1,1,verb,Routines & Chores,Yo limpio la mesa.,I clean the table.,263
-"scrub, wash",fregar,A1,1,verb,Routines & Chores,Ella fregó el suelo de la cocina esta mañana.,She scrubbed the kitchen floor this morning.,264
+"scrub, wash",fregar / tallar,A1,1,verb,Routines & Chores,Ella fregó el suelo de la cocina esta mañana.,She scrubbed the kitchen floor this morning.,264
 cook,cocinar,A1,1,verb,Routines & Chores,Me gusta cocinar para mi familia.,I like to cook for my family.,265
 school,la escuela,A1,1,noun,School & Education,Los niños van a la escuela.,The children go to school.,266
 school,el colegio,A1,1,noun,School & Education,Mi hijo va al colegio todos los días.,My son goes to school every day.,267
-high school,el instituto,A1,1,noun,School & Education,El instituto empieza a las ocho.,High school starts at eight o'clock.,268
+high school,el instituto / la preparatoria,A1,1,noun,School & Education,El instituto empieza a las ocho.,High school starts at eight o'clock.,268
 university,la universidad,A1,1,noun,School & Education,Estudio en la universidad de mi ciudad.,I study at the university in my city.,269
 classroom,la clase,A1,1,noun,School & Education,Los estudiantes están en la clase esperando al profesor.,The students are in the classroom waiting for the teacher.,270
 student,el estudiante,A1,1,noun,School & Education,Hay muchos estudiantes en la biblioteca.,There are many students in the library.,271
 lesson,la lección,A1,1,noun,School & Education,Hoy tenemos una lección de español.,Today we have a Spanish lesson.,272
 "exam, test",el examen,A1,1,noun,School & Education,Tengo un examen de matemáticas mañana.,I have a math exam tomorrow.,273
 homework,la tarea,A1,1,noun,School & Education,Tengo mucha tarea para hacer esta noche.,I have a lot of homework to do tonight.,274
-"board, blackboard",la pizarra,A1,1,noun,School & Education,El profesor escribió la lección en la pizarra.,The teacher wrote the lesson on the board.,275
+"board, blackboard",la pizarra / el pizarrón,A1,1,noun,School & Education,El profesor escribió la lección en la pizarra.,The teacher wrote the lesson on the board.,275
 book,el libro,A1,1,noun,School & Education,Estoy leyendo un libro muy interesante.,I am reading a very interesting book.,276
 notebook,el cuaderno,A1,1,noun,School & Education,El alumno escribió sus apuntes en el cuaderno.,The student wrote his notes in the notebook.,277
 paper,la papel,A1,1,noun,School & Education,Necesito papel para imprimir el documento.,I need paper to print the document.,278
 pencil,el lápiz,A1,1,noun,School & Education,Necesito un lápiz para hacer los ejercicios.,I need a pencil to do the exercises.,279
-pen,el bolígrafo,A1,1,noun,School & Education,Necesito un bolígrafo para firmar este documento.,I need a pen to sign this document.,280
+pen,el bolígrafo / la pluma,A1,1,noun,School & Education,Necesito un bolígrafo para firmar este documento.,I need a pen to sign this document.,280
 backpack,la mochila,A1,1,noun,School & Education,La mochila está llena de libros.,The backpack is full of books.,281
 "mathematics, math",las matemáticas,A1,1,noun,School & Education,Estudio matemáticas en la escuela.,I study math at school.,282
 sciences,las ciencias,A1,1,noun,School & Education,Estudio ciencias en la escuela.,I study sciences at school.,283
@@ -301,7 +301,7 @@ music,la música,A1,1,noun,Hobbies & Sports,Me gusta la música.,I like music.,2
 "party, celebration",la fiesta,A1,1,noun,Hobbies & Sports,Vamos a la fiesta esta noche.,We are going to the party tonight.,300
 game,el juego,A1,1,noun,Hobbies & Sports,Me gusta jugar a un juego con mis amigos.,I like to play a game with my friends.,301
 "soccer, football",el fútbol,A1,1,noun,Hobbies & Sports,Me encanta ver el fútbol los domingos.,I love watching soccer on Sundays.,302
-basketball,el baloncesto,A1,1,noun,Hobbies & Sports,Me gusta jugar al baloncesto con mis amigos.,I like to play basketball with my friends.,303
+basketball,el baloncesto / el básquetbol,A1,1,noun,Hobbies & Sports,Me gusta jugar al baloncesto con mis amigos.,I like to play basketball with my friends.,303
 tennis,el tenis,A1,1,noun,Hobbies & Sports,Juego al tenis todos los sábados.,I play tennis every Saturday.,304
 volleyball,el voleibol,A1,1,noun,Hobbies & Sports,Los niños juegan al voleibol en la escuela.,The children play volleyball at school.,305
 cycling,el ciclismo,A1,1,noun,Hobbies & Sports,El ciclismo es bueno para la salud.,Cycling is good for health.,306
@@ -337,10 +337,10 @@ station,la estación,A1,1,noun,Urban & Public Spaces,La estación de tren está 
 supermarket,el supermercado,A1,1,noun,Urban & Public Spaces,Voy al supermercado cada sábado.,I go to the supermarket every Saturday.,336
 bank,el banco,A1,1,noun,Urban & Public Spaces,Voy al banco a sacar dinero.,I'm going to the bank to withdraw money.,337
 market,el mercado,A1,1,noun,Urban & Public Spaces,Voy al mercado a comprar frutas frescas.,I go to the market to buy fresh fruits.,338
-car,el coche,A1,1,noun,Vehicles & Transportation,Tengo un coche rojo.,I have a red car.,339
+car,el coche / el carro,A1,1,noun,Vehicles & Transportation,Tengo un coche rojo.,I have a red car.,339
 scooter,la moto,A1,1,noun,Vehicles & Transportation,La moto es perfecta para trayectos cortos.,The scooter is perfect for short trips.,340
 "bicycle, bike",la bicicleta,A1,1,noun,Vehicles & Transportation,Compré una bicicleta nueva para ir al trabajo.,I bought a new bicycle to go to work.,341
-bus,el autobús,A1,1,noun,Vehicles & Transportation,El autobús llega a las ocho de la mañana.,The bus arrives at eight in the morning.,342
+bus,el autobús / el camión,A1,1,noun,Vehicles & Transportation,El autobús llega a las ocho de la mañana.,The bus arrives at eight in the morning.,342
 train,el tren,A1,1,noun,Vehicles & Transportation,El tren llega a las diez en punto.,The train arrives at ten o'clock.,343
 "metro, subway",el metro,A1,1,noun,Vehicles & Transportation,El metro llega cada cinco minutos.,The metro arrives every five minutes.,344
 taxi,el taxi,A1,1,noun,Vehicles & Transportation,Tomé un taxi para ir al aeropuerto.,I took a taxi to go to the airport.,345
@@ -376,7 +376,7 @@ light,la luz,A1,1,noun,Nature,La luz entra por la ventana.,The light comes in th
 fire,el fuego,A1,1,noun,Nature,El fuego se extendió rápidamente por el bosque.,The fire spread quickly through the forest.,375
 tree,el árbol,A1,1,noun,Nature,El árbol tiene muchas hojas verdes.,The tree has many green leaves.,376
 flower,la flor,A1,1,noun,Nature,La flor es muy bonita y huele bien.,The flower is very pretty and smells nice.,377
-grass,la hierba,A1,1,noun,Nature,La hierba crece en el jardín.,The grass grows in the garden.,378
+grass,la hierba / el pasto,A1,1,noun,Nature,La hierba crece en el jardín.,The grass grows in the garden.,378
 leaf,la hoja,A1,1,noun,Nature,La hoja del árbol cayó al suelo.,The leaf of the tree fell to the ground.,379
 forest,el bosque,A1,1,noun,Nature,El bosque está lleno de árboles altos.,The forest is full of tall trees.,380
 garden,el jardín,A1,1,noun,Nature,El jardín tiene muchas flores de colores.,The garden has many colorful flowers.,381
@@ -481,14 +481,14 @@ can,poder,A1,1,verb,Actions & States,Puedo ayudarte con la tarea.,I can help you
 know,saber,A1,1,verb,Actions & States,Sé la respuesta correcta.,I know the correct answer.,480
 "feel, sense",sentir,A1,1,verb,Actions & States,No siento nada en la pierna.,I don't feel anything in my leg.,481
 "put, place",poner,A1,1,verb,Actions & States,Voy a poner el libro en la mesa.,I'm going to put the book on the table.,482
-"take, grab",coger,A1,1,verb,Actions & States,Ella cogió el paraguas antes de salir.,She took the umbrella before leaving.,483
+"take, grab",coger / agarrar,A1,1,verb,Actions & States,Ella cogió el paraguas antes de salir.,She took the umbrella before leaving.,483
 red,el rojo,A1,1,noun,Colors & Shapes,El rojo es mi color favorito.,Red is my favorite color.,484
 blue,el azul,A1,1,noun,Colors & Shapes,El azul es mi color favorito.,Blue is my favorite color.,485
 yellow,el amarillo,A1,1,noun,Colors & Shapes,El amarillo es un color brillante.,Yellow is a bright color.,486
 green,el verde,A1,1,noun,Colors & Shapes,El verde de este cuadro es muy intenso.,The green in this painting is very intense.,487
 black,el negro,A1,1,noun,Colors & Shapes,El negro combina con todo.,Black goes with everything.,488
 white,el blanco,A1,1,noun,Colors & Shapes,El blanco es un color muy puro.,White is a very pure color.,489
-brown,el marrón,A1,1,noun,Colors & Shapes,El marrón combina con el azul.,,490
+brown,el marrón / el café,A1,1,noun,Colors & Shapes,El marrón combina con el azul.,,490
 pink,el rosa,A1,1,noun,Colors & Shapes,Me gusta el color rosa.,I like the color pink.,491
 violet,la violeta,A1,1,noun,Colors & Shapes,Me gusta pintar con la violeta porque es un color elegante.,I like to paint with violet because it is an elegant color.,492
 circle,el círculo,A1,1,noun,Colors & Shapes,Dibuja un círculo con el compás.,Draw a circle with the compass.,493
@@ -681,7 +681,7 @@ impatient,impaciente,A2,2,adjective,Personality Traits,Soy muy impaciente cuando
 "crazy, mad",loco,A2,2,adjective,Personality Traits,Ese plan es una idea de loco.,That plan is a crazy idea.,90
 "anxious, uneasy",ansioso,A2,2,adjective,Emotions & Reactions,Estoy ansioso antes del examen.,I am anxious before the exam.,91
 depressed,deprimido,A2,2,adjective,Emotions & Reactions,Me siento deprimido últimamente.,I feel depressed lately.,92
-"angry, mad",enfadado,A2,2,adjective,Emotions & Reactions,Estoy enfadado porque no me escuchaste.,I am angry because you didn't listen to me.,93
+"angry, mad",enfadado / enojado,A2,2,adjective,Emotions & Reactions,Estoy enfadado porque no me escuchaste.,I am angry because you didn't listen to me.,93
 "so-so, okay",regular,A2,2,adverb,Emotions & Reactions,Me siento regular después de comer tanto.,,94
 "frustrated, helpless",frustrado,A2,2,adjective,Emotions & Reactions,Me siento frustrado porque no pude terminar el proyecto.,I feel frustrated because I couldn't finish the project.,95
 jealous,celoso,A2,2,adjective,Emotions & Reactions,Mi hermano está celoso de mi éxito.,My brother is jealous of my success.,96
@@ -713,7 +713,7 @@ straight,liso,A2,2,adjective,Physical Features,El cabello de Ana es muy liso.,An
 curly,rizado,A2,2,adjective,Physical Features,Tiene el cabello rizado y muy bonito.,She has curly and very beautiful hair.,122
 dyed (hair),teñido,A2,2,adjective,Physical Features,Tiene el cabello teñido de rubio.,She has dyed blonde hair.,123
 bald,calvo,A2,2,adjective,Physical Features,Mi abuelo es calvo.,My grandfather is bald.,124
-blonde,rubio,A2,2,adjective,Physical Features,Ella tiene el cabello rubio y largo.,She has long blond hair.,125
+blonde,rubio / güero,A2,2,adjective,Physical Features,Ella tiene el cabello rubio y largo.,She has long blond hair.,125
 red-haired,pelirrojo,A2,2,adjective,Physical Features,Mi primo es pelirrojo y tiene pecas.,,126
 "dark-haired, dark-skinned",moreno,A2,2,adjective,Physical Features,Ella es morena y tiene los ojos verdes.,She is dark-haired and has green eyes.,127
 wrinkled,arrugado,A2,2,adjective,Physical Features,Su cara arrugada refleja muchos años de experiencia.,His wrinkled face reflects many years of experience.,128
@@ -724,24 +724,24 @@ freckle,la peca,A2,2,noun,Physical Features,Ella tiene muchas pecas en la nariz.
 blouse,la blusa,A2,2,noun,Clothes & Accessories,Ella lleva una blusa blanca muy bonita.,She is wearing a very pretty white blouse.,133
 suit,el traje,A2,2,noun,Clothes & Accessories,El traje es de color azul oscuro.,The suit is dark blue.,134
 raincoat,el impermeable,A2,2,noun,Clothes & Accessories,Me puse el impermeable porque iba a llover.,,135
-pajamas,el pijama,A2,2,noun,Clothes & Accessories,Me pongo el pijama antes de ir a la cama.,I put on my pajamas before going to bed.,136
+pajamas,el pijama / la pijama,A2,2,noun,Clothes & Accessories,Me pongo el pijama antes de ir a la cama.,I put on my pajamas before going to bed.,136
 "pantyhose, tights",la media,A2,2,noun,Clothes & Accessories,Ella lleva medias negras con su vestido.,She wears black pantyhose with her dress.,137
 nightgown,el camisón,A2,2,noun,Clothes & Accessories,Compré un camisón nuevo para dormir.,I bought a new nightgown to sleep in.,138
-"swimsuit, swim trunks",el bañador,A2,2,noun,Clothes & Accessories,Compré un bañador nuevo para la playa.,I bought a new swimsuit for the beach.,139
-"underpants, briefs",el calzoncillo,A2,2,noun,Clothes & Accessories,Él compró unos calzoncillos nuevos esta semana.,He bought new underwear this week.,140
-"bra, brassiere",el sostén,A2,2,noun,Clothes & Accessories,El sostén debe ser cómodo.,The bra should be comfortable.,141
-bikini,el biquini,A2,2,noun,Clothes & Accessories,Ella compró un biquini rojo para el verano.,She bought a red bikini for the summer.,142
+"swimsuit, swim trunks",el bañador / el traje de baño,A2,2,noun,Clothes & Accessories,Compré un bañador nuevo para la playa.,I bought a new swimsuit for the beach.,139
+"underpants, briefs",el calzoncillo / el calzón,A2,2,noun,Clothes & Accessories,Él compró unos calzoncillos nuevos esta semana.,He bought new underwear this week.,140
+"bra, brassiere",el sostén / el brasier,A2,2,noun,Clothes & Accessories,El sostén debe ser cómodo.,The bra should be comfortable.,141
+bikini,el biquini / el bikini,A2,2,noun,Clothes & Accessories,Ella compró un biquini rojo para el verano.,She bought a red bikini for the summer.,142
 glove,el guante,A2,2,noun,Clothes & Accessories,Me compré unos guantes para el invierno.,I bought gloves for the winter.,143
 "tie, necktie",la corbata,A2,2,noun,Clothes & Accessories,Él siempre usa una corbata para ir al trabajo.,He always wears a tie to go to work.,144
 scarf,el pañuelo,A2,2,noun,Clothes & Accessories,Ella se puso un pañuelo para protegerse del frío.,She put on a scarf to protect herself from the cold.,145
-glasses,las gafas,A2,2,noun,Clothes & Accessories,Necesito mis gafas para leer.,I need my glasses to read.,146
+glasses,las gafas / los lentes,A2,2,noun,Clothes & Accessories,Necesito mis gafas para leer.,I need my glasses to read.,146
 wallet,el cartera,A2,2,noun,Clothes & Accessories,Perdí mi cartera en el autobús.,I lost my wallet on the bus.,147
 necklace,el collar,A2,2,noun,Clothes & Accessories,Ella lleva un collar de oro muy bonito.,She wears a very beautiful gold necklace.,148
 bracelet,la pulsera,A2,2,noun,Clothes & Accessories,Ella lleva una pulsera de plata muy bonita.,She wears a very beautiful silver bracelet.,149
 ring,el anillo,A2,2,noun,Clothes & Accessories,El anillo es de oro.,The ring is made of gold.,150
 "fitting room, dressing room",el probador,A2,2,noun,Clothes & Accessories,Voy al probador para probarme esta camisa.,,151
 size,la talla,A2,2,noun,Clothes & Accessories,¿Qué talla usas de camisa?,What size shirt do you wear?,152
-earring,aro,A2,2,noun,Clothes & Accessories,Compré unos aros de oro para mi hermana.,,153
+earring,aro / el arete,A2,2,noun,Clothes & Accessories,Compré unos aros de oro para mi hermana.,,153
 "tag, label",la etiqueta,A2,2,noun,Clothes & Accessories,La camisa tiene una etiqueta con instrucciones de lavado.,The shirt has a label with washing instructions.,154
 elegant,elegante,A2,2,adjective,Style & Fashion,Ella siempre se ve elegante en las fiestas.,She always looks elegant at parties.,155
 up-to-date,moderno,A2,2,adjective,Style & Fashion,Ella siempre está moderna en tecnología.,She is always up-to-date with technology.,156
@@ -808,30 +808,30 @@ agreement,el acuerdo,A2,2,noun,Opinions & Preference,Llegaron a un acuerdo despu
 agree,estar de acuerdo,A2,2,phrase,Opinions & Preference,Estoy de acuerdo contigo.,I agree with you.,217
 garage,el garaje,A2,2,noun,Home & Household,El coche está en el garaje.,The car is in the garage.,218
 "hallway, corridor",el pasillo,A2,2,noun,Home & Household,El pasillo conecta los dormitorios con el baño.,The hallway connects the bedrooms to the bathroom.,219
-"elevator, lift",el ascensor,A2,2,noun,Home & Household,El ascensor está en la planta baja.,The elevator is on the ground floor.,220
+"elevator, lift",el ascensor / el elevador,A2,2,noun,Home & Household,El ascensor está en la planta baja.,The elevator is on the ground floor.,220
 "terrace, balcony",la terraza,A2,2,noun,Home & Household,Tomamos el desayuno en la terraza.,We had breakfast on the terrace.,221
 "dresser, chest of drawers",la cómoda,A2,2,noun,Home & Household,Guardé mi ropa en la cómoda.,I put my clothes in the dresser.,222
 lamp,la lámpara,A2,2,noun,Home & Household,La lámpara está sobre la mesa.,The lamp is on the table.,223
 curtain,la cortina,A2,2,noun,Home & Household,Las cortinas son de color azul.,The curtains are blue.,224
-shelf,la estantería,A2,2,noun,Home & Household,Colocó los libros en la estantería.,She placed the books on the shelf.,225
+shelf,la estantería / el estante,A2,2,noun,Home & Household,Colocó los libros en la estantería.,She placed the books on the shelf.,225
 desk,el escritorio,A2,2,noun,Home & Household,Mi computadora está sobre el escritorio.,My computer is on the desk.,226
 cushion,el cojín,A2,2,noun,Home & Household,Puse un cojín en el sofá para estar más cómodo.,I put a cushion on the sofa to be more comfortable.,227
 "comforter, duvet",el edredón,A2,2,noun,Home & Household,El edredón es muy cálido en invierno.,The comforter is very warm in winter.,228
 dishwasher,el lavavajillas,A2,2,noun,Home & Household,Puse los platos sucios en el lavavajillas.,I put the dirty dishes in the dishwasher.,229
 fan,el ventilador,A2,2,noun,Home & Household,El ventilador está encendido.,The fan is on.,230
 vacuum cleaner,la aspiradora,A2,2,noun,Home & Household,La aspiradora está guardada en el armario.,The vacuum cleaner is stored in the closet.,231
-"hair dryer, blow dryer",el secador de pelo,A2,2,noun,Home & Household,Uso el secador de pelo después de la ducha.,I use the hair dryer after the shower.,232
+"hair dryer, blow dryer",el secador de pelo / la secadora de pelo,A2,2,noun,Home & Household,Uso el secador de pelo después de la ducha.,I use the hair dryer after the shower.,232
 mixer,la batidora,A2,2,noun,Home & Household,La batidora tiene varias velocidades para diferentes recetas.,The mixer has several speeds for different recipes.,233
 "coffee maker, coffee machine",la cafetera,A2,2,noun,Home & Household,Compré una cafetera nueva para la cocina.,I bought a new coffee maker for the kitchen.,234
 pot,la olla,A2,2,noun,Home & Household,Compré una olla nueva para la cocina.,I bought a new pot for the kitchen.,235
 frying pan,la sartén,A2,2,noun,Home & Household,"La sartén está caliente, cuidado al usarla.","The frying pan is hot, be careful when using it.",236
 broom,la escoba,A2,2,noun,Home & Household,Necesito una escoba para limpiar el suelo.,I need a broom to clean the floor.,237
-mop,la fregona,A2,2,noun,Home & Household,Voy a usar la fregona para limpiar el suelo.,I'm going to use the mop to clean the floor.,238
-bucket,el cubo,A2,2,noun,Home & Household,Llené el cubo con agua para limpiar.,I filled the bucket with water to clean.,239
+mop,la fregona / el trapeador,A2,2,noun,Home & Household,Voy a usar la fregona para limpiar el suelo.,I'm going to use the mop to clean the floor.,238
+bucket,el cubo / la cubeta,A2,2,noun,Home & Household,Llené el cubo con agua para limpiar.,I filled the bucket with water to clean.,239
 apron,el mandil,A2,2,noun,Home & Household,Me puse el mandil antes de preparar la cena.,I put on the apron before preparing dinner.,240
 dustpan,el recogedor,A2,2,noun,Home & Household,El recogedor está al lado de la escoba.,The dustpan is next to the broom.,241
 meatball,la albóndiga,A2,2,noun,Food & Cooking,Me encantan las albóndigas con salsa de tomate.,I love meatballs with tomato sauce.,242
-hot dog,el perrito caliente,A2,2,noun,Food & Cooking,Compré un perrito caliente en el parque.,I bought a hot dog at the park.,243
+hot dog,el perrito caliente / el hot dog,A2,2,noun,Food & Cooking,Compré un perrito caliente en el parque.,I bought a hot dog at the park.,243
 stew,el cocido,A2,2,noun,Food & Cooking,El cocido de hoy está delicioso.,Today's stew is delicious.,244
 Asturian bean stew,la fabada asturiana,A2,2,noun,Food & Cooking,La fabada asturiana es muy típica del norte de España.,Asturian bean stew is very typical in northern Spain.,245
 oxtail stew,el rabo de toro,A2,2,noun,Food & Cooking,Preparé rabo de toro para la cena del domingo.,I made oxtail stew for Sunday dinner.,246
@@ -855,13 +855,13 @@ mix,mezclar,A2,2,verb,Food & Cooking,Mezcla la harina con el azúcar.,Mix the fl
 add,añadir,A2,2,verb,Food & Cooking,Añade sal a la sopa.,Add salt to the soup.,264
 prepare,preparar,A2,2,verb,Food & Cooking,Ella preparó todo para la fiesta.,She prepared everything for the party.,265
 afternoon snack,la merienda,A2,2,noun,Drinks & Tapas,Vamos a tomar una merienda después de la escuela.,We are going to have an afternoon snack after school.,266
-appetizer,el aperitivo,A2,2,noun,Drinks & Tapas,Tomamos el aperitivo antes de la cena.,We had the appetizer before dinner.,267
+appetizer,el aperitivo / la botana,A2,2,noun,Drinks & Tapas,Tomamos el aperitivo antes de la cena.,We had the appetizer before dinner.,267
 calamari,el calamar,A2,2,noun,Drinks & Tapas,Pedimos calamares a la romana.,We ordered fried calamari.,268
 Iberian ham,el jamón ibérico,A2,2,noun,Drinks & Tapas,Compré jamón ibérico en la tienda gourmet.,I bought Iberian ham at the gourmet shop.,269
 "Spanish pickled skewers, pickled appetizer skewers",la banderillas,A2,2,noun,Drinks & Tapas,Las banderillas tienen aceitunas y pepinillos.,The skewers contain olives and gherkins.,270
 croquette,la croqueta,A2,2,noun,Drinks & Tapas,Me gusta comer croquetas de jamón.,I like to eat ham croquettes.,271
 empanada,el empanada,A2,2,noun,Drinks & Tapas,Me gusta la empanada de carne.,I like meat empanadas.,272
-milkshake,el batido,A2,2,noun,Drinks & Tapas,Me gusta el batido de fresa.,I like strawberry milkshake.,273
+milkshake,el batido / la malteada,A2,2,noun,Drinks & Tapas,Me gusta el batido de fresa.,I like strawberry milkshake.,273
 "infusion, herbal tea",la infusión,A2,2,noun,Drinks & Tapas,Me gusta tomar una infusión antes de dormir.,I like to drink an infusion before sleeping.,274
 hot chocolate,el chocolate caliente,A2,2,noun,Drinks & Tapas,Me gusta tomar chocolate caliente en invierno.,I like to drink hot chocolate in winter.,275
 whiskey,el whisky,A2,2,noun,Drinks & Tapas,"Prefiero el whisky solo, sin hielo.","I prefer whisky neat, without ice.",276
@@ -877,8 +877,8 @@ pumpkin,la calabaza,A2,2,noun,Ingredients,Compré una calabaza para hacer puré.
 "eggplant, aubergine (UK)",la berenjena,A2,2,noun,Ingredients,Voy a preparar una lasaña de berenjena.,I'm going to prepare an eggplant lasagna.,286
 mushroom,el hongo,A2,2,noun,Ingredients,Recogimos hongos frescos en el bosque.,We picked fresh mushrooms in the forest.,287
 "corn, maize",el maíz,A2,2,noun,Ingredients,Compré maíz fresco para hacer tortillas.,I bought fresh corn to make tortillas.,288
-pork,el cerdo,A2,2,noun,Ingredients,Me gusta comer cerdo en la cena.,I like to eat pork for dinner.,289
-cream,el nata,A2,2,noun,Ingredients,Me gusta tomar fresas con nata.,I like to eat strawberries with cream.,290
+pork,el cerdo / el puerco,A2,2,noun,Ingredients,Me gusta comer cerdo en la cena.,I like to eat pork for dinner.,289
+cream,el nata / la crema,A2,2,noun,Ingredients,Me gusta tomar fresas con nata.,I like to eat strawberries with cream.,290
 cereal,el cereal,A2,2,noun,Ingredients,Me gusta comer cereal con leche por la mañana.,I like to eat cereal with milk in the morning.,291
 bean,el frijol,A2,2,noun,Ingredients,Comí frijoles con arroz en el almuerzo.,I ate beans with rice for lunch.,292
 lentil,la lenteja,A2,2,noun,Ingredients,Las lentejas son ricas en hierro.,Lentils are rich in iron.,293
@@ -896,7 +896,7 @@ melon,el melón,A2,2,noun,Fruits & Nuts,Compré un melón dulce en el mercado.,I
 pear,la pera,A2,2,noun,Fruits & Nuts,Compré una pera para el postre.,I bought a pear for dessert.,305
 avocado,el aguacate,A2,2,noun,Fruits & Nuts,Me gusta untar aguacate en el pan tostado.,I like to spread avocado on toasted bread.,306
 raspberry,la frambuesa,A2,2,noun,Fruits & Nuts,Me encanta comer frambuesas frescas.,I love eating fresh raspberries.,307
-apricot,el damasco,A2,2,noun,Fruits & Nuts,Me gusta comer damascos frescos en verano.,I like to eat fresh apricots in summer.,308
+apricot,el damasco / el chabacano,A2,2,noun,Fruits & Nuts,Me gusta comer damascos frescos en verano.,I like to eat fresh apricots in summer.,308
 cherry,la cereza,A2,2,noun,Fruits & Nuts,Me gusta comer cerezas en verano.,I like to eat cherries in summer.,309
 coconut,el coco,A2,2,noun,Fruits & Nuts,Compré un coco en el mercado.,I bought a coconut at the market.,310
 blueberry,el arándano,A2,2,noun,Fruits & Nuts,Me encanta comer arándanos en el desayuno.,I love eating blueberries for breakfast.,311
@@ -908,7 +908,7 @@ peach,el durazno,A2,2,noun,Fruits & Nuts,Me gusta el jugo de durazno.,I like pea
 plum,la ciruela,A2,2,noun,Fruits & Nuts,Compré un kilo de ciruelas en el mercado.,I bought a kilo of plums at the market.,317
 almond,la almendra,A2,2,noun,Fruits & Nuts,Las almendras son muy nutritivas.,Almonds are very nutritious.,318
 walnut,la nuez,A2,2,noun,Fruits & Nuts,Compré un kilo de nueces para preparar un pastel.,I bought a kilo of walnuts to make a cake.,319
-peanut,el maní,A2,2,noun,Fruits & Nuts,Compré un paquete de maní en la tienda.,I bought a packet of peanuts at the store.,320
+peanut,el maní / el cacahuate,A2,2,noun,Fruits & Nuts,Compré un paquete de maní en la tienda.,I bought a packet of peanuts at the store.,320
 hazelnut,la avellana,A2,2,noun,Fruits & Nuts,Me gusta comer avellanas como snack.,I like to eat hazelnuts as a snack.,321
 pistachio,el pistacho,A2,2,noun,Fruits & Nuts,Me gusta comer pistachos por la tarde.,I like to eat pistachios in the afternoon.,322
 chestnut,la castaña,A2,2,noun,Fruits & Nuts,Compramos un kilo de castañas en el mercado.,We bought a kilo of chestnuts at the market.,323
@@ -955,7 +955,7 @@ prescription,la receta,A2,2,noun,Healthcare & Treatment,El doctor me dio una rec
 capsule,la cápsula,A2,2,noun,Healthcare & Treatment,Debes tomar una cápsula después de cada comida.,You should take one capsule after each meal.,364
 ointment,la pomada,A2,2,noun,Healthcare & Treatment,La pomada ayuda a reducir la inflamación.,The ointment helps reduce inflammation.,365
 bandage,la venda,A2,2,noun,Healthcare & Treatment,El doctor puso una venda en la herida.,The doctor put a bandage on the wound.,366
-band-aid,la tirita,A2,2,noun,Healthcare & Treatment,Me corté el dedo y me puse una tirita.,I cut my finger and put on a band-aid.,367
+band-aid,la tirita / la curita,A2,2,noun,Healthcare & Treatment,Me corté el dedo y me puse una tirita.,I cut my finger and put on a band-aid.,367
 antibiotic,el antibiótico,A2,2,noun,Healthcare & Treatment,El médico me recetó un antibiótico.,The doctor prescribed me an antibiotic.,368
 painkiller,el analgésico,A2,2,noun,Healthcare & Treatment,Tomé un analgésico para el dolor de cabeza.,I took a painkiller for the headache.,369
 "serum, IV fluid",el suero,A2,2,noun,Healthcare & Treatment,El paciente recibió suero para hidratarse.,The patient received IV fluid to stay hydrated.,370
@@ -983,7 +983,7 @@ dentist,el dentista,A2,2,noun,Occupations,El dentista me revisó los dientes est
 "veterinarian, vet",el veterinario,A2,2,noun,Occupations,El veterinario revisó al perro.,The veterinarian checked the dog.,392
 carpenter,el carpintero,A2,2,noun,Occupations,Mi abuelo era carpintero.,My grandfather was a carpenter.,393
 electrician,el electricista,A2,2,noun,Occupations,El electricista arregló la luz.,The electrician fixed the light.,394
-plumber,el fontanero,A2,2,noun,Occupations,El fontanero arregló la tubería rota.,The plumber fixed the broken pipe.,395
+plumber,el fontanero / el plomero,A2,2,noun,Occupations,El fontanero arregló la tubería rota.,The plumber fixed the broken pipe.,395
 mechanic,el mecánico,A2,2,noun,Occupations,El mecánico reparó el coche rápidamente.,The mechanic fixed the car quickly.,396
 farmer,el agricultor,A2,2,noun,Occupations,Mi abuelo es agricultor y cultiva maíz.,My grandfather is a farmer and grows corn.,397
 "cook, chef",el cocinero,A2,2,noun,Occupations,El cocinero prepara platos deliciosos.,The cook prepares delicious dishes.,398
@@ -1006,7 +1006,7 @@ part-time,a tiempo parcial,A2,2,phrase,Workplace,Trabajo a tiempo parcial en una
 full-time,a tiempo completo,A2,2,phrase,Workplace,Trabajo a tiempo completo en una oficina.,I work full-time in an office.,415
 client,el cliente,A2,2,noun,Workplace,El cliente está esperando en la recepción.,The client is waiting in the reception.,416
 "team, group",el equipo,A2,2,noun,Workplace,Nuestro equipo ganó el partido de fútbol.,Our team won the soccer match.,417
-intern,el becario,A2,2,noun,Workplace,El becario ayuda en la oficina cada mañana.,The intern helps in the office every morning.,418
+intern,el becario / el practicante,A2,2,noun,Workplace,El becario ayuda en la oficina cada mañana.,The intern helps in the office every morning.,418
 manager,el gerente,A2,2,noun,Workplace,Cada gerente supervisa a un equipo de empleados.,Each manager supervises a team of employees.,419
 supervisor,el supervisor,A2,2,noun,Workplace,El supervisor revisó el trabajo de su equipo.,The supervisor reviewed his team's work.,420
 subordinate,el subordinado,A2,2,noun,Workplace,El jefe pidió un informe a su subordinado.,The boss asked his subordinate for a report.,421
@@ -1214,7 +1214,7 @@ essay,el ensayo,A2,2,noun,Education & Learning,Escribí un ensayo sobre la educa
 "exercise, practice",el ejercicio,A2,2,noun,Education & Learning,El profesor nos dejó cinco ejercicios de matemáticas.,The teacher gave us five math exercises.,623
 project,el proyecto,A2,2,noun,Education & Learning,Tengo un proyecto importante para la escuela.,I have an important project for school.,624
 spell,deletrear,A2,2,verb,Education & Learning,"Por favor, deletrea tu nombre.",Please spell your name.,625
-"marker, felt-tip pen",el rotulador,A2,2,noun,Education & Learning,Usé un rotulador para escribir en la pizarra.,I used a marker to write on the whiteboard.,626
+"marker, felt-tip pen",el rotulador / el plumón,A2,2,noun,Education & Learning,Usé un rotulador para escribir en la pizarra.,I used a marker to write on the whiteboard.,626
 ruler,la regla,A2,2,noun,Education & Learning,Usé la regla para dibujar una línea recta.,I used the ruler to draw a straight line.,627
 glue,el pegamento,A2,2,noun,Education & Learning,El pegamento se seca rápido.,The glue dries quickly.,628
 crayon,el crayón,A2,2,noun,Education & Learning,Compré un crayón rojo para dibujar.,I bought a red crayon to draw.,629
@@ -1223,7 +1223,7 @@ pencil case,el estuche,A2,2,noun,Education & Learning,Guardé mis lápices en el
 dictionary,el diccionario,A2,2,noun,Education & Learning,Busco la palabra en el diccionario.,I look up the word in the dictionary.,632
 atlas,el atlas,A2,2,noun,Education & Learning,Consulté el atlas para encontrar el país.,I consulted the atlas to find the country.,633
 "workbook, exercise book",el cuaderno,A2,2,noun,Education & Learning,El alumno hizo los ejercicios en el cuaderno de matemáticas.,The student did the exercises in the math workbook.,634
-eraser,el borrador,A2,2,noun,Education & Learning,Necesito un borrador para corregir mi dibujo.,I need an eraser to correct my drawing.,635
+eraser,el borrador / la goma,A2,2,noun,Education & Learning,Necesito un borrador para corregir mi dibujo.,I need an eraser to correct my drawing.,635
 pencil sharpener,el sacapuntas,A2,2,noun,Education & Learning,Necesito un sacapuntas para mi lápiz.,I need a pencil sharpener for my pencil.,636
 uniforme,el uniforme,A2,2,noun,Education & Learning,Los estudiantes llevan uniforme en la escuela.,The students wear a uniform at school.,637
 experiment,el experimento,A2,2,noun,Basic Sciences,Realizamos un experimento en el laboratorio.,We carried out an experiment in the laboratory.,638
@@ -1258,7 +1258,7 @@ getaway,la escapada,A2,2,noun,Holidays & Vacation,Hicimos una escapada a la play
 tour,el tour,A2,2,noun,Holidays & Vacation,Hicimos un tour por la ciudad antigua.,We took a tour of the old city.,667
 explore,explorar,A2,2,verb,Holidays & Vacation,Queremos explorar la ciudad antigua.,We want to explore the old city.,668
 go sightseeing,hacer turismo,A2,2,phrase,Holidays & Vacation,Ellos quieren hacer turismo en la costa.,They want to go sightseeing on the coast.,669
-sunbathe,tomar el sol,A2,2,phrase,Holidays & Vacation,Me gusta tomar el sol en la playa.,I like to sunbathe on the beach.,670
+sunbathe,tomar el sol / asolearse,A2,2,phrase,Holidays & Vacation,Me gusta tomar el sol en la playa.,I like to sunbathe on the beach.,670
 New Year,el Año Nuevo,A2,2,noun,Celebrations,El 1 de enero es el día de Año Nuevo.,January 1st is New Year's Day.,671
 Christmas,la Navidad,A2,2,noun,Celebrations,La Navidad se celebra el 25 de diciembre.,Christmas is celebrated on December 25th.,672
 Hanukkah,el Janucá,A2,2,noun,Celebrations,Celebramos Janucá con nuestra familia.,We celebrate Hanukkah with our family.,673
@@ -1276,8 +1276,8 @@ Father's Day,el Día del Padre,A2,2,noun,Celebrations,El Día del Padre se celeb
 Fat Tuesday,el Martes de Carnaval,A2,2,noun,Celebrations,El Martes de Carnaval la ciudad se llena de desfiles y música.,"On Fat Tuesday, the city fills with parades and music.",685
 Festival of Lights,el Fiesta de las Luces,A2,2,noun,Celebrations,La Fiesta de las Luces ilumina toda la ciudad cada diciembre.,The Festival of Lights illuminates the entire city every December.,686
 Fallas,el Fallas,A2,2,noun,Celebrations,Las Fallas se celebran cada marzo en Valencia.,The Fallas are celebrated every March in Valencia.,687
-visa,el visado,A2,2,noun,Travel & Navigation,Necesito un visado para viajar a Japón.,I need a visa to travel to Japan.,688
-boarding pass,la tarjeta de embarque,A2,2,noun,Travel & Navigation,Necesito mi tarjeta de embarque para subir al avión.,I need my boarding pass to board the plane.,689
+visa,el visado / la visa,A2,2,noun,Travel & Navigation,Necesito un visado para viajar a Japón.,I need a visa to travel to Japan.,688
+boarding pass,la tarjeta de embarque / el pase de abordar,A2,2,noun,Travel & Navigation,Necesito mi tarjeta de embarque para subir al avión.,I need my boarding pass to board the plane.,689
 terminal,la terminal,A2,2,noun,Travel & Navigation,La terminal de autobuses está cerca del centro.,,690
 itinerary,el itinerario,A2,2,noun,Travel & Navigation,El itinerario incluye visitas a museos y parques.,The itinerary includes visits to museums and parks.,691
 destination,el destino,A2,2,noun,Travel & Navigation,Nuestro destino es la playa este verano.,Our destination is the beach this summer.,692
@@ -1318,11 +1318,11 @@ South Pole,el Polo Sur,A2,2,noun,Geography,El polo sur es una de las regiones m�
 "downtown, city center",el centro,A2,2,noun,Urban & Public Spaces,Vivo cerca del centro de la ciudad.,I live near the city center.,727
 neighborhood,el barrio,A2,2,noun,Urban & Public Spaces,Vivo en un barrio pequeño.,I live in a small neighborhood.,728
 boulevard,el bulevar,A2,2,noun,Urban & Public Spaces,Paseamos por el bulevar después de cenar.,We walked along the boulevard after dinner.,729
-sidewalk,la acera,A2,2,noun,Urban & Public Spaces,Caminamos por la acera.,We walk on the sidewalk.,730
+sidewalk,la acera / la banqueta,A2,2,noun,Urban & Public Spaces,Caminamos por la acera.,We walk on the sidewalk.,730
 bridge,el puente,A2,2,noun,Urban & Public Spaces,El puente cruza el río.,The bridge crosses the river.,731
 tunnel,el túnel,A2,2,noun,Urban & Public Spaces,El tren pasa por un túnel bajo la montaña.,The train goes through a tunnel under the mountain.,732
 traffic light,el semáforo,A2,2,noun,Urban & Public Spaces,El semáforo está en la esquina de la calle.,The traffic light is at the street corner.,733
-"parking lot, parking",el aparcamiento,A2,2,noun,Urban & Public Spaces,El aparcamiento está lleno hoy.,The parking lot is full today.,734
+"parking lot, parking",el aparcamiento / el estacionamiento,A2,2,noun,Urban & Public Spaces,El aparcamiento está lleno hoy.,The parking lot is full today.,734
 post office,la oficina de correos,A2,2,noun,Urban & Public Spaces,Fui a la oficina de correos para enviar un paquete.,I went to the post office to send a package.,735
 police station,la comisaría (de policía),A2,2,noun,Urban & Public Spaces,Fui a la comisaría a denunciar un robo.,I went to the police station to report a robbery.,736
 "shopping mall, shopping center",el centro comercial,A2,2,noun,Urban & Public Spaces,Fui al centro comercial ayer.,I went to the shopping mall yesterday.,737
@@ -1386,9 +1386,9 @@ tornado,el tornado,A2,2,noun,Environment & Natural Disasters,El tornado destruy�
 tsunami,el tsunami,A2,2,noun,Environment & Natural Disasters,El tsunami llegó a la costa en pocos minutos.,The tsunami reached the coast in a few minutes.,795
 avalanche,la avalancha,A2,2,noun,Environment & Natural Disasters,Los esquiadores corren peligro durante una avalancha.,Skiers are in danger during an avalanche.,796
 computer,la computadora,A2,2,noun,Technology & Devices,Uso la computadora para trabajar y estudiar.,I use the computer to work and study.,797
-laptop,el portátil,A2,2,noun,Technology & Devices,Compré un portátil nuevo para trabajar desde casa.,I bought a new laptop to work from home.,798
+laptop,el portátil / la laptop,A2,2,noun,Technology & Devices,Compré un portátil nuevo para trabajar desde casa.,I bought a new laptop to work from home.,798
 tablet,la tableta,A2,2,noun,Technology & Devices,Compré una tableta nueva para leer libros electrónicos.,I bought a new tablet to read e-books.,799
-"mobile phone, cell phone",el teléfono móvil,A2,2,noun,Technology & Devices,Tengo el teléfono móvil en el bolsillo.,I have the mobile phone in my pocket.,800
+"mobile phone, cell phone",el teléfono móvil / el celular,A2,2,noun,Technology & Devices,Tengo el teléfono móvil en el bolsillo.,I have the mobile phone in my pocket.,800
 computer mouse,el ratón,A2,2,noun,Technology & Devices,El ratón de la computadora está en el escritorio.,The computer mouse is on the desk.,801
 keyboard,el teclado,A2,2,noun,Technology & Devices,El teclado de mi computadora es inalámbrico.,My computer keyboard is wireless.,802
 "monitor, screen",el monitor,A2,2,noun,Technology & Devices,Compré un monitor nuevo para mi computadora.,I bought a new monitor for my computer.,803
@@ -1606,7 +1606,7 @@ retire,jubilarse,B1,3,verb,Personal Details & Life Stages,Mi abuelo se jubiló a
 be born,nacer,B1,3,verb,Personal Details & Life Stages,Mi hermano nació en marzo.,My brother was born in March.,23
 die,morir,B1,3,verb,Personal Details & Life Stages,Mi abuelo murió el año pasado.,My grandfather died last year.,24
 "figure, body shape",la figura,B1,3,noun,Physical Traits,Tiene una figura muy elegante.,She has a very elegant figure.,25
-"bangs, fringe",el flequillo,B1,3,noun,Physical Traits,Se cortó el flequillo para cambiar de look.,She cut her bangs to change her look.,26
+"bangs, fringe",el flequillo / el fleco,B1,3,noun,Physical Traits,Se cortó el flequillo para cambiar de look.,She cut her bangs to change her look.,26
 "appearance, look",el aspecto,B1,3,noun,Physical Traits,Su aspecto es muy elegante.,His appearance is very elegant.,27
 "hairstyle, hairdo",el peinado,B1,3,noun,Physical Traits,Me gusta tu peinado nuevo.,I like your new hairstyle.,28
 "stylish, fashionable",estiloso,B1,3,adjective,Physical Traits,Él siempre se viste muy estiloso.,He always dresses very stylishly.,29
@@ -1732,13 +1732,13 @@ penthouse,el ático,B1,3,noun,Living Arrangements,Compramos un ático con vistas
 "country house, rural house",el cortijo,B1,3,noun,Living Arrangements,El cortijo tiene un patio grande y varios establos.,The country house has a large courtyard and several stables.,149
 "office, study",el despacho,B1,3,noun,Living Arrangements,Trabajo en mi despacho todas las mañanas.,I work in my office every morning.,150
 "basement, cellar",el sótano,B1,3,noun,Living Arrangements,Guardamos las cajas viejas en el sótano.,We keep the old boxes in the basement.,151
-living room,el salón,B1,3,noun,Living Arrangements,Estamos viendo la televisión en el salón.,We are watching TV in the living room.,152
+living room,el salón / la sala,B1,3,noun,Living Arrangements,Estamos viendo la televisión en el salón.,We are watching TV in the living room.,152
 "staircase, stairs",la escalera,B1,3,noun,Living Arrangements,Subimos por la escalera hasta el segundo piso.,We went up the stairs to the second floor.,153
-"storage room, storeroom",el trastero,B1,3,noun,Living Arrangements,Guardamos las cajas en el trastero.,We keep the boxes in the storage room.,154
+"storage room, storeroom",el trastero / la bodega,B1,3,noun,Living Arrangements,Guardamos las cajas en el trastero.,We keep the boxes in the storage room.,154
 "laundry room, washroom",el lavadero,B1,3,noun,Living Arrangements,Colocamos la lavadora en el lavadero.,,155
 "yard, courtyard",el patio,B1,3,noun,Living Arrangements,Los niños juegan en el patio de la escuela.,The children play in the school yard.,156
-(swimming) pool,la piscina,B1,3,noun,Living Arrangements,La piscina está llena de agua limpia.,The swimming pool is full of clean water.,157
-"rent, lease",alquilar,B1,3,verb,Living Arrangements,Voy a alquilar un apartamento en el centro.,I'm going to rent an apartment downtown.,158
+(swimming) pool,la piscina / la alberca,B1,3,noun,Living Arrangements,La piscina está llena de agua limpia.,The swimming pool is full of clean water.,157
+"rent, lease",alquilar / rentar,B1,3,verb,Living Arrangements,Voy a alquilar un apartamento en el centro.,I'm going to rent an apartment downtown.,158
 "move house, move to a new home",mudarse de casa,B1,3,phrase,Living Arrangements,Vamos a mudarnos de casa el próximo mes.,We are going to move to a new house next month.,159
 decorate,decorar,B1,3,verb,Living Arrangements,Vamos a decorar la sala para la fiesta.,We are going to decorate the living room for the party.,160
 furnish,amueblar,B1,3,verb,Living Arrangements,Ella quiere amueblar su oficina con estilo moderno.,She wants to furnish her office with a modern style.,161
@@ -1749,7 +1749,7 @@ renovate,renovar,B1,3,verb,Living Arrangements,Vamos a renovar la cocina este a�
 "breakdown, failure",la avería,B1,3,noun,Living Arrangements,La avería del coche ocurrió en la carretera.,The car's breakdown happened on the road.,166
 blackout,el apagón,B1,3,noun,Living Arrangements,Hubo un apagón en toda la ciudad anoche.,There was a blackout in the whole city last night.,167
 dresser,el tocador,B1,3,noun,Household Objects,Guardé mi ropa en el tocador del dormitorio.,I kept my clothes in the bedroom dresser.,168
-"bedside table, nightstand",la mesita de noche,B1,3,noun,Household Objects,Puse la lámpara sobre la mesita de noche.,I put the lamp on the bedside table.,169
+"bedside table, nightstand",la mesita de noche / el buró,B1,3,noun,Household Objects,Puse la lámpara sobre la mesita de noche.,I put the lamp on the bedside table.,169
 armchair,el sillón,B1,3,noun,Household Objects,Me senté en el sillón a leer un libro.,I sat in the armchair to read a book.,170
 "display cabinet, showcase",el vitrina,B1,3,noun,Household Objects,La vitrina tiene luces para resaltar los objetos.,,171
 blind,la persiana,B1,3,noun,Household Objects,Las persianas están bajadas para que no entre luz.,The blinds are down so no light comes in.,172
@@ -1757,7 +1757,7 @@ fireplace,la chimenea,B1,3,noun,Household Objects,Encendimos la chimenea para ca
 doormat,el felpudo,B1,3,noun,Household Objects,Puse un felpudo nuevo en la entrada de casa.,I put a new doormat at the entrance of the house.,174
 "coat rack, clothes rack",el perchero,B1,3,noun,Household Objects,El perchero está junto a la puerta.,,175
 stool,el taburete,B1,3,noun,Household Objects,Compré un taburete para la cocina.,I bought a stool for the kitchen.,176
-carpet,el moqueta,B1,3,noun,Household Objects,La moqueta hace que la habitación sea más cálida y acogedora.,The carpet makes the room warmer and cozier.,177
+carpet,el moqueta / la alfombra,B1,3,noun,Household Objects,La moqueta hace que la habitación sea más cálida y acogedora.,The carpet makes the room warmer and cozier.,177
 saucepan,la cacerola,B1,3,noun,Household Objects,Puse agua en la cacerola para hervirla.,I put water in the saucepan to boil it.,178
 cutting board,la tabla de cortar,B1,3,noun,Household Objects,Puse la carne sobre la tabla de cortar.,I put the meat on the cutting board.,179
 "dish drainer, drying rack",el escurridor,B1,3,noun,Household Objects,El escurridor está lleno de vasos y cubiertos.,The dish drainer is full of glasses and cutlery.,180
@@ -1765,12 +1765,12 @@ cutting board,la tabla de cortar,B1,3,noun,Household Objects,Puse la carne sobre
 grater,el rallador,B1,3,noun,Household Objects,Necesito un rallador para rallar queso.,I need a grater to grate cheese.,182
 can opener,la abrelatas,B1,3,noun,Household Objects,Usa el abrelatas para abrir la lata de tomate.,Use the can opener to open the tomato can.,183
 corkscrew,el sacacorchos,B1,3,noun,Household Objects,Necesito un sacacorchos para abrir esta botella de vino.,I need a corkscrew to open this bottle of wine.,184
-food processor,el robot de cocina,B1,3,noun,Household Objects,Compré un robot de cocina para preparar sopas y salsas fácilmente.,I bought a food processor to prepare soups and sauces easily.,185
+food processor,el robot de cocina / el procesador de alimentos,B1,3,noun,Household Objects,Compré un robot de cocina para preparar sopas y salsas fácilmente.,I bought a food processor to prepare soups and sauces easily.,185
 teapot,la tetera,B1,3,noun,Household Objects,Compré una tetera nueva para la cocina.,I bought a new teapot for the kitchen.,186
 "clothesline, drying rack",el tendedero,B1,3,noun,Household Objects,Puse la ropa mojada en el tendedero.,I put the wet clothes on the clothesline.,187
 drill,el taladradora,B1,3,noun,Tools and DIY,Compré una taladradora eléctrica para la casa.,I bought an electric drill for the house.,188
-pliers,el alicate,B1,3,noun,Tools and DIY,Necesito un alicate para cortar este alambre.,I need pliers to cut this wire.,189
-screwdriver,el destornillador,B1,3,noun,Tools and DIY,Necesito un destornillador para este tornillo.,I need a screwdriver for this screw.,190
+pliers,el alicate / las pinzas,B1,3,noun,Tools and DIY,Necesito un alicate para cortar este alambre.,I need pliers to cut this wire.,189
+screwdriver,el destornillador / el desarmador,B1,3,noun,Tools and DIY,Necesito un destornillador para este tornillo.,I need a screwdriver for this screw.,190
 hammer,el martillo,B1,3,noun,Tools and DIY,Necesito un martillo para clavar este clavo.,I need a hammer to drive this nail.,191
 "monkey wrench, adjustable wrench",el llave inglesa,B1,3,noun,Tools and DIY,Usé la llave inglesa para apretar la tuerca.,I used the monkey wrench to tighten the nut.,192
 mallet,el mazo,B1,3,noun,Tools and DIY,El carpintero usó un mazo para ensamblar los muebles.,The carpenter used a mallet to assemble the furniture.,193
@@ -1779,7 +1779,7 @@ nut,el tuerca,B1,3,noun,Tools and DIY,Necesito una tuerca para sujetar este pern
 bolt,el perno,B1,3,noun,Tools and DIY,El mecánico ajustó el perno del motor.,The mechanic tightened the engine bolt.,196
 screw,el tornillo,B1,3,noun,Tools and DIY,Necesito un tornillo para arreglar la mesa.,I need a screw to fix the table.,197
 saw,la sierra,B1,3,noun,Tools and DIY,Compré una sierra para cortar madera.,I bought a saw to cut wood.,198
-tape measure,el metro,B1,3,noun,Tools and DIY,Necesito un metro para medir la mesa.,I need a tape measure to measure the table.,199
+tape measure,el metro / el flexómetro,B1,3,noun,Tools and DIY,Necesito un metro para medir la mesa.,I need a tape measure to measure the table.,199
 "level, spirit level",el nivel,B1,3,noun,Tools and DIY,Usé un nivel para asegurar que la estantería quedara recta.,I used a spirit level to make sure the shelf was straight.,200
 varnish,el barniz,B1,3,noun,Tools and DIY,Apliqué una capa de barniz a la mesa de madera.,I applied a coat of varnish to the wooden table.,201
 "stick, glue",pegar,B1,3,verb,Tools and DIY,Voy a pegar las fotos en el álbum.,I'm going to stick the photos in the album.,202
@@ -1941,7 +1941,7 @@ constitution,la constitución,B1,3,noun,Civic Life,La constitución protege los 
 parliament,el parlamento,B1,3,noun,Civic Life,El parlamento aprobó una nueva ley de educación.,The parliament approved a new education law.,358
 election,la elección,B1,3,noun,Civic Life,La elección del presidente se realizará en noviembre.,The election of the president will take place in November.,359
 vote,votar,B1,3,verb,Civic Life,Todos los ciudadanos mayores de edad tienen derecho a votar.,All citizens of legal age have the right to vote.,360
-"town hall, city hall",el ayuntamiento,B1,3,noun,Civic Life,El ayuntamiento está en la plaza principal.,The town hall is in the main square.,361
+"town hall, city hall",el ayuntamiento / el palacio municipal,B1,3,noun,Civic Life,El ayuntamiento está en la plaza principal.,The town hall is in the main square.,361
 court,el juzgado,B1,3,noun,Civic Life,El caso será juzgado en el juzgado local.,The case will be tried in the local court.,362
 embassy,la embajada,B1,3,noun,Civic Life,La embajada de España está en el centro de la ciudad.,The Spanish embassy is in the city center.,363
 equality,la igualdad,B1,3,noun,Civic Life,Todos los ciudadanos deben gozar de igualdad ante la ley.,All citizens must enjoy equality before the law.,364
@@ -2042,7 +2042,7 @@ threaten,amenazar,B1,3,verb,Law & order,El hombre amenazó con llamar a la polic
 "order, organization",el orden,B1,3,noun,Law & order,En la oficina siempre hay orden en los documentos.,"In the office, there is always order in the documents.",459
 "detention, arrest",la detención,B1,3,noun,Law & order,La detención ocurrió en el centro de la ciudad.,The detention happened in the city center.,460
 arrest,arrestar,B1,3,verb,Law & order,Arrestaron al ladrón anoche.,They arrested the thief last night.,461
-"mug, rob",atracar,B1,3,verb,Law & order,Lo intentaron atracar cuando salía del banco.,They tried to mug him when he was leaving the bank.,462
+"mug, rob",atracar / asaltar,B1,3,verb,Law & order,Lo intentaron atracar cuando salía del banco.,They tried to mug him when he was leaving the bank.,462
 pickpocket,el carterista,B1,3,noun,Law & order,El carterista robó la cartera en el metro.,The pickpocket stole the wallet in the subway.,463
 judge,el juez,B1,3,noun,Law & order,El juez dictó la sentencia final.,The judge issued the final verdict.,464
 prosecutor,el fiscal,B1,3,noun,Law & order,El fiscal presentó las pruebas contra el acusado.,The prosecutor presented the evidence against the accused.,465
@@ -2174,7 +2174,7 @@ tutor,el tutor,B1,3,noun,Education & Academia,Tengo un tutor que me ayuda con ma
 full professor,el catedrático,B1,3,noun,Education & Academia,El catedrático dio una conferencia sobre filosofía moderna.,The professor gave a lecture on modern philosophy.,591
 "principal, headmaster",el director,B1,3,noun,Education & Academia,Todos los alumnos deben respetar al director.,All students must respect the principal.,592
 bachelor's degree,la licenciatura,B1,3,noun,Education & Academia,Estoy estudiando una licenciatura en psicología.,I'm studying for a bachelor's degree in psychology.,593
-master's degree,el máster,B1,3,noun,Education & Academia,Está haciendo un máster en ingeniería ambiental.,He is doing a master's degree in environmental engineering.,594
+master's degree,el máster / la maestría,B1,3,noun,Education & Academia,Está haciendo un máster en ingeniería ambiental.,He is doing a master's degree in environmental engineering.,594
 "doctoral degree, PhD",el doctorado,B1,3,noun,Education & Academia,Obtuvo su doctorado en física el año pasado.,He obtained his doctoral degree in physics last year.,595
 "specialization, major",la especialización,B1,3,noun,Education & Academia,María está haciendo una especialización en biotecnología.,María is doing a specialization in biotechnology.,596
 medicine,la medicina,B1,3,noun,Fields of Study,Estudio medicina en la universidad.,I study medicine at the university.,597
@@ -2245,24 +2245,24 @@ report,reportar,B1,3,verb,Media & Journalism,El periodista reportó la noticia a
 public transportation,el transporte público,B1,3,noun,Transportation,El transporte público en esta ciudad es muy eficiente.,Public transportation in this city is very efficient.,662
 "tram, streetcar",el tranvía,B1,3,noun,Transportation,El tranvía pasa cada diez minutos por esta calle.,The tram passes every ten minutes on this street.,663
 ferry,el ferry,B1,3,noun,Transportation,El ferry sale a las ocho de la mañana.,The ferry leaves at eight in the morning.,664
-"camper, caravan",la caravana,B1,3,noun,Transportation,Viajamos en una caravana por la costa.,We traveled in a caravan along the coast.,665
-van,la furgoneta,B1,3,noun,Transportation,La furgoneta está estacionada frente a la casa.,The van is parked in front of the house.,666
+"camper, caravan",la caravana / la casa rodante,B1,3,noun,Transportation,Viajamos en una caravana por la costa.,We traveled in a caravan along the coast.,665
+van,la furgoneta / la camioneta,B1,3,noun,Transportation,La furgoneta está estacionada frente a la casa.,The van is parked in front of the house.,666
 platform,el andén,B1,3,noun,Transportation,Esperamos en el andén número tres.,We waited on platform number three.,667
 "road, path",la vía,B1,3,noun,Transportation,Siguieron la vía del río hasta el pueblo.,They followed the river path to the village.,668
 "dock, pier",el embarcadero,B1,3,noun,Transportation,El barco llegó al embarcadero esta mañana.,The ship arrived at the dock this morning.,669
 "road, highway",la carretera,B1,3,noun,Transportation,La carretera está llena de coches.,The road is full of cars.,670
 "highway, freeway",la autopista,B1,3,noun,Transportation,Condujimos por la autopista durante cinco horas.,We drove on the highway for five hours.,671
 "highway, freeway",la autovía,B1,3,noun,Transportation,La autovía conecta dos ciudades importantes.,The highway connects two important cities.,672
-roundabout,la rotonda,B1,3,noun,Transportation,La rotonda está cerca del centro comercial.,The roundabout is near the shopping center.,673
+roundabout,la rotonda / la glorieta,B1,3,noun,Transportation,La rotonda está cerca del centro comercial.,The roundabout is near the shopping center.,673
 toll booth,el peaje,B1,3,noun,Transportation,La fila en el peaje estaba muy larga esta mañana.,The line at the toll booth was very long this morning.,674
 "gas station, petrol station (UK)",la gasolinera,B1,3,noun,Transportation,Paramos en una gasolinera para llenar el depósito.,We stopped at a gas station to fill the tank.,675
-traffic jam,el atasco,B1,3,noun,Transportation,Hay un atasco en la autopista.,There is a traffic jam on the highway.,676
+traffic jam,el atasco / el embotellamiento,B1,3,noun,Transportation,Hay un atasco en la autopista.,There is a traffic jam on the highway.,676
 delay,el retraso,B1,3,noun,Transportation,El tren salió con un retraso de veinte minutos.,The train left with a twenty-minute delay.,677
 take off,despegar,B1,3,verb,Transportation,El avión despega a las ocho de la mañana.,The plane takes off at eight in the morning.,678
 land,aterrizar,B1,3,verb,Transportation,El avión va a aterrizar en cinco minutos.,The plane is going to land in five minutes.,679
 "get on, ride",montar,B1,3,verb,Transportation,Él montó en el tren hacia la ciudad.,He got on the train to the city.,680
 pilot,el piloto,B1,3,noun,Transportation,Los pilotos deben recibir mucha formación.,Pilots must receive a lot of training.,681
-flight attendant,el azafato,B1,3,noun,Transportation,El azafato ayudó a los pasajeros durante el vuelo.,The flight attendant helped the passengers during the flight.,682
+flight attendant,el azafato / el sobrecargo,B1,3,noun,Transportation,El azafato ayudó a los pasajeros durante el vuelo.,The flight attendant helped the passengers during the flight.,682
 "train driver, locomotive operator",el maquinista,B1,3,noun,Transportation,El maquinista condujo el tren con cuidado.,The train driver drove the train carefully.,683
 captain,el capitán,B1,3,noun,Transportation,El capitán del barco saludó a los pasajeros.,The ship's captain greeted the passengers.,684
 taxi driver,el taxista,B1,3,noun,Transportation,El taxista maneja muy bien.,The taxi driver drives very well.,685
@@ -2273,39 +2273,39 @@ battery,la batería,B1,3,noun,Cars & Driving,Necesito comprar una batería nueva
 brake,el freno,B1,3,noun,Cars & Driving,Pisa el freno para detener el coche.,Press the brake to stop the car.,690
 clutch pedal,el embrague,B1,3,noun,Cars & Driving,Pisa el embrague antes de cambiar de marcha.,Press the clutch pedal before changing gears.,691
 headlight,el faro,B1,3,noun,Cars & Driving,El faro del coche estaba apagado.,The car's headlight was off.,692
-license plate,la matrícula,B1,3,noun,Cars & Driving,La matrícula del coche está en la parte trasera.,The car's license plate is on the back.,693
+license plate,la matrícula / la placa,B1,3,noun,Cars & Driving,La matrícula del coche está en la parte trasera.,The car's license plate is on the back.,693
 steering wheel,el volante,B1,3,noun,Cars & Driving,El volante del coche es de cuero.,The car's steering wheel is made of leather.,694
-tire,el neumático,B1,3,noun,Cars & Driving,El neumático del coche está pinchado.,The car's tire is flat.,695
-"indicator, blinker",el intermitente,B1,3,noun,Cars & Driving,El intermitente del coche está roto.,The car's indicator is broken.,696
+tire,el neumático / la llanta,B1,3,noun,Cars & Driving,El neumático del coche está pinchado.,The car's tire is flat.,695
+"indicator, blinker",el intermitente / la direccional,B1,3,noun,Cars & Driving,El intermitente del coche está roto.,The car's indicator is broken.,696
 "windshield, windscreen",el parabrisas,B1,3,noun,Cars & Driving,El parabrisas estaba sucio y no se veía bien.,The windshield was dirty and it wasn't easy to see.,697
 seat,el asiento,B1,3,noun,Cars & Driving,Encontré un asiento libre en el autobús.,I found a free seat on the bus.,698
 seat belt,el cinturón de seguridad,B1,3,noun,Cars & Driving,Ponte el cinturón de seguridad antes de arrancar.,Put on your seat belt before starting the car.,699
-"trunk, boot",el maletero,B1,3,noun,Cars & Driving,Puse las maletas en el maletero del coche.,I put the suitcases in the car trunk.,700
+"trunk, boot",el maletero / la cajuela,B1,3,noun,Cars & Driving,Puse las maletas en el maletero del coche.,I put the suitcases in the car trunk.,700
 horn,el claxon,B1,3,noun,Cars & Driving,El conductor tocó el claxon para advertir al peatón.,The driver honked the horn to warn the pedestrian.,701
-"side mirror, wing mirror",el retrovisor exterior,B1,3,noun,Cars & Driving,El retrovisor exterior está sucio y no puedo ver bien.,The side mirror is dirty and I can't see well.,702
+"side mirror, wing mirror",el retrovisor exterior / el espejo lateral,B1,3,noun,Cars & Driving,El retrovisor exterior está sucio y no puedo ver bien.,The side mirror is dirty and I can't see well.,702
 gear shift,la palanca de cambios,B1,3,noun,Cars & Driving,La palanca de cambios está en el centro del coche.,The gear shift is in the center of the car.,703
 wheel,la rueda,B1,3,noun,Cars & Driving,La bicicleta tiene dos ruedas.,The bicycle has two wheels.,704
-bumper,el parachoques,B1,3,noun,Cars & Driving,Necesitamos cambiar el parachoques trasero.,We need to replace the rear bumper.,705
+bumper,el parachoques / la defensa,B1,3,noun,Cars & Driving,Necesitamos cambiar el parachoques trasero.,We need to replace the rear bumper.,705
 gasoline,la gasolina,B1,3,noun,Cars & Driving,El coche necesita gasolina para funcionar.,The car needs gasoline to run.,706
 driver's license,la licencia de conducir,B1,3,noun,Cars & Driving,Necesito renovar mi licencia de conducir.,I need to renew my driver's license.,707
 right of way,el derecho de paso,B1,3,noun,Cars & Driving,"En la rotonda, los coches tienen derecho de paso.","At the roundabout, cars have the right of way.",708
-"crosswalk, pedestrian crossing",el paso de peatones,B1,3,noun,Cars & Driving,Siempre cruzo por el paso de peatones.,I always cross at the crosswalk.,709
-stop sign,la señal de stop,B1,3,noun,Cars & Driving,La señal de stop está en la esquina.,The stop sign is on the corner.,710
+"crosswalk, pedestrian crossing",el paso de peatones / el paso peatonal,B1,3,noun,Cars & Driving,Siempre cruzo por el paso de peatones.,I always cross at the crosswalk.,709
+stop sign,la señal de stop / el alto,B1,3,noun,Cars & Driving,La señal de stop está en la esquina.,The stop sign is on the corner.,710
 "brake, slow down",frenar,B1,3,verb,Cars & Driving,El conductor tuvo que frenar de repente.,The driver had to brake suddenly.,711
-park,aparcar,B1,3,verb,Cars & Driving,Voy a aparcar el coche cerca del restaurante.,I'm going to park the car near the restaurant.,712
+park,aparcar / estacionar,B1,3,verb,Cars & Driving,Voy a aparcar el coche cerca del restaurante.,I'm going to park the car near the restaurant.,712
 turn,girar,B1,3,verb,Cars & Driving,Gira a la izquierda en la próxima esquina.,Turn left at the next corner.,713
 "accelerate, speed up",acelerar,B1,3,verb,Cars & Driving,El conductor aceleró al salir del semáforo.,The driver accelerated when leaving the traffic light.,714
-"overtake, pass",adelantar,B1,3,verb,Cars & Driving,El coche adelantó en la curva peligrosa.,The car overtook on the dangerous curve.,715
+"overtake, pass",adelantar / rebasar,B1,3,verb,Cars & Driving,El coche adelantó en la curva peligrosa.,The car overtook on the dangerous curve.,715
 "reverse, move backward",retroceder,B1,3,verb,Cars & Driving,El coche empezó a retroceder lentamente.,The car began to reverse slowly.,716
 "signal, indicate",señalizar,B1,3,verb,Cars & Driving,Debes señalizar antes de girar a la derecha.,You must signal before turning right.,717
 webcam,la cámara web,B1,3,noun,Computer & Tech,Compré una cámara web nueva para mis videollamadas.,I bought a new webcam for my video calls.,718
 "hard drive, hard disk",el disco duro,B1,3,noun,Computer & Tech,Mi computadora tiene un disco duro de 1 TB.,My computer has a 1 TB hard drive.,719
-"flash drive, USB drive",el pendrive,B1,3,noun,Computer & Tech,Guardé mis documentos en un pendrive.,I saved my documents on a flash drive.,720
+"flash drive, USB drive",el pendrive / la memoria USB,B1,3,noun,Computer & Tech,Guardé mis documentos en un pendrive.,I saved my documents on a flash drive.,720
 cable,el cable,B1,3,noun,Computer & Tech,El cable está conectado al televisor.,The cable is connected to the television.,721
 charger,el cargador,B1,3,noun,Computer & Tech,Necesito un cargador para mi móvil.,I need a charger for my phone.,722
 router,el router,B1,3,noun,Computer & Tech,El router está en la sala de estar.,The router is in the living room.,723
 modem,el módem,B1,3,noun,Computer & Tech,El módem está junto al router.,The modem is next to the router.,724
-click,clicar,B1,3,verb,Computer & Tech,Clica en el enlace para abrir la página.,Click on the link to open the page.,725
+click,clicar / dar clic,B1,3,verb,Computer & Tech,Clica en el enlace para abrir la página.,Click on the link to open the page.,725
 type,teclear,B1,3,verb,Computer & Tech,Tecleo muy rápido en el ordenador.,I type very fast on the computer.,726
 "turn on, switch on",encender,B1,3,verb,Computer & Tech,Enciendo la luz cuando entro en la habitación.,I turn on the light when I enter the room.,727
 "turn off, switch off",apagar,B1,3,verb,Computer & Tech,"Apaga la luz, por favor.","Turn off the light, please.",728
@@ -2343,15 +2343,15 @@ champion,el campeón,B1,3,noun,Sports,El campeón ganó la medalla de oro en la 
 "coach, trainer",el entrenador,B1,3,noun,Sports,Mi entrenador me ayuda a mejorar cada día.,My coach helps me improve every day.,760
 "referee, umpire",el árbitro,B1,3,noun,Sports,El árbitro señaló una falta en el primer minuto.,The referee called a foul in the first minute.,761
 "goalkeeper, goalie",el portero,B1,3,noun,Sports,Nuestro portero es el mejor de la liga.,Our goalie is the best in the league.,762
-midfielder,el centrocampista,B1,3,noun,Sports,El centrocampista distribuyó el balón a los delanteros.,The midfielder passed the ball to the forwards.,763
+midfielder,el centrocampista / el mediocampista,B1,3,noun,Sports,El centrocampista distribuyó el balón a los delanteros.,The midfielder passed the ball to the forwards.,763
 "forward, striker",el delantero,B1,3,noun,Sports,El delantero marcó dos goles en el partido.,The forward scored two goals in the match.,764
 offside,el fuera de juego,B1,3,noun,Sports,El árbitro señaló fuera de juego contra el delantero.,The referee called offside against the forward.,765
 "shot, strike",el disparo,B1,3,noun,Sports,Practicamos disparos durante el entrenamiento.,We practiced shots during training.,766
 foul,la falta,B1,3,noun,Sports,El árbitro señaló una falta contra el jugador.,The referee called a foul against the player.,767
 "goal, goalpost",la portería,B1,3,noun,Sports,El balón entró en la portería y marcaron un gol.,The ball entered the goal and they scored a goal.,768
 free kick,el tiro libre,B1,3,noun,Sports,El jugador cobró un tiro libre y marcó un gol.,The player took a free kick and scored a goal.,769
-penalty,el penalti,B1,3,noun,Sports,El árbitro pitó un penalti a favor del equipo local.,The referee awarded a penalty to the home team.,770
-"overtime, extra time",la prórroga,B1,3,noun,Sports,El partido terminó empatado y se jugará una prórroga.,The match ended in a tie and will go into overtime.,771
+penalty,el penalti / el penal,B1,3,noun,Sports,El árbitro pitó un penalti a favor del equipo local.,The referee awarded a penalty to the home team.,770
+"overtime, extra time",la prórroga / el tiempo extra,B1,3,noun,Sports,El partido terminó empatado y se jugará una prórroga.,The match ended in a tie and will go into overtime.,771
 "fan, supporter",el aficionado,B1,3,noun,Sports,Soy aficionado al fútbol desde niño.,I've been a soccer fan since I was a child.,772
 "spectator, viewer",el espectador,B1,3,noun,Sports,El espectador aplaudió al final de la obra.,The spectator applauded at the end of the play.,773
 medal,la medalla,B1,3,noun,Sports,Ganó una medalla de oro en los Juegos Olímpicos.,He won a gold medal at the Olympic Games.,774
@@ -2359,7 +2359,7 @@ record,el récord,B1,3,noun,Sports,Rompió el récord mundial en los 100 metros.
 tackle,taclear,B1,3,verb,Sports,"Durante el partido, el jugador intentó taclear varias veces.","During the match, the player tried to tackle several times.",776
 pass (the ball),pasar,B1,3,verb,Sports,El centrocampista pasó el balón al delantero.,The midfielder passed the ball to the forward.,777
 throw,lanzar,B1,3,verb,Sports,El jugador lanzó el balón al área rival.,The player threw the ball into the opponent's area.,778
-shoot,chutar,B1,3,verb,Sports,El delantero chutó al arco y marcó un gol.,The forward shot at goal and scored.,779
+shoot,chutar / tirar,B1,3,verb,Sports,El delantero chutó al arco y marcó un gol.,The forward shot at goal and scored.,779
 dribble,driblar,B1,3,verb,Sports,El delantero dribló a dos defensores antes de chutar.,The forward dribbled past two defenders before shooting.,780
 palm,la palma,B1,3,noun,Human Body,Me corté la palma mientras cocinaba.,I cut the palm of my hand while cooking.,781
 thumb,el pulgar,B1,3,noun,Human Body,Me corté el pulgar mientras abría la botella.,I cut my thumb while opening the bottle.,782
@@ -2416,10 +2416,10 @@ sneeze,estornudar,B1,3,verb,Health & Medicine,"Cuando tengo alergia, suelo estor
 "raincoat, trench coat",la gabardina,B1,3,noun,Fashion & Outfits,Ella compró una gabardina nueva para la temporada de lluvias.,She bought a new raincoat for the rainy season.,833
 "vest, waistcoat",el chaleco,B1,3,noun,Fashion & Outfits,Juan se puso un chaleco sobre la camisa.,Juan put on a vest over his shirt.,834
 jersey,el jersey,B1,3,noun,Fashion & Outfits,Él lleva un jersey azul cuando hace ejercicio.,He wears a blue jersey when exercising.,835
-cardigan,la rebeca,B1,3,noun,Fashion & Outfits,María lleva una rebeca azul sobre su vestido.,María is wearing a blue cardigan over her dress.,836
-"overalls, jumpsuit",el mono,B1,3,noun,Fashion & Outfits,Este mono de trabajo es muy resistente.,These work overalls are very durable.,837
-"jacket, light jacket",la cazadora,B1,3,noun,Fashion & Outfits,Prefiero una cazadora ligera cuando hace viento.,I prefer a light jacket when it's windy.,838
-panties,la braga,B1,3,noun,Fashion & Outfits,Compré unas bragas de algodón muy cómodas.,I bought very comfortable cotton panties.,839
+cardigan,la rebeca / el cárdigan,B1,3,noun,Fashion & Outfits,María lleva una rebeca azul sobre su vestido.,María is wearing a blue cardigan over her dress.,836
+"overalls, jumpsuit",el mono / el overol,B1,3,noun,Fashion & Outfits,Este mono de trabajo es muy resistente.,These work overalls are very durable.,837
+"jacket, light jacket",la cazadora / la chamarra,B1,3,noun,Fashion & Outfits,Prefiero una cazadora ligera cuando hace viento.,I prefer a light jacket when it's windy.,838
+panties,la braga / la pantaleta,B1,3,noun,Fashion & Outfits,Compré unas bragas de algodón muy cómodas.,I bought very comfortable cotton panties.,839
 "heels, high heels",el tacones,B1,3,noun,Fashion & Outfits,Ana lleva tacones altos para la fiesta.,Ana is wearing high heels for the party.,840
 leather,el piel,B1,3,noun,Fashion & Outfits,Este bolso está hecho de piel auténtica.,This bag is made of genuine leather.,841
 linen,el lino,B1,3,noun,Fashion & Outfits,Compré una camisa de lino para el verano.,I bought a linen shirt for the summer.,842
@@ -2443,7 +2443,7 @@ acne,el acné,B1,3,noun,Personal Care & Hygiene,El médico recomendó un tratami
 nail clipper,el cortauñas,B1,3,noun,Personal Care & Hygiene,Usé el cortauñas para arreglar mis uñas.,I used the nail clipper to trim my nails.,860
 deodorant,el desodorante,B1,3,noun,Personal Care & Hygiene,Me pongo desodorante todos los días.,I put on deodorant every day.,861
 dental floss,el hilo dental,B1,3,noun,Personal Care & Hygiene,Es importante usar hilo dental todos los días.,It is important to use dental floss every day.,862
-mouthwash,el colutorio,B1,3,noun,Personal Care & Hygiene,Uso colutorio todos los días después de cepillarme los dientes.,I use mouthwash every day after brushing my teeth.,863
+mouthwash,el colutorio / el enjuague bucal,B1,3,noun,Personal Care & Hygiene,Uso colutorio todos los días después de cepillarme los dientes.,I use mouthwash every day after brushing my teeth.,863
 "tooth decay, cavity",la caries,B1,3,noun,Personal Care & Hygiene,La caries puede causar dolor de muelas.,Tooth decay can cause a toothache.,864
 dental abscess,el flemón,B1,3,noun,Personal Care & Hygiene,Tengo un flemón muy doloroso en la encía.,I have a very painful dental abscess in my gum.,865
 "filling, dental filling",el empaste,B1,3,noun,Personal Care & Hygiene,El dentista me hizo un empaste en una muela.,The dentist gave me a filling in a molar.,866
@@ -2451,7 +2451,7 @@ toothpick,el palillo,B1,3,noun,Personal Care & Hygiene,Uso un palillo después d
 plaque,la placa,B1,3,noun,Personal Care & Hygiene,El dentista encontró placa en mis dientes.,The dentist found plaque on my teeth.,868
 gum,la encía,B1,3,noun,Personal Care & Hygiene,Me duele una encía.,One of my gums hurts.,869
 tartar,el sarro,B1,3,noun,Personal Care & Hygiene,El dentista me quitó el sarro de los dientes.,The dentist removed the tartar from my teeth.,870
-"hair salon, hairdresser's",la peluquería,B1,3,noun,Beauty Treatment,La peluquería abre a las nueve de la mañana.,The hairdresser's opens at nine in the morning.,871
+"hair salon, hairdresser's",la peluquería / la estética,B1,3,noun,Beauty Treatment,La peluquería abre a las nueve de la mañana.,The hairdresser's opens at nine in the morning.,871
 beauty salon,el salón de belleza,B1,3,noun,Beauty Treatment,Hoy voy al salón de belleza a cortarme el cabello.,Today I'm going to the beauty salon to get a haircut.,872
 manicure,el manicura,B1,3,noun,Beauty Treatment,Fui a hacerme la manicura ayer.,I went to get a manicure yesterday.,873
 pedicure,la pedicura,B1,3,noun,Beauty Treatment,Me hice una pedicura en el salón de belleza.,I got a pedicure at the beauty salon.,874
@@ -2462,11 +2462,11 @@ aromatherapy,la aromaterapia,B1,3,noun,Beauty Treatment,Me gusta usar aromaterap
 haircut,el corte de pelo,B1,3,noun,Beauty Treatment,Mañana tengo cita para un corte de pelo.,Tomorrow I have an appointment for a haircut.,879
 "dye (hair), color",teñir,B1,3,verb,Beauty Treatment,Quiero teñir mi cabello de negro.,I want to dye my hair black.,880
 bleaching,la decoloración,B1,3,noun,Beauty Treatment,La decoloración puede dañar el cabello si no se hace correctamente.,Bleaching can damage hair if it's not done properly.,881
-hairspray,la laca,B1,3,noun,Beauty Treatment,Me puse laca para que el peinado dure todo el día.,I put on hairspray so the hairstyle lasts all day.,882
+hairspray,la laca / el spray para el pelo,B1,3,noun,Beauty Treatment,Me puse laca para que el peinado dure todo el día.,I put on hairspray so the hairstyle lasts all day.,882
 facial cleansing,el limpieza facial,B1,3,noun,Beauty Treatment,Hoy tengo una cita para una limpieza facial.,I have an appointment for a facial cleansing today.,883
 "barber shop, barber shop",la barbería,B1,3,noun,Beauty Treatment,Voy a la barbería todos los meses.,I go to the barber shop every month.,884
 razor,la navaja,B1,3,noun,Beauty Treatment,Me afeité la barba con la navaja.,I shaved my beard with the razor.,885
-"electric razor, shaving machine",la maquinilla de afeitar,B1,3,noun,Beauty Treatment,Mi padre usa una maquinilla de afeitar eléctrica.,My father uses an electric shaving machine.,886
+"electric razor, shaving machine",la maquinilla de afeitar / la rasuradora,B1,3,noun,Beauty Treatment,Mi padre usa una maquinilla de afeitar eléctrica.,My father uses an electric shaving machine.,886
 toupee,el tupé,B1,3,noun,Beauty Treatment,Juan se puso un tupé para la fiesta de disfraces.,Juan wore a toupee for the costume party.,887
 nail file,la lima,B1,3,noun,Beauty Treatment,Ella usó una lima para arreglar sus uñas.,She used a nail file to fix her nails.,888
 tweezers,las pinzas,B1,3,noun,Beauty Treatment,Las pinzas son útiles para depilar las cejas.,Tweezers are useful for plucking eyebrows.,889
@@ -2485,7 +2485,7 @@ blusher,el rubor,B1,3,noun,Make-up & Cosmetics,Me puse rubor rosa para la fiesta
 lip gloss,el brillo,B1,3,noun,Make-up & Cosmetics,Me puse un brillo en los labios antes de salir.,I put on lip gloss before going out.,902
 brush,la brocha,B1,3,noun,Make-up & Cosmetics,La brocha de maquillaje es suave y cómoda.,The makeup brush is soft and comfortable.,903
 concealer,el corrector,B1,3,noun,Make-up & Cosmetics,Uso corrector para cubrir las ojeras.,I use concealer to cover dark circles.,904
-lipstick,el pintalabios,B1,3,noun,Make-up & Cosmetics,Compré un pintalabios rojo para la fiesta.,I bought a red lipstick for the party.,905
+lipstick,el pintalabios / el labial,B1,3,noun,Make-up & Cosmetics,Compré un pintalabios rojo para la fiesta.,I bought a red lipstick for the party.,905
 remove makeup,desmaquillar,B1,3,verb,Make-up & Cosmetics,Me desmaquillo todas las noches antes de dormir.,I remove my makeup every night before sleeping.,906
 facial toner,el tónico facial,B1,3,noun,Make-up & Cosmetics,Uso tónico facial después de lavar mi cara.,I use facial toner after washing my face.,907
 lotion,la loción,B1,3,noun,Make-up & Cosmetics,Uso una loción para hidratar mi piel seca.,I use a lotion to moisturize my dry skin.,908
@@ -2635,17 +2635,17 @@ congratulate,felicitar,B1,3,verb,Celebrations & Parties,Felicité a mi amigo por
 give,regalar,B1,3,verb,Celebrations & Parties,Voy a regalar un libro a mi amiga.,I'm going to give a book to my friend.,1052
 "meet, get together",reunirse,B1,3,verb,Celebrations & Parties,Nos vamos a reunir mañana para planear el viaje.,We are going to meet tomorrow to plan the trip.,1053
 wrap,envolver,B1,3,verb,Celebrations & Parties,Voy a envolver el regalo con papel rojo.,I'm going to wrap the gift with red paper.,1054
-kite,la cometa,B1,3,noun,Games & Toys,Los niños hicieron volar la cometa en el parque.,The children flew the kite in the park.,1055
+kite,la cometa / el papalote,B1,3,noun,Games & Toys,Los niños hicieron volar la cometa en el parque.,The children flew the kite in the park.,1055
 swing,el columpio,B1,3,noun,Games & Toys,El niño juega en el columpio del parque.,The child plays on the swing in the park.,1056
-slide,el tobogán,B1,3,noun,Games & Toys,El parque tiene un tobogán muy alto.,The park has a very tall slide.,1057
+slide,el tobogán / la resbaladilla,B1,3,noun,Games & Toys,El parque tiene un tobogán muy alto.,The park has a very tall slide.,1057
 "jump rope, skipping rope",la cuerda de saltar,B1,3,noun,Games & Toys,Los niños jugaban con la cuerda de saltar en el patio.,The children were playing with the jump rope in the yard.,1058
-hopscotch,la rayuela,B1,3,noun,Games & Toys,Los niños juegan a la rayuela en el patio de la escuela.,The children play hopscotch in the schoolyard.,1059
-hide-and-seek,el escondite,B1,3,noun,Games & Toys,Los niños juegan al escondite en el jardín.,The children play hide-and-seek in the garden.,1060
+hopscotch,la rayuela / el avión,B1,3,noun,Games & Toys,Los niños juegan a la rayuela en el patio de la escuela.,The children play hopscotch in the schoolyard.,1059
+hide-and-seek,el escondite / las escondidillas,B1,3,noun,Games & Toys,Los niños juegan al escondite en el jardín.,The children play hide-and-seek in the garden.,1060
 doll,la muñeca,B1,3,noun,Games & Toys,La niña juega con su muñeca todo el día.,The girl plays with her doll all day.,1061
 teddy bear,el osito de peluche,B1,3,noun,Games & Toys,Le regalaron un osito de peluche por su cumpleaños.,They gave him a teddy bear for his birthday.,1062
-stroller,el cochecito,B1,3,noun,Games & Toys,Sacamos al bebé a pasear en el cochecito.,We took the baby out for a walk in the stroller.,1063
+stroller,el cochecito / la carriola,B1,3,noun,Games & Toys,Sacamos al bebé a pasear en el cochecito.,We took the baby out for a walk in the stroller.,1063
 building blocks (toy),el bloque de construcción,B1,3,noun,Games & Toys,Mi hijo construyó una torre con bloques de construcción.,My son built a tower with building blocks.,1064
-scooter,el patinete,B1,3,noun,Games & Toys,Mi hijo usa el patinete para ir al colegio.,My son uses the scooter to go to school.,1065
+scooter,el patinete / el patín del diablo,B1,3,noun,Games & Toys,Mi hijo usa el patinete para ir al colegio.,My son uses the scooter to go to school.,1065
 play dough,la plastilina,B1,3,noun,Games & Toys,Los niños jugaron con plastilina en la clase de arte.,The children played with play dough in art class.,1066
 puzzle,el rompecabezas,B1,3,noun,Games & Toys,El rompecabezas está en la mesa del salón.,The puzzle is on the living room table.,1067
 checkers,la damas,B1,3,noun,Games & Toys,Jugamos a las damas después de la cena.,We played checkers after dinner.,1068
@@ -2673,7 +2673,7 @@ some,algunos,B1,3,determiner,Quantities,Algunos estudiantes llegaron tarde.,Some
 pair,el par,B1,3,noun,Quantities,Compré un par de zapatos nuevos.,I bought a new pair of shoes.,1090
 certain,determinados,B1,3,determiner,Quantities,Algunos problemas afectan a determinados estudiantes.,Some problems affect certain students.,1091
 "entire, whole",el totalidad,B1,3,noun,Quantities,Revisamos la totalidad del informe antes de enviarlo.,We reviewed the whole report before sending it.,1092
-"slice, rasher",la loncha,B1,3,noun,Quantities,Cortó varias lonchas de jamón.,He cut several slices of ham.,1093
+"slice, rasher",la loncha / la rebanada,B1,3,noun,Quantities,Cortó varias lonchas de jamón.,He cut several slices of ham.,1093
 slice,la rodaja,B1,3,noun,Quantities,Puse una rodaja de limón en el vaso.,I put a slice of lemon in the glass.,1094
 barely,apenas,B1,3,adverb,Quantities,Apenas tengo dinero para comprar comida.,I barely have enough money to buy food.,1095
 "approximately, about",aproximadamente,B1,3,adverb,Quantities,Llegaremos en aproximadamente una hora.,We will arrive in approximately one hour.,1096
@@ -2732,7 +2732,7 @@ productive,productivo,B2,4,adjective,Qualities & Skills,Ella es una persona prod
 "communicative, sociable",comunicativo,B2,4,adjective,Qualities & Skills,Ella es comunicativa y sabe escuchar a los demás.,She is communicative and knows how to listen to others.,45
 persuasive,persuasivo,B2,4,adjective,Qualities & Skills,Juan fue muy persuasivo en su discurso político.,Juan was very persuasive in his political speech.,46
 eloquent,elocuente,B2,4,adjective,Qualities & Skills,Juan dio un discurso muy elocuente en la ceremonia.,Juan gave a very eloquent speech at the ceremony.,47
-"qualified, skilled",cualificado,B2,4,adjective,Qualities & Skills,Juan es un trabajador muy cualificado en su área.,Juan is a very skilled worker in his field.,48
+"qualified, skilled",cualificado / calificado,B2,4,adjective,Qualities & Skills,Juan es un trabajador muy cualificado en su área.,Juan is a very skilled worker in his field.,48
 "innovative, enterprising",emprendedor,B2,4,adjective,Qualities & Skills,Marta es muy emprendedora y siempre busca nuevas ideas.,Marta is very enterprising and always looks for new ideas.,49
 progressive,progresista,B2,4,adjective,Qualities & Skills,Ella es una política progresista que lucha por la igualdad.,She is a progressive politician who fights for equality.,50
 adaptability,adaptabilidad,B2,4,noun,Qualities & Skills,Juan mostró gran adaptabilidad en su nuevo trabajo.,Juan showed great adaptability in his new job.,51
@@ -2808,7 +2808,7 @@ break up,terminar,B2,4,verb,Heartbreak & Separation,Terminar una relación nunca
 grow apart,distanciarse,B2,4,verb,Heartbreak & Separation,"Con el tiempo, ellos empezaron a distanciarse.","Over time, they began to grow apart.",121
 get over,superar,B2,4,verb,Heartbreak & Separation,Juan todavía no puede superar la ruptura con Ana.,Juan still can't get over the breakup with Ana.,122
 drift apart,alejarse,B2,4,verb,Heartbreak & Separation,"Con el tiempo, ellos comenzaron a alejarse sin darse cuenta.","Over time, they began to drift apart without realizing it.",123
-miss,echar de menos,B2,4,phrase,Heartbreak & Separation,"Después de la ruptura, Juan echaba de menos a Ana todos los días.","After the breakup, Juan missed Ana every day.",124
+miss,echar de menos / extrañar,B2,4,phrase,Heartbreak & Separation,"Después de la ruptura, Juan echaba de menos a Ana todos los días.","After the breakup, Juan missed Ana every day.",124
 elastic,elástico,B2,4,adjective,Clothing & Appearance,La banda es muy elástica y se adapta bien.,The band is very elastic and fits well.,125
 pleated,plisado,B2,4,adjective,Clothing & Appearance,La falda plisada se ve elegante con una blusa sencilla.,The pleated skirt looks elegant with a simple blouse.,126
 "stylish, chic",chic,B2,4,adjective,Clothing & Appearance,Quiero un vestido chic para la fiesta.,I want a stylish dress for the party.,127
@@ -2823,7 +2823,7 @@ trendy,en onda,B2,4,adjective,Clothing & Appearance,Esa chaqueta está muy en on
 sleeveless,sin mangas,B2,4,adjective,Clothing & Appearance,Me compré un vestido sin mangas para el verano.,I bought a sleeveless dress for the summer.,136
 "go together, go well with",casar,B2,4,verb,Clothing & Appearance,Ese color no casa con tu estilo de ropa.,That color doesn't go together with your clothing style.,137
 "clash, not go together",chillar,B2,4,verb,Clothing & Appearance,Ese color chilla con tu vestido.,That color clashes with your dress.,138
-bathrobe,el albornoz,B2,4,noun,Clothing & Appearance,Me puse el albornoz después de la ducha.,I put on the bathrobe after the shower.,139
+bathrobe,el albornoz / la bata de baño,B2,4,noun,Clothing & Appearance,Me puse el albornoz después de la ducha.,I put on the bathrobe after the shower.,139
 "lingerie, women's underwear",la lencería,B2,4,noun,Clothing & Appearance,Compré nueva lencería para la ocasión especial.,I bought new lingerie for the special occasion.,140
 apron,el delantal,B2,4,noun,Clothing & Appearance,Me puse el delantal antes de cocinar.,I put on the apron before cooking.,141
 onesie,el pijama mono,B2,4,noun,Clothing & Appearance,Me compré un pijama mono de felpa para el invierno.,I bought a onesie made of fleece for winter.,142
@@ -2831,14 +2831,14 @@ poncho,el poncho,B2,4,noun,Clothing & Appearance,Me puse un poncho para proteger
 overcoat,el sobretodo,B2,4,noun,Clothing & Appearance,Me puse un sobretodo porque hacía mucho frío.,I put on an overcoat because it was very cold.,144
 pocket,el bolsillo,B2,4,noun,Clothing & Appearance,Puse las llaves en el bolsillo del pantalón.,I put the keys in the pocket of my pants.,145
 bow,el lazo,B2,4,noun,Clothing & Appearance,El vestido tiene un lazo en la cintura.,The dress has a bow at the waist.,146
-zipper,el cremallera,B2,4,noun,Clothing & Appearance,La chaqueta tiene una cremallera metálica.,The jacket has a metal zipper.,147
+zipper,el cremallera / el cierre,B2,4,noun,Clothing & Appearance,La chaqueta tiene una cremallera metálica.,The jacket has a metal zipper.,147
 button,el botón,B2,4,noun,Clothing & Appearance,Se le cayó un botón de la camisa.,A button fell off his shirt.,148
 "wardrobe, clothing collection",el vestuario,B2,4,noun,Clothing & Appearance,Este diseñador presentó su nuevo vestuario de invierno.,This designer presented his new winter wardrobe.,149
 backyard,el jardín trasero,B2,4,noun,Home,Jugamos al fútbol en el jardín trasero.,We played soccer in the backyard.,150
 fence,la valla,B2,4,noun,Home,Pusieron una valla alrededor del jardín.,They put a fence around the garden.,151
 "cabin, hut",la cabaña,B2,4,noun,Home,Pasamos el fin de semana en una cabaña en el bosque.,We spent the weekend in a cabin in the forest.,152
 "hall, foyer",el recibidor,B2,4,noun,Home,El recibidor tiene un espejo grande.,The hall has a big mirror.,153
-lawn,el césped,B2,4,noun,Home,El césped está muy verde después de la lluvia.,The lawn is very green after the rain.,154
+lawn,el césped / el pasto,B2,4,noun,Home,El césped está muy verde después de la lluvia.,The lawn is very green after the rain.,154
 porch,el porche,B2,4,noun,Home,Nos sentamos en el porche a tomar café.,We sat on the porch to have coffee.,155
 children's room,el cuarto de los niños,B2,4,noun,Home,Los juguetes están en el cuarto de los niños.,The toys are in the children's room.,156
 pantry,la despensa,B2,4,noun,Home,Guardé los frascos de mermelada en la despensa.,I put the jars of jam in the pantry.,157
@@ -2846,13 +2846,13 @@ powder room,el tocador,B2,4,noun,Home,El tocador está al lado del salón.,The p
 heating system,la calefacción,B2,4,noun,Home,La calefacción está encendida porque hace frío.,The heating is on because it's cold.,159
 air conditioner,el aire acondicionado,B2,4,noun,Home,El aire acondicionado está roto.,The air conditioner is broken.,160
 bunk bed,la litera,B2,4,noun,Home,Los hermanos duermen en una litera para ahorrar espacio.,The brothers sleep in a bunk bed to save space.,161
-"bedside table, nightstand",la mesilla,B2,4,noun,Home,Puse una lámpara sobre la mesilla.,I put a lamp on the bedside table.,162
+"bedside table, nightstand",la mesilla / el buró,B2,4,noun,Home,Puse una lámpara sobre la mesilla.,I put a lamp on the bedside table.,162
 "crib, cradle",la cuna,B2,4,noun,Home,El bebé duerme plácidamente en su cuna.,The baby sleeps peacefully in his crib.,163
 coffee table,la mesa de centro,B2,4,noun,Home,Puse unas revistas sobre la mesa de centro.,I put some magazines on the coffee table.,164
 "vanity, dressing table",la coqueta,B2,4,noun,Home,Puse mis perfumes sobre la coqueta.,I put my perfumes on the vanity.,165
-wallpaper,el empapelado,B2,4,noun,Home,Cambiamos el empapelado de la sala.,We changed the wallpaper in the living room.,166
-light bulb,la bombilla,B2,4,noun,Home,La bombilla del pasillo está fundida.,The light bulb in the hallway is burnt out.,167
-chandelier,la araña,B2,4,noun,Home,Colgaron una araña de cristal en el comedor.,They hung a crystal chandelier in the dining room.,168
+wallpaper,el empapelado / el tapiz,B2,4,noun,Home,Cambiamos el empapelado de la sala.,We changed the wallpaper in the living room.,166
+light bulb,la bombilla / el foco,B2,4,noun,Home,La bombilla del pasillo está fundida.,The light bulb in the hallway is burnt out.,167
+chandelier,la araña / el candil,B2,4,noun,Home,Colgaron una araña de cristal en el comedor.,They hung a crystal chandelier in the dining room.,168
 rocking chair,la mecedora,B2,4,noun,Home,Mi abuela siempre se sienta en su mecedora por las tardes.,My grandmother always sits in her rocking chair in the afternoons.,169
 alarm clock,el despertador,B2,4,noun,Home,El despertador suena a las siete de la mañana.,The alarm clock rings at seven in the morning.,170
 "bedspread, quilt",la colcha,B2,4,noun,Home,La colcha de la cama es de colores vivos.,The bedspread on the bed is bright-colored.,171
@@ -2881,20 +2881,20 @@ experience,la experiencia,B2,4,noun,Work & Business,Tengo mucha experiencia en a
 "expert, specialist",el experto,B2,4,noun,Work & Business,El profesor es un experto en historia medieval.,The professor is an expert in medieval history.,194
 career,la carrera,B2,4,noun,Work & Business,María está construyendo una carrera en medicina.,María is building a career in medicine.,195
 "duty, task",el oficio,B2,4,noun,Work & Business,Cumplió con el oficio que le asignaron.,He fulfilled the duty assigned to him.,196
-sick leave,la baja,B2,4,noun,Work & Business,Juan pidió la baja por gripe.,Juan asked for sick leave due to the flu.,197
+sick leave,la baja / la incapacidad,B2,4,noun,Work & Business,Juan pidió la baja por gripe.,Juan asked for sick leave due to the flu.,197
 "warehouse, storage",el almacén,B2,4,noun,Work & Business,La empresa tiene un almacén cerca de la fábrica.,The company has a warehouse near the factory.,198
 "logistics, transportation",la logística,B2,4,noun,Work & Business,La empresa contrató a un experto en logística.,The company hired a logistics expert.,199
 shipment,la entrega,B2,4,noun,Work & Business,La entrega de la mercancía tardará tres días.,The shipment of the goods will take three days.,200
 crawl,gatear,B2,4,verb,Physical Movements & Posture,El bebé empezó a gatear a los seis meses.,The baby started crawling at six months.,201
 turn around,girar,B2,4,verb,Physical Movements & Posture,La bailarina giró sobre sí misma varias veces.,The dancer turned around several times.,202
 push,empujar,B2,4,verb,Physical Movements & Posture,El niño empujó la puerta para abrirla.,The child pushed the door to open it.,203
-pull,tirar,B2,4,verb,Physical Movements & Posture,Él tiró la puerta para abrirla.,He pulled the door to open it.,204
+pull,tirar / jalar,B2,4,verb,Physical Movements & Posture,Él tiró la puerta para abrirla.,He pulled the door to open it.,204
 drag,arrastrar,B2,4,verb,Physical Movements & Posture,El niño arrastró su mochila por el pasillo.,The child dragged his backpack along the hallway.,205
 "stagger, sway",tambalearse,B2,4,verb,Physical Movements & Posture,"Después de la fiesta, Juan se tambaleaba al salir del bar.","After the party, Juan staggered as he left the bar.",206
 "bend down, crouch",agacharse,B2,4,verb,Physical Movements & Posture,Me agaché para recoger las llaves.,I bent down to pick up the keys.,207
 "bend, tilt",inclinar,B2,4,verb,Physical Movements & Posture,Inclina la botella para ver cuánto líquido queda.,Tilt the bottle to see how much liquid is left.,208
 kneel,arrodillarse,B2,4,verb,Physical Movements & Posture,"Durante la ceremonia, todos los fieles se arrodillaron.","During the ceremony, all the worshippers knelt.",209
-lie down,tumbarse,B2,4,verb,Physical Movements & Posture,Me tumbé en la cama después de trabajar.,I lay down on the bed after working.,210
+lie down,tumbarse / acostarse,B2,4,verb,Physical Movements & Posture,Me tumbé en la cama después de trabajar.,I lay down on the bed after working.,210
 sit up,incorporarse,B2,4,verb,Physical Movements & Posture,Se incorporó lentamente en la cama.,,211
 "grab, hold",agarrar,B2,4,verb,Physical Movements & Posture,Agarré la cuerda antes de que cayera.,I grabbed the rope before it fell.,212
 lean,apoyarse,B2,4,verb,Physical Movements & Posture,Me apoyé en la pared porque estaba cansado.,I leaned against the wall because I was tired.,213
@@ -2914,7 +2914,7 @@ lying down,acostado,B2,4,adjective,Physical Movements & Posture,Juan está acost
 exercise,el ejercicio,B2,4,noun,Entrenamiento,El ejercicio físico fortalece el cuerpo.,Physical exercise strengthens the body.,227
 "strength, force",la fuerza,B2,4,noun,Entrenamiento,El atleta tiene mucha fuerza en los brazos.,The athlete has a lot of strength in his arms.,228
 stamina,la resistencia,B2,4,noun,Entrenamiento,Los corredores necesitan mucha resistencia para completar un maratón.,Runners need a lot of stamina to complete a marathon.,229
-weight lifting,la halterofilia,B2,4,noun,Entrenamiento,Juan practica halterofilia en el gimnasio todos los días.,Juan practices weight lifting at the gym every day.,230
+weight lifting,la halterofilia / el levantamiento de pesas,B2,4,noun,Entrenamiento,Juan practica halterofilia en el gimnasio todos los días.,Juan practices weight lifting at the gym every day.,230
 "muscle-building, bodybuilding",la musculación,B2,4,noun,Entrenamiento,La musculación requiere constancia y buena alimentación.,Muscle-building requires consistency and good nutrition.,231
 stretching exercise,el estiramiento,B2,4,noun,Entrenamiento,Hago estiramientos antes de correr.,I do stretching exercises before running.,232
 dumbbell,la mancuerna,B2,4,noun,Entrenamiento,Compré una mancuerna para entrenar en casa.,I bought a dumbbell to work out at home.,233
@@ -2953,7 +2953,7 @@ cup (trophy),la copa,B2,4,noun,Sports,El equipo ganó la copa del campeonato.,Th
 scoreboard,el marcador,B2,4,noun,Sports,Miro el marcador cada minuto.,I look at the scoreboard every minute.,266
 lap,la vuelta,B2,4,noun,Sports,El corredor terminó la primera vuelta.,The runner finished the first lap.,267
 round,el round,B2,4,noun,Sports,El combate tiene doce rounds.,The fight has twelve rounds.,268
-"halftime, intermission",entretiempo,B2,4,noun,Sports,Los jugadores descansan en el entretiempo.,The players rest at halftime.,269
+"halftime, intermission",entretiempo / el medio tiempo,B2,4,noun,Sports,Los jugadores descansan en el entretiempo.,The players rest at halftime.,269
 lineup,la alineación,B2,4,noun,Sports,El técnico anunció la alineación.,The coach announced the lineup.,270
 championship,el campeonato,B2,4,noun,Sports,El equipo ganó el campeonato de fútbol.,The team won the football championship.,271
 equipment,el aparato,B2,4,noun,Sports,La competencia requiere diferentes aparatos.,The competition requires different sport equipment.,272
@@ -2962,7 +2962,7 @@ balance beam,el barra de equilibrio,B2,4,noun,Sports,La gimnasta practicó en la
 racket,la pala,B2,4,noun,Sports,Compré una pala nueva para jugar al pádel.,I bought a new racket to play paddle tennis.,275
 oar,el remo,B2,4,noun,Sports,Cada bote tiene dos remos.,Each boat has two oars.,276
 canoe,la canoa,B2,4,noun,Sports,La canoa es muy ligera.,The canoe is very light.,277
-whistle,el pito,B2,4,noun,Sports,El árbitro sopló el pito para iniciar el partido.,The referee blew the whistle to start the match.,278
+whistle,el pito / el silbato,B2,4,noun,Sports,El árbitro sopló el pito para iniciar el partido.,The referee blew the whistle to start the match.,278
 baseball glove,el guante,B2,4,noun,Sports,El jugador lanzó la pelota con su guante de béisbol.,The player threw the ball with his baseball glove.,279
 airline,la aerolínea,B2,4,noun,Travel,Reservé un vuelo con mi aerolínea favorita.,I booked a flight with my favorite airline.,280
 first class,la primera clase,B2,4,noun,Travel,Compré un boleto de primera clase en el avión.,I bought a first class ticket on the plane.,281
@@ -2974,8 +2974,8 @@ window seat,el asiento de ventanilla,B2,4,noun,Travel,Prefiero un asiento de ven
 crew,el tripulación,B2,4,noun,Travel,La tripulación dio la bienvenida a los pasajeros.,The crew welcomed the passengers.,287
 flight attendant,el auxiliar de vuelo,B2,4,noun,Travel,Pregunté al auxiliar de vuelo por una manta.,I asked the flight attendant for a blanket.,288
 "disembark, get off",desembarcar,B2,4,verb,Travel,Los pasajeros comenzaron a desembarcar del barco.,The passengers began to disembark from the ship.,289
-departure lounge,la sala de embarque,B2,4,noun,Travel,Esperamos en la sala de embarque hasta que llamaron a nuestro vuelo.,We waited in the departure lounge until our flight was called.,290
-boarding gate,la puerta de embarque,B2,4,noun,Travel,Esperamos junto a la puerta de embarque.,We waited by the boarding gate.,291
+departure lounge,la sala de embarque / la sala de abordar,B2,4,noun,Travel,Esperamos en la sala de embarque hasta que llamaron a nuestro vuelo.,We waited in the departure lounge until our flight was called.,290
+boarding gate,la puerta de embarque / la puerta de abordar,B2,4,noun,Travel,Esperamos junto a la puerta de embarque.,We waited by the boarding gate.,291
 baggage claim,el reclamo de equipaje,B2,4,noun,Travel,Fuimos directamente al reclamo de equipaje después de aterrizar.,We went straight to the baggage claim after landing.,292
 takeoff,el despegue,B2,4,noun,Travel,El avión está listo para el despegue.,The plane is ready for takeoff.,293
 arrival,la llegada,B2,4,noun,Travel,La llegada del tren fue puntual.,The arrival of the train was on time.,294
@@ -3020,11 +3020,11 @@ underpass,el paso subterráneo,B2,4,noun,Transportation,El paso subterráneo con
 "service area, rest area",el área de servicio,B2,4,noun,Transportation,Paramos en un área de servicio para descansar.,We stopped at a service area to rest.,333
 "junction, interchange",el enlace,B2,4,noun,Transportation,El enlace conecta la autopista con la carretera local.,The junction connects the highway with the local road.,334
 "camper, RV",la casa rodante,B2,4,noun,Transportation,Viajamos por la costa en una casa rodante.,We traveled along the coast in a camper.,335
-tow truck,el remolcador,B2,4,noun,Transportation,El remolcador llevó mi coche al taller.,The tow truck took my car to the repair shop.,336
+tow truck,el remolcador / la grúa,B2,4,noun,Transportation,El remolcador llevó mi coche al taller.,The tow truck took my car to the repair shop.,336
 van,el furgón,B2,4,noun,Transportation,El furgón transporta a los jugadores al estadio.,The van takes the players to the stadium.,337
 trailer,el remolque,B2,4,noun,Transportation,El camión llevaba un remolque lleno de mercancías.,The truck carried a trailer full of goods.,338
 carriage,el carruaje,B2,4,noun,Transportation,El príncipe llegó en un carruaje elegante.,The prince arrived in an elegant carriage.,339
-ride,el paseo en coche,B2,4,noun,Transportation,Dimos un paseo en coche por la costa.,We took a ride along the coast.,340
+ride,el paseo en coche / el paseo en carro,B2,4,noun,Transportation,Dimos un paseo en coche por la costa.,We took a ride along the coast.,340
 "accident, crash",el accidente,B2,4,noun,Transportation,Hubo un accidente en la autopista esta mañana.,There was an accident on the highway this morning.,341
 turn,doblar,B2,4,verb,Transportation,Dobla a la derecha en el semáforo.,Turn right at the traffic light.,342
 run over,atropellar,B2,4,verb,Transportation,El coche atropelló al peatón en el cruce.,The car ran over the pedestrian at the crossing.,343
@@ -3475,7 +3475,7 @@ unemployment rate,la tasa de desempleo,B2,4,noun,Economy,La tasa de desempleo su
 deficit,el déficit,B2,4,noun,Economy,El país registró un déficit presupuestario este año.,The country recorded a budget deficit this year.,788
 surplus,el superávit,B2,4,noun,Economy,El país registró un superávit en la balanza comercial.,The country recorded a surplus in the trade balance.,789
 impoverish,empobrecer,B2,4,verb,Economy,La crisis económica empobrece a muchas familias.,The economic crisis impoverishes many families.,790
-"checking account, current account",la cuenta corriente,B2,4,noun,Finance & Banking,Abrí una cuenta corriente en el banco local.,I opened a checking account at the local bank.,791
+"checking account, current account",la cuenta corriente / la cuenta de cheques,B2,4,noun,Finance & Banking,Abrí una cuenta corriente en el banco local.,I opened a checking account at the local bank.,791
 savings account,la cuenta de ahorro,B2,4,noun,Finance & Banking,Abrí una cuenta de ahorro en el banco.,I opened a savings account at the bank.,792
 "ATM, cash machine",el cajero automático,B2,4,noun,Finance & Banking,El cajero automático no funciona.,The ATM is not working.,793
 invoice,la factura,B2,4,noun,Finance & Banking,La empresa emitió una factura por la venta.,The company issued an invoice for the sale.,794
@@ -3674,7 +3674,7 @@ construction site,la obra,B2,4,noun,Construction,La obra está al lado de mi cas
 map,el plano,B2,4,noun,Construction,Necesito un plano de la ciudad para no perderme.,I need a map of the city so I don't get lost.,987
 "material, substance",el material,B2,4,noun,Construction,Este mueble está hecho de un material muy resistente.,This piece of furniture is made of a very resistant material.,988
 cement,el cemento,B2,4,noun,Construction,El cemento se usa para construir edificios.,Cement is used to build buildings.,989
-concrete,el hormigón,B2,4,noun,Construction,La base de la casa está hecha de hormigón.,The foundation of the house is made of concrete.,990
+concrete,el hormigón / el concreto,B2,4,noun,Construction,La base de la casa está hecha de hormigón.,The foundation of the house is made of concrete.,990
 grout,la lechada,B2,4,noun,Construction,Aplicaron lechada entre las baldosas del baño.,They applied grout between the bathroom tiles.,991
 brick,el ladrillo,B2,4,noun,Construction,Construyeron la casa con ladrillos rojos.,They built the house with red bricks.,992
 tools,los útiles,B2,4,noun,Construction,Los carpinteros tienen muchos útiles en su taller.,The carpenters have many tools in their workshop.,993
@@ -3683,7 +3683,7 @@ wheelbarrow,la carretilla,B2,4,noun,Construction,Llenaron la carretilla con aren
 ladder,la escala,B2,4,noun,Construction,El pintor subió por la escala para pintar la pared.,The painter climbed the ladder to paint the wall.,996
 trowel,la llana,B2,4,noun,Construction,El albañil usó la llana para alisar el cemento.,The mason used the trowel to smooth the cement.,997
 drill,el taladro,B2,4,noun,Construction,Compré un taladro eléctrico para mi taller.,I bought an electric drill for my workshop.,998
-"anchor, rawlplug",el taco,B2,4,noun,Construction,El taco asegura el tornillo en la pared de yeso.,The anchor secures the screw in the plaster wall.,999
+"anchor, rawlplug",el taco / el taquete,B2,4,noun,Construction,El taco asegura el tornillo en la pared de yeso.,The anchor secures the screw in the plaster wall.,999
 tack,la puntilla,B2,4,noun,Construction,Necesito puntillas para este proyecto de manualidades.,I need tacks for this craft project.,1000
 bracket,la escuadra,B2,4,noun,Construction,Colgaron la estantería usando una escuadra de metal.,They hung the shelf using a metal bracket.,1001
 hard hat,el casco,B2,4,noun,Construction,Todos los obreros deben llevar casco en la obra.,All workers must wear a hard hat on the construction site.,1002
@@ -3707,7 +3707,7 @@ magical realism,el realismo mágico,B2,4,noun,Literature & Reading,"""Cien años
 tragicomedy,la tragicomedia,B2,4,noun,Literature & Reading,La obra es una tragicomedia que combina humor y drama.,The play is a tragicomedy that combines humor and drama.,1020
 short story,el relato corto,B2,4,noun,Literature & Reading,Escribió un relato corto sobre un viaje inesperado.,He wrote a short story about an unexpected trip.,1021
 self-help,la autoayuda,B2,4,noun,Literature & Reading,Compré un libro de autoayuda para mejorar mi autoestima.,I bought a self-help book to improve my self-esteem.,1022
-comic book,el tebeo,B2,4,noun,Literature & Reading,Compré un tebeo de aventuras en la tienda de cómics.,I bought an adventure comic book at the comic shop.,1023
+comic book,el tebeo / la historieta,B2,4,noun,Literature & Reading,Compré un tebeo de aventuras en la tienda de cómics.,I bought an adventure comic book at the comic shop.,1023
 manga,el manga,B2,4,noun,Literature & Reading,Me gusta leer manga durante mi tiempo libre.,I like reading manga during my free time.,1024
 summary,el resumen,B2,4,noun,Literature & Reading,El profesor pidió un resumen de la película vista en clase.,The teacher asked for a summary of the movie watched in class.,1025
 bibliography,la bibliografía,B2,4,noun,Literature & Reading,Al final del ensayo incluyó una bibliografía completa.,"At the end of the essay, he included a complete bibliography.",1026
@@ -3715,7 +3715,7 @@ draft,el borrador,B2,4,noun,Literature & Reading,El borrador del informe debe re
 quote,la cita,B2,4,noun,Literature & Reading,Incluyó una cita de Shakespeare en su ensayo.,She included a quote from Shakespeare in her essay.,1028
 footnote,la nota al pie de página,B2,4,noun,Literature & Reading,El autor incluyó una nota al pie de página para explicar el término.,The author included a footnote to explain the term.,1029
 understanding,la comprensión,B2,4,noun,Literature & Reading,La comprensión del texto es fundamental para el examen.,Understanding the text is essential for the exam.,1030
-suspense,el suspense,B2,4,noun,Literature & Reading,El autor mantiene el suspense a lo largo del capítulo.,The author keeps the suspense throughout the chapter.,1031
+suspense,el suspense / el suspenso,B2,4,noun,Literature & Reading,El autor mantiene el suspense a lo largo del capítulo.,The author keeps the suspense throughout the chapter.,1031
 "heading, epigraph",el epígrafe,B2,4,noun,Literature & Reading,El epígrafe del capítulo indica el tema principal.,The chapter heading indicates the main topic.,1032
 speech bubble,el bocadillo,B2,4,noun,Literature & Reading,"En el cómic, el bocadillo muestra lo que dice el personaje.","In the comic, the speech bubble shows what the character says.",1033
 hero,el héroe,B2,4,noun,Fiction & Fantasy,El héroe salvó al pueblo del peligro.,The hero saved the town from danger.,1034
@@ -3927,7 +3927,7 @@ invalidate,invalidar,B2,4,verb,Evaluation & Opinion,Su argumento fue invalidado 
 "choose, select",escoger,B2,4,verb,Preference & Contempt,Debemos escoger la mejor estrategia para el proyecto.,We must choose the best strategy for the project.,1240
 prioritize,priorizar,B2,4,verb,Preference & Contempt,Es importante priorizar las tareas más urgentes.,It is important to prioritize the most urgent tasks.,1241
 "select, pick",seleccionar,B2,4,verb,Preference & Contempt,Seleccioné los mejores libros de la biblioteca.,I picked the best books from the library.,1242
-"crave, fancy",apetecer,B2,4,verb,Preference & Contempt,Nos apetecen unas tapas antes de la película.,We feel like having some tapas before the movie.,1243
+"crave, fancy",apetecer / antojarse,B2,4,verb,Preference & Contempt,Nos apetecen unas tapas antes de la película.,We feel like having some tapas before the movie.,1243
 dilemma,la disyuntiva,B2,4,noun,Preference & Contempt,Me enfrento a una disyuntiva entre estudiar en el extranjero o trabajar aquí.,I face a dilemma between studying abroad or working here.,1244
 "consideration, weighing",la ponderación,B2,4,noun,Preference & Contempt,"Después de mucha ponderación, eligió mudarse a otra ciudad.","After much consideration, he chose to move to another city.",1245
 "preference, liking",la predilección,B2,4,noun,Preference & Contempt,Tiene una predilección por los libros de ciencia ficción.,He has a preference for science fiction books.,1246
@@ -4065,7 +4065,7 @@ crown,la corona,C1,5,noun,The Human Body,La caries comenzó en la superficie de 
 (dental) bridge,el puente,C1,5,noun,The Human Body,El puente dental se cementa sobre los dientes pilares.,The dental bridge is cemented onto the abutment teeth.,27
 homeostasis,la homeostasis,C1,5,noun,The Human Body,El cuerpo humano regula la temperatura para mantener la homeostasis.,The human body regulates temperature to maintain homeostasis.,28
 hearing aid,el audífono,C1,5,noun,Medicine,Mi abuelo perdió su audífono en el parque.,My grandfather lost his hearing aid in the park.,29
-"contact lens, lens",la lentilla,C1,5,noun,Medicine,Se puso la lentilla antes de salir.,She put in her contact lens before going out.,30
+"contact lens, lens",la lentilla / el lente de contacto,C1,5,noun,Medicine,Se puso la lentilla antes de salir.,She put in her contact lens before going out.,30
 "medicine, drug, pharmaceutical",el fármaco,C1,5,noun,Medicine,El fármaco fue aprobado para el tratamiento.,The medicine was approved for treatment.,31
 cure,la cura,C1,5,noun,Medicine,Los científicos buscan la cura para el cáncer.,Scientists are searching for the cure for cancer.,32
 "diuretic, water pill",el diurético,C1,5,noun,Medicine,El médico le recetó un diurético.,The doctor prescribed a diuretic.,33
@@ -4184,7 +4184,7 @@ jaundice,la ictericia,C1,5,noun,Symptoms,El bebé tenía ictericia leve.,The bab
 "carbohydrate, carb",el hidrato de carbono,C1,5,noun,Nutrition and Well-being,Los hidratos de carbono son una fuente principal de energía.,Carbohydrates are a main source of energy.,146
 "legume, pulse",la leguminosa,C1,5,noun,Nutrition and Well-being,Las leguminosas son ricas en proteínas.,Legumes are rich in protein.,147
 chickpea,el garbanzo,C1,5,noun,Nutrition and Well-being,Cociné garbanzos para la sopa.,I cooked chickpeas for the soup.,148
-bean,la judía,C1,5,noun,Nutrition and Well-being,Hoy cocinamos un plato de judías blancas.,Today we cooked a dish of white beans.,149
+bean,la judía / el frijol,C1,5,noun,Nutrition and Well-being,Hoy cocinamos un plato de judías blancas.,Today we cooked a dish of white beans.,149
 "fatty acid, lipid acid",el ácido graso,C1,5,noun,Nutrition and Well-being,Los ácidos grasos son esenciales para el organismo.,Fatty acids are essential for the body.,150
 "dietetic, dietary",dietético,C1,5,adjective,Nutrition and Well-being,Compré un yogur dietético sin azúcar.,I bought a sugar-free diet yogurt.,151
 "vitality, energy",la vitalidad,C1,5,noun,Nutrition and Well-being,Recuperó su vitalidad después del tratamiento.,He regained his vitality after the treatment.,152
@@ -4255,10 +4255,10 @@ discipline (field of study),la disciplina,C1,5,noun,Education,Su investigación 
 "to recognize, to accept",convalidar,C1,5,verb,Education,La universidad convalidó sus estudios extranjeros.,The university recognized his foreign studies.,217
 "e-campus, virtual campus, online campus",el campus virtual,C1,5,noun,Education,Los estudiantes acceden al campus virtual desde cualquier lugar.,Students access the e-campus from anywhere.,218
 refresher course,el curso de reciclaje,C1,5,noun,Education,Hice un curso de reciclaje antes de volver al trabajo.,I took a refresher course before returning to work.,219
-"grind, bookworm, swot",el empollón,C1,5,noun,Education,Es un empollón y siempre saca las mejores notas.,He is a grind and always gets the best grades.,220
-"enrollment certificate, registration document",la matrícula,C1,5,noun,Education,Necesito la matrícula para solicitar la beca.,I need the enrollment certificate to apply for the scholarship.,221
+"grind, bookworm, swot",el empollón / el matado,C1,5,noun,Education,Es un empollón y siempre saca las mejores notas.,He is a grind and always gets the best grades.,220
+"enrollment certificate, registration document",la matrícula / la inscripción,C1,5,noun,Education,Necesito la matrícula para solicitar la beca.,I need the enrollment certificate to apply for the scholarship.,221
 "mnemonic, memory aid",la regla mnemotécnica,C1,5,noun,Education,Usa una regla mnemotécnica para memorizar las fechas.,He uses a mnemonic to memorize dates.,222
-"bulletin board, notice board",el tablón de anuncios,C1,5,noun,Education,Revisa el tablón de anuncios para ver si hay ofertas de trabajo nuevas.,Check the bulletin board to see if there are new job offers.,223
+"bulletin board, notice board",el tablón de anuncios / el tablero de anuncios,C1,5,noun,Education,Revisa el tablón de anuncios para ver si hay ofertas de trabajo nuevas.,Check the bulletin board to see if there are new job offers.,223
 "pedagogic, educational",pedagógico,C1,5,adjective,Education,El enfoque pedagógico del curso es muy práctico.,The pedagogic approach of the course is very practical.,224
 school-related,lectivo,C1,5,adjective,Education,El año lectivo comienza en septiembre.,The academic year begins in September.,225
 "illiterate person, illiterate",analfabeto,C1,5,noun,Education,El programa ayuda a los analfabetos de la región.,The program helps illiterate people in the region.,226
@@ -4281,7 +4281,7 @@ qualification,la cualificación,C1,5,noun,Academic Assessment,Esta oferta de emp
 "performance, efficiency, output",el rendimiento,C1,5,noun,Academic Assessment,El rendimiento del estudiante ha mejorado este semestre.,The student's performance has improved this semester.,243
 "average grade, average score, mean grade",el promedio,C1,5,noun,Academic Assessment,Su promedio en matemáticas es muy alto.,His average grade in mathematics is very high.,244
 "grading, assessing",la puntuación,C1,5,noun,Academic Assessment,La puntuación de los exámenes se realizó durante el fin de semana.,The grading of the exams was done over the weekend.,245
-"college entrance exam, university entrance exam, entrance test",la prueba de acceso a la universidad,C1,5,noun,Academic Assessment,Aprobó la prueba de acceso a la universidad.,He passed the college entrance exam.,246
+"college entrance exam, university entrance exam, entrance test",la prueba de acceso a la universidad / el examen de admisión,C1,5,noun,Academic Assessment,Aprobó la prueba de acceso a la universidad.,He passed the college entrance exam.,246
 "standardized test, standardized exam",la prueba estandarizada,C1,5,noun,Academic Assessment,La escuela aplicó una prueba estandarizada a todos los alumnos.,The school gave a standardized test to all the students.,247
 "mock exam, practice exam, trial test",el simulacro de examen,C1,5,noun,Academic Assessment,Realizamos un simulacro de examen para familiarizarnos con el formato.,We took a mock exam to get familiar with the format.,248
 "multiple-choice, MCQ, multiple-answer",de opción múltiple,C1,5,adjective,Academic Assessment,El examen incluía varias preguntas de opción múltiple.,The test included several multiple-choice questions.,249
@@ -4370,14 +4370,14 @@ negotiation,la negociación,C1,5,noun,The World of Work,La negociación entre lo
 "pay slip, payroll statement",la nómina,C1,5,noun,The World of Work,Recibí mi nómina por correo electrónico.,I received my pay slip by email.,332
 strike,el paro,C1,5,noun,The World of Work,El paro duró una semana en la fábrica.,,333
 "employers' organization, employers' association",la patronal,C1,5,noun,The World of Work,La patronal y los sindicatos negociaron el nuevo convenio.,The employers' organization and the unions negotiated the new agreement.,334
-"staff, workforce",la plantilla,C1,5,noun,The World of Work,La plantilla de la empresa creció este año.,The company's staff grew this year.,335
+"staff, workforce",la plantilla / el personal,C1,5,noun,The World of Work,La plantilla de la empresa creció este año.,The company's staff grew this year.,335
 "precarious work, job insecurity",la precariedad laboral,C1,5,noun,The World of Work,La precariedad laboral afecta a muchos jóvenes.,Precarious work affects many young people.,336
 "workforce restructuring, staff restructuring",la reestructuración de plantilla,C1,5,noun,The World of Work,La empresa anunció una reestructuración de plantilla.,The company announced a workforce restructuring.,337
 "subcontract, subcontracting",la subcontrata,C1,5,noun,The World of Work,La empresa firmó una subcontrata para la construcción.,The company signed a subcontract for construction.,338
 "substitution, replacement",la sustitución,C1,5,noun,The World of Work,Hubo una sustitución de jugadores en el segundo tiempo.,There was a substitution of players in the second half.,339
 "authority, command position, managerial role",el mando,C1,5,noun,The World of Work,Tiene un alto mando en la empresa.,He holds a high-level authority in the company.,340
 "managerial, executive",gerencial,C1,5,adjective,The World of Work,Tiene experiencia en puestos gerenciales.,He has experience in managerial positions.,341
-"to work, to have a job, to hustle",currar,C1,5,verb,The World of Work,Tengo que currar mañana temprano.,I have to work early tomorrow.,342
+"to work, to have a job, to hustle",currar / chambear,C1,5,verb,The World of Work,Tengo que currar mañana temprano.,I have to work early tomorrow.,342
 overtime,la horas extras,C1,5,noun,The World of Work,Ella recibe pago por horas extras.,She gets paid for overtime.,343
 "to formalize, to make official, to formalise",formalizar,C1,5,verb,The World of Work,Decidieron formalizar el acuerdo por escrito.,They decided to formalize the agreement in writing.,344
 "execution, implementation",la ejecución,C1,5,noun,The World of Work,La ejecución del proyecto tomó más tiempo del planeado.,The execution of the project took longer than planned.,345
@@ -4397,11 +4397,11 @@ supervise,supervisar,C1,5,verb,The World of Work,El jefe supervisa el trabajo de
 "to train, to teach",capacitar,C1,5,verb,The World of Work,La empresa capacitó a los nuevos empleados.,The company trained the new employees.,359
 promotion,ascenso,C1,5,noun,Working Conditions,Recibió un ascenso en la empresa después de cinco años.,He received a promotion at the company after five years.,360
 "family allowance, family benefit, child benefit",la ayuda familiar,C1,5,noun,Working Conditions,La ayuda familiar se concede a familias con bajos ingresos.,Family allowance is granted to low-income families.,361
-"sick leave, medical leave",la baja laboral,C1,5,noun,Working Conditions,Está de baja laboral por una lesión.,He is on sick leave due to an injury.,362
+"sick leave, medical leave",la baja laboral / la incapacidad,C1,5,noun,Working Conditions,Está de baja laboral por una lesión.,He is on sick leave due to an injury.,362
 paid leave,la baja remunerada,C1,5,noun,Working Conditions,Solicitó una baja remunerada por motivos familiares.,She requested paid leave for family reasons.,363
 maternity leave,baja por maternidad,C1,5,phrase,Working Conditions,Solicitó la baja por maternidad en marzo.,She requested maternity leave in March.,364
 "personal day, day off, personal leave day",el día de asuntos propios,C1,5,noun,Working Conditions,He solicitado un día de asuntos propios.,I have requested a personal day.,365
-"bonus, extra payment, extra salary payment",la paga extraordinaria,C1,5,noun,Working Conditions,Recibió una paga extraordinaria en Navidad.,He received a bonus at Christmas.,366
+"bonus, extra payment, extra salary payment",la paga extraordinaria / el aguinaldo,C1,5,noun,Working Conditions,Recibió una paga extraordinaria en Navidad.,He received a bonus at Christmas.,366
 loan,la prestación,C1,5,noun,Working Conditions,Solicitó una prestación para comprar su casa.,He applied for a loan to buy his house.,367
 "unemployment compensation, unemployment benefit",el subsidio de desempleo,C1,5,noun,Working Conditions,Solicitó el subsidio de desempleo tras perder su trabajo.,He applied for unemployment compensation after losing his job.,368
 "monthly income, monthly salary",la mensualidad,C1,5,noun,Working Conditions,Su mensualidad aumentó después del ascenso.,His monthly income increased after the promotion.,369
@@ -4411,7 +4411,7 @@ promote,promover,C1,5,verb,Working Conditions,Decidieron promoverlo a jefe de eq
 "dismissal, removal from office",la destitución,C1,5,noun,Working Conditions,La destitución del ministro fue inmediata.,The minister's dismissal was immediate.,373
 "final settlement, severance settlement",el finiquito,C1,5,noun,Working Conditions,El trabajador firmó el finiquito al salir de la empresa.,The worker signed the final settlement when leaving the company.,374
 resignation,la dimisión,C1,5,noun,Working Conditions,La dimisión del director sorprendió a todos.,The director's resignation surprised everyone.,375
-"absenteeism, non-attendance",absentismo,C1,5,noun,Working Conditions,El absentismo laboral ha aumentado en la empresa.,Absenteeism at work has increased in the company.,376
+"absenteeism, non-attendance",absentismo / ausentismo,C1,5,noun,Working Conditions,El absentismo laboral ha aumentado en la empresa.,Absenteeism at work has increased in the company.,376
 workplace harassment,el acoso laboral,C1,5,noun,Working Conditions,Denunció acoso laboral en su empresa.,He reported workplace harassment at his company.,377
 "internship contract, trainee contract, training contract",el contrato en practicas,C1,5,noun,Working Conditions,Firmó un contrato en prácticas tras terminar la universidad.,He signed an internship contract after finishing university.,378
 "probationary contract, trial contract",el contrato de prueba,C1,5,noun,Working Conditions,Le hicieron un contrato de prueba de tres meses.,He was given a three-month probationary contract.,379
@@ -4425,7 +4425,7 @@ night shift,el turno nocturno,C1,5,noun,Working Conditions,Trabaja en el turno n
 "telecommuting, remote work",el teletrabajo,C1,5,noun,Working Conditions,El teletrabajo permite a los empleados ahorrar tiempo en transporte.,Telecommuting allows employees to save time on commuting.,387
 "employment agency, recruitment agency",la agencia de colocación,C1,5,noun,Employment,Se inscribió en una agencia de colocación.,He registered with an employment agency.,388
 "job board, job listing service",la bolsa de empleo,C1,5,noun,Employment,Se inscribió en la bolsa de empleo de la universidad.,He registered on the university job board.,389
-part-time,el media jornada,C1,5,noun,Employment,Trabaja a media jornada en una tienda.,He works part-time in a store.,390
+part-time,el media jornada / el medio tiempo,C1,5,noun,Employment,Trabaja a media jornada en una tienda.,He works part-time in a store.,390
 selection test,la prueba de selección,C1,5,noun,Employment,La empresa realizó una prueba de selección para los nuevos empleados.,The company held a selection test for new employees.,391
 "manager, executive",el directivo,C1,5,noun,Employment,El directivo aprobó el nuevo plan de trabajo.,The manager approved the new work plan.,392
 "administrative, executive",ejecutivo,C1,5,adjective,Employment,El personal ejecutivo se encarga de las tareas administrativas.,The administrative staff handles administrative tasks.,393
@@ -4790,7 +4790,7 @@ swing,columpiar,C1,5,verb,Movement,Los niños se columpian en el parque.,The chi
 "to sway, to move about",menearse,C1,5,verb,Movement,El árbol se meneaba con el viento.,The tree swayed in the wind.,752
 "to writhe, to twist",retorcerse,C1,5,verb,Movement,Se retorcía de dolor en el suelo.,He writhed in pain on the floor.,753
 "to wander, to ramble",vagar,C1,5,verb,Movement,Vagó por las calles durante horas.,He wandered the streets for hours.,754
-"shoulder, hard shoulder",el arcén,C1,5,noun,Transportation,El coche tuvo una avería y se detuvo en el arcén.,The car had a breakdown and stopped on the shoulder.,755
+"shoulder, hard shoulder",el arcén / el acotamiento,C1,5,noun,Transportation,El coche tuvo una avería y se detuvo en el arcén.,The car had a breakdown and stopped on the shoulder.,755
 asphalt,el asfalto,C1,5,noun,Transportation,El asfalto de esta carretera es nuevo y muy liso.,The asphalt on this road is new and very smooth.,756
 "bodywork, car body",la carrocería,C1,5,noun,Transportation,La carrocería del coche nuevo tiene un diseño aerodinámico.,The new car's bodywork has an aerodynamic design.,757
 "life jacket, life vest",el chaleco salvavidas,C1,5,noun,Transportation,El niño tenía un chaleco salvavidas de color naranja brillante.,The child had a bright orange life vest.,758
@@ -4798,19 +4798,19 @@ asphalt,el asfalto,C1,5,noun,Transportation,El asfalto de esta carretera es nuev
 "dock, quay area",la dársena,C1,5,noun,Transportation,El barco se acercó a la dársena.,The ship approached the dock.,760
 "gas station, petrol station, service station",la estación de servicio,C1,5,noun,Transportation,Paró en una estación de servicio.,He stopped at a gas station.,761
 "expedition, exploratory trip, exploration mission",la expedición,C1,5,noun,Transportation,La expedición recorrió la selva amazónica.,The expedition traveled through the Amazon rainforest.,762
-"gear, gear position, gear setting",la marcha,C1,5,noun,Transportation,Cambia a segunda marcha.,Shift into second gear.,763
+"gear, gear position, gear setting",la marcha / la velocidad,C1,5,noun,Transportation,Cambia a segunda marcha.,Shift into second gear.,763
 "dock, pier",el muelle,C1,5,noun,Transportation,El barco atracó en el muelle principal del puerto.,The ship docked at the main pier of the port.,764
 "runway, landing strip, airstrip",la pista de aterrizaje,C1,5,noun,Transportation,El avión aterrizó en la pista de aterrizaje.,The plane landed on the runway.,765
 "repair, fixing",la reparación,C1,5,noun,Transportation,La reparación del coche costó mucho dinero.,The car repair cost a lot of money.,766
 "spare part, replacement part, spare component",el repuesto,C1,5,noun,Transportation,Necesitan un repuesto para el motor.,They need a spare part for the engine.,767
-"gasoline pump, fuel pump",el surtidor de combustible,C1,5,noun,Transportation,El surtidor de combustible número tres está fuera de servicio.,Gasoline pump number three is out of order.,768
+"gasoline pump, fuel pump",el surtidor de combustible / la bomba de gasolina,C1,5,noun,Transportation,El surtidor de combustible número tres está fuera de servicio.,Gasoline pump number three is out of order.,768
 vehicle,el vehículo,C1,5,noun,Transportation,El vehículo está estacionado frente a la casa.,The vehicle is parked in front of the house.,769
 start,arrancar,C1,5,verb,Transportation,Ella logró arrancar el coche a la primera.,,770
-"to register, to license",matricular,C1,5,verb,Transportation,Tengo que matricular mi coche nuevo.,,771
+"to register, to license",matricular / emplacar,C1,5,verb,Transportation,Tengo que matricular mi coche nuevo.,,771
 "to sink, to be shipwrecked, to founder",naufragar,C1,5,verb,Transportation,El barco naufragó durante la tormenta.,The ship sank during the storm.,772
 "to set course for, to head toward, to steer toward",poner rumbo a,C1,5,phrase,Transportation,El barco puso rumbo a la costa.,The ship set course for the coast.,773
 "to take a curve, to go around a bend, to negotiate a curve",tomar una curva,C1,5,phrase,Transportation,El coche tomó la curva a gran velocidad.,The car took the curve at high speed.,774
-"coach, bus",el autocar,C1,5,noun,Transportation,El autocar salió a las ocho de la mañana.,The coach left at eight in the morning.,775
+"coach, bus",el autocar / el autobús,C1,5,noun,Transportation,El autocar salió a las ocho de la mañana.,The coach left at eight in the morning.,775
 "light aircraft, small plane, light airplane",la avioneta,C1,5,noun,Transportation,La avioneta aterrizó en un campo cercano.,The light aircraft landed in a nearby field.,776
 "trolleybus, trolley bus, electric bus",el trolebus,C1,5,noun,Transportation,El trolebús circula por el centro de la ciudad.,The trolleybus runs through the city center.,777
 yacht,el yate,C1,5,noun,Transportation,El yate navegaba tranquilamente por la bahía.,The yacht sailed calmly through the bay.,778
@@ -5021,7 +5021,7 @@ clog,el zueco,C1,5,noun,Fashion,Llevaba un zueco cómodo para trabajar de pie.,H
 "bomber jacket, flight jacket",la campera,C1,5,noun,Fashion,Llevaba una campera negra sobre la camiseta.,He was wearing a black bomber jacket over his T-shirt.,983
 beret,la boina,C1,5,noun,Fashion,El artista llevaba una boina negra en su estudio.,The artist wore a black beret in his studio.,984
 tiara,la diadema,C1,5,noun,Fashion,La princesa llevaba una diadema de diamantes en la boda real.,The princess wore a diamond tiara at the royal wedding.,985
-"canvas shoe, sneaker",la playera,C1,5,noun,Fashion,Llevaba una playera blanca con vaqueros.,She wore a white canvas shoe with jeans.,986
+"canvas shoe, sneaker",la playera / el tenis,C1,5,noun,Fashion,Llevaba una playera blanca con vaqueros.,She wore a white canvas shoe with jeans.,986
 top hat,la chistera,C1,5,noun,Fashion,El mago sacó un conejo de la chistera.,The magician pulled a rabbit out of the top hat.,987
 bonnet,la capota,C1,5,noun,Fashion,La bebé llevaba una capota blanca.,The baby was wearing a white bonnet.,988
 suspenders,los tirantes,C1,5,noun,Fashion,Llevaba tirantes a rayas rojas y azules con su traje.,He wore red and blue striped suspenders with his suit.,989
@@ -5323,7 +5323,7 @@ organized crime,el crimen organizado,C1,5,noun,Social Issues,La policía desmant
 police brutality,la brutalidad policial,C1,5,noun,Social Issues,La marcha denunció la brutalidad policial.,The march denounced police brutality.,1285
 "nepotism, favoritism",el nepotismo,C1,5,noun,Social Issues,El escándalo reveló casos de nepotismo en la institución.,The scandal revealed cases of nepotism in the institution.,1286
 affordable housing,la vivienda asequible,C1,5,noun,Social Issues,La ciudad necesita más vivienda asequible.,The city needs more affordable housing.,1287
-eviction,el desahucio,C1,5,noun,Social Issues,El desahucio fue ordenado por un juez.,The eviction was ordered by a judge.,1288
+eviction,el desahucio / el desalojo,C1,5,noun,Social Issues,El desahucio fue ordenado por un juez.,The eviction was ordered by a judge.,1288
 gentrification,la gentrificación,C1,5,noun,Social Issues,La gentrificación elevó los alquileres del barrio.,Gentrification raised rents in the neighborhood.,1289
 "displaced person, refugee",el desplazado,C1,5,noun,Immigration,El desplazado recibió ayuda en el campamento.,The displaced person received help at the camp.,1290
 "multiculturality, multiculturalism",la multiculturalidad,C1,5,noun,Immigration,La multiculturalidad enriquece la vida de la ciudad.,Multiculturality enriches the life of the city.,1291
@@ -5361,7 +5361,7 @@ civil resistance,la resistencia civil,C1,5,noun,Human Rights and Activism,La res
 "demand, claim",la reivindicación,C1,5,noun,Human Rights and Activism,La principal reivindicación del grupo era un salario digno.,The group's main demand was a living wage.,1323
 social campaign,la campaña social,C1,5,noun,Human Rights and Activism,La campaña social busca reducir el desperdicio de alimentos.,The social campaign seeks to reduce food waste.,1324
 "to demand, to claim",reivindicar,C1,5,verb,Human Rights and Activism,Los trabajadores reivindicaron mejores condiciones laborales.,The workers demanded better working conditions.,1325
-"to raise awareness, to make aware",concienciar,C1,5,verb,Human Rights and Activism,La campaña busca concienciar sobre el cambio climático.,The campaign seeks to raise awareness about climate change.,1326
+"to raise awareness, to make aware",concienciar / concientizar,C1,5,verb,Human Rights and Activism,La campaña busca concienciar sobre el cambio climático.,The campaign seeks to raise awareness about climate change.,1326
 to empower,empoderar,C1,5,verb,Human Rights and Activism,El programa busca empoderar a las mujeres rurales.,The program seeks to empower rural women.,1327
 grassroots activism,el activismo de bases,C1,5,noun,Human Rights and Activism,El activismo de bases fortaleció la campaña en los barrios.,Grassroots activism strengthened the campaign in the neighborhoods.,1328
 "self-determination, autonomy",la autodeterminación,C1,5,noun,Human Rights and Activism,El pueblo defendió su derecho a la autodeterminación.,The people defended their right to self-determination.,1329
@@ -5460,7 +5460,7 @@ commensalism,el comensalismo,C1,5,noun,Wildlife and Conservation,El comensalismo
 predation,la depredación,C1,5,noun,Wildlife and Conservation,La depredación regula el tamaño de muchas poblaciones animales.,Predation regulates the size of many animal populations.,1422
 natural selection,la selección natural,C1,5,noun,Wildlife and Conservation,La selección natural favorece ciertos rasgos heredables.,Natural selection favors certain heritable traits.,1423
 the Red List,la Lista Roja,C1,5,noun,Wildlife and Conservation,La Lista Roja incluye muchas especies amenazadas.,The Red List includes many threatened species.,1424
-captive breeding,la cría en cautividad,C1,5,noun,Wildlife and Conservation,La cría en cautividad ayudó a salvar la especie.,Captive breeding helped save the species.,1425
+captive breeding,la cría en cautividad / la cría en cautiverio,C1,5,noun,Wildlife and Conservation,La cría en cautividad ayudó a salvar la especie.,Captive breeding helped save the species.,1425
 national park,el parque nacional,C1,5,noun,Wildlife and Conservation,El parque nacional protege bosques y especies amenazadas.,The national park protects forests and threatened species.,1426
 "natural reserve, nature reserve",la reserva natural,C1,5,noun,Wildlife and Conservation,La reserva natural protege varias especies amenazadas.,The natural reserve protects several threatened species.,1427
 natural heritage,el patrimonio natural,C1,5,noun,Wildlife and Conservation,El patrimonio natural de la región incluye bosques y humedales.,The region's natural heritage includes forests and wetlands.,1428
@@ -5483,7 +5483,7 @@ desertification,la desertificación,C1,5,noun,Wildlife and Conservation,La deser
 "calamity, disaster",la calamidad,C1,5,noun,Natural Disasters and Crises,La inundación fue una calamidad para el pueblo.,The flood was a calamity for the village.,1445
 early warning,la alerta temprana,C1,5,noun,Natural Disasters and Crises,La alerta temprana permitió evacuar la zona a tiempo.,The early warning allowed the area to be evacuated in time.,1446
 extreme weather event,el evento extremo,C1,5,noun,Natural Disasters and Crises,La ola de calor fue un evento extremo para la región.,The heat wave was an extreme weather event for the region.,1447
-"earthquake, temblor",el seísmo,C1,5,noun,Natural Disasters and Crises,El seísmo sacudió la ciudad a las tres de la mañana.,The earthquake shook the city at three in the morning.,1448
+"earthquake, temblor",el seísmo / el sismo,C1,5,noun,Natural Disasters and Crises,El seísmo sacudió la ciudad a las tres de la mañana.,The earthquake shook the city at three in the morning.,1448
 magnitude,la magnitud,C1,5,noun,Natural Disasters and Crises,El seísmo alcanzó una magnitud de 6.2.,The earthquake reached a magnitude of 6.2.,1449
 aftershock,la réplica,C1,5,noun,Natural Disasters and Crises,La réplica sorprendió a los vecinos de madrugada.,The aftershock surprised the neighbors at dawn.,1450
 epicenter,el epicentro,C1,5,noun,Natural Disasters and Crises,El epicentro del terremoto fue en el océano.,The epicenter of the earthquake was in the ocean.,1451
@@ -5496,7 +5496,7 @@ pyroclastic flow,el flujo piroclástico,C1,5,noun,Natural Disasters and Crises,E
 "flooding, rise in water level",la crecida,C1,5,noun,Natural Disasters and Crises,La crecida del río obligó a cerrar el puente.,The flooding of the river forced the bridge to close.,1458
 thawing,el deshielo,C1,5,noun,Natural Disasters and Crises,El deshielo del Ártico preocupa a los científicos.,The thawing of the Arctic worries scientists.,1459
 sandstorm,la tormenta de arena,C1,5,noun,Natural Disasters and Crises,La tormenta de arena redujo la visibilidad en la carretera.,The sandstorm reduced visibility on the road.,1460
-"landslide, mudslide",el corrimiento de tierras,C1,5,noun,Natural Disasters and Crises,El corrimiento de tierras bloqueó la carretera principal.,The landslide blocked the main road.,1461
+"landslide, mudslide",el corrimiento de tierras / el deslave,C1,5,noun,Natural Disasters and Crises,El corrimiento de tierras bloqueó la carretera principal.,The landslide blocked the main road.,1461
 search and rescue,búsqueda y rescate,C1,5,phrase,Natural Disasters and Crises,El equipo de búsqueda y rescate llegó al amanecer.,The search and rescue team arrived at dawn.,1462
 evacuation,la evacuación,C1,5,noun,Natural Disasters and Crises,La evacuación comenzó antes de la llegada del huracán.,The evacuation began before the hurricane arrived.,1463
 field hospital,el hospital de campaña,C1,5,noun,Natural Disasters and Crises,Instalaron un hospital de campaña junto al estadio.,They set up a field hospital next to the stadium.,1464
