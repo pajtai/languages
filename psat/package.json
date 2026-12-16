@@ -1,0 +1,9 @@
+{
+  "name": "psat-flashcards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flashcard quiz for PSAT vocabulary and word parts (prefixes, roots, suffixes)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,168 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f4f1ea;
+  color: #222;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+h1 { margin: 0 0 16px; font-size: 1.6rem; display: flex; align-items: center; gap: 10px; }
+
+.home { display: inline-flex; color: #888; border-radius: 6px; padding: 2px; }
+.home:hover { color: #333; background: #e6e0d4; }
+
+.settings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+fieldset {
+  flex: 1 1 240px;
+  border: 1px solid #d6d0c4;
+  border-radius: 8px;
+  background: #fff;
+  padding: 8px 12px 12px;
+  margin: 0;
+}
+
+legend { font-weight: 600; padding: 0 4px; }
+
+fieldset label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 14px 0 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+#fronts { flex-basis: 100%; }
+
+#levels { display: flex; flex-direction: column; }
+
+.count { color: #888; font-size: 0.85em; }
+
+#study { flex: 1 1 160px; }
+
+.status { color: #666; min-height: 1.4em; margin: 16px 0 8px; }
+
+.card {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  perspective: 1200px;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
+.card[aria-disabled="true"] { cursor: default; }
+.card:focus-visible { outline: 3px solid #6b2a8c; outline-offset: 4px; border-radius: 16px; }
+
+/* Both faces sit in the same grid cell, so the card is as tall as the longer face. */
+.card-inner {
+  display: grid;
+  position: relative;
+  width: 100%;
+  transition: transform 0.45s ease;
+  transform-style: preserve-3d;
+}
+
+.card.flipped .card-inner { transform: rotateY(180deg); }
+
+.face {
+  grid-area: 1 / 1;
+  position: relative;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 40px 28px 28px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  text-align: center;
+}
+
+.back { transform: rotateY(180deg); background: #fbf8fd; }
+
+.meta { position: absolute; top: 12px; left: 16px; font-size: 0.8rem; color: #999; }
+.label { position: absolute; top: 12px; right: 16px; font-size: 0.8rem; color: #999; }
+
+.prompt-word { font-size: 2.4rem; line-height: 1.25; color: #6b2a8c; }
+.prompt-text { font-size: 1.45rem; line-height: 1.4; max-width: 95%; }
+
+.fields { display: flex; flex-direction: column; gap: 10px; width: 100%; text-align: left; }
+.answer-word { font-size: 1.9rem; line-height: 1.2; color: #6b2a8c; text-align: center; margin-bottom: 4px; }
+.pos { font-size: 0.95rem; color: #888; font-style: italic; }
+
+.field { display: grid; grid-template-columns: 6.5em 1fr; gap: 10px; align-items: baseline; }
+.field-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: #999; text-align: right; }
+.field-value { font-size: 1.1rem; line-height: 1.4; }
+
+.example {
+  margin: 6px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #ece4f2;
+  width: 100%;
+  font-size: 1.02rem;
+  line-height: 1.45;
+  color: #555;
+  font-style: italic;
+}
+
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 16px; }
+
+.actions kbd { font: inherit; font-size: 0.75rem; opacity: 0.7; margin-left: 4px; }
+
+#reset, #prev, #repeat {
+  font: inherit;
+  font-size: 1.05rem;
+  padding: 10px 18px;
+  border: 1px solid #d6d0c4;
+  border-radius: 8px;
+  background: #fff;
+  color: #555;
+  cursor: pointer;
+}
+
+#reset:hover, #prev:hover:not(:disabled), #repeat:hover:not(:disabled) { background: #f8f5ee; }
+#reset:disabled, #prev:disabled, #repeat:disabled { color: #bbb; cursor: default; }
+
+#got, #next {
+  font: inherit;
+  font-size: 1.05rem;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #6b2a8c;
+  color: #fff;
+  cursor: pointer;
+}
+
+#got:disabled, #next:disabled { background: #ccc; cursor: default; }
+
+.hint { text-align: center; color: #888; font-size: 0.85rem; }
+
+@media (max-width: 480px) {
+  .prompt-word { font-size: 1.9rem; }
+  .answer-word { font-size: 1.6rem; }
+  .prompt-text { font-size: 1.2rem; }
+  .field { grid-template-columns: 1fr; gap: 2px; }
+  .field-label { text-align: left; }
+  .face { padding: 36px 18px 22px; }
+}

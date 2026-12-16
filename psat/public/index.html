@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PSAT Vocabulary Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1><a class="home" href="../" title="All flashcards" aria-label="All flashcards"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 11 12 3l9 8M5.5 9v11.5h5v-6h3v6h5V9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>PSAT Vocabulary Flashcards</h1>
+
+    <section class="settings">
+      <fieldset id="fronts">
+        <legend>Show on front</legend>
+        <label><input type="checkbox" autocomplete="off" value="word" checked> Word</label>
+        <label><input type="checkbox" autocomplete="off" value="definition" checked> Definition</label>
+        <label><input type="checkbox" autocomplete="off" value="synonym"> Synonym</label>
+        <label><input type="checkbox" autocomplete="off" value="antonym"> Antonym</label>
+        <label><input type="checkbox" autocomplete="off" value="parts" checked> Word parts</label>
+      </fieldset>
+      <fieldset id="levels">
+        <legend>Levels</legend>
+      </fieldset>
+      <fieldset id="study">
+        <legend>Study</legend>
+        <label><input type="checkbox" autocomplete="off" id="srs-mode" checked> Spaced repetition</label>
+      </fieldset>
+    </section>
+
+    <p id="status" class="status">Loading words…</p>
+
+    <div id="card" class="card" role="button" tabindex="0" aria-live="polite" aria-disabled="true">
+      <div class="card-inner">
+        <div class="face front"></div>
+        <div class="face back"></div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="reset" type="button" class="secondary" disabled>Reset progress</button>
+      <button id="prev" type="button" class="secondary" disabled hidden>← Previous card</button>
+      <button id="got" type="button" disabled>Got it <kbd>1</kbd></button>
+      <button id="repeat" type="button" class="secondary" disabled>Repeat <kbd>2</kbd></button>
+      <button id="next" type="button" disabled hidden>Next card →</button>
+    </div>
+    <p class="hint" id="hint-srs">Click the card (or press Space) to flip. Press 1 for Got it or 2 for Repeat: Repeat brings the card back after 5 cards, and each Got it doubles the gap.</p>
+    <p class="hint" id="hint-round" hidden>Click the card (or press Space) to flip. Press ← for the previous card and → or Enter for the next.</p>
+    <p class="hint">The front shows one of the checked sides; the back shows the rest and a sample sentence. A word with no good synonym or antonym is only asked by its other sides. <b>Word parts</b> adds prefix, root and suffix cards.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
