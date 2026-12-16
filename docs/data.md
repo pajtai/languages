@@ -15,7 +15,7 @@ A CSV can be edited or re-exported (for example from Google Sheets) as long as t
 
 - **Mandarin:** `English, Pinyin, Traditional, Level, Level Order, Word Type, List #`. Alternate forms are separated by ` / ` (`你 / 妳`), and optional characters are in parentheses (`小孩(子)`). Speech reads the first form with the optional characters included.
 - **French:** `English, French, Level, Level Order, Word Type, Topic, Example, List #`. Nouns include an article, with (m)/(f) where the article does not show the gender. Pairs are written `beau / belle`. Speech skips text in parentheses and reads both forms of a pair.
-- **Spanish:** `English, Spanish, Level, Level Order, Word Type, Topic, Example, Example (English), List #`. Nouns include their article. Alternatives in fixed phrases are written `cubrir una vacante / puesto`. Where the source word is used mainly in Spain, the Mexican word follows it on the same card: `enfadado / enojado`, `el coche / el carro`, `la nevera / el refrigerador`. Speech reads both.
+- **Spanish:** `English, Spanish, Level, Level Order, Word Type, Topic, Example, Example (English), List #`. Nouns include their article. Alternatives in fixed phrases are written `cubrir una vacante / puesto`. Where the source word is used mainly in Spain, the Mexican word follows it on the same card, each marked with its country: `enfadado (ES) / enojado (MX)`, `el coche (ES) / el carro (MX)`. Speech reads both words and skips the markers.
 - **Hungarian:** `English, Hungarian, Category, Category Order, Topic, Word Type, List #`. `Category` is the themed list (`Numbers, Seasons, Days, Months`) and `Topic` the section within it (`Seasons`). Verbs are in the infinitive (`enni` "to eat").
 
 ## Word ids and saved progress
