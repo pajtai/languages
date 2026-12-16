@@ -26,7 +26,8 @@ psat/
   server.js               serves public/ plus both CSVs
   psat-words.csv          vocabulary (see data.md)
   psat-word-parts.csv     prefixes, roots and suffixes
-  public/                 index.html, app.js, style.css
+  public/                 index.html, app.js, style.css, plus the offline files:
+                          sw.js, manifest.json and three icon PNGs
 ```
 
 - **No audio** and no pronunciation guide: no Auto-play box, no 🔊 buttons, no S key.
@@ -34,6 +35,18 @@ psat/
 - Not every word has a good synonym or antonym. A word is only shown on sides it has, so with only Synonym checked, words without a synonym leave the deck. The status line counts the cards in play. If no card matches, the card says so.
 - The levels are Foundational, Intermediate and Advanced. Each level checkbox shows its number of words and word parts.
 - The card grows to fit the back side: the two faces share one grid cell instead of being absolutely positioned in a fixed-height card.
+- **Works offline** and can be installed to a phone's home screen (see below). The footer explains how and shows the version.
+
+### Offline use (PSAT only)
+
+The PSAT app is a small PWA. `sw.js` is a service worker that saves the page, script, styles, icons and both CSVs (about 190 KB) on the first visit and serves them **cache first**, so the saved copy is used even when online. Progress was already in `localStorage` and needs no network.
+
+- **Version.** `sw.js` contains `const VERSION = '__VERSION__'`. It is stamped when served: the deploy workflow uses the date and short hash of the last commit that touched `psat/` (for example `2026.12.16-857c19b`), and `server.js` uses `dev-` plus a hash of the served files. Nobody bumps it by hand.
+- **Updates.** A new version makes the browser install the worker again. It downloads every file into a new `psat-<version>` cache, bypassing the HTTP cache, deletes the old cache and takes over. The page then reloads itself once; settings and progress come back from `localStorage`. The browser checks for a new `sw.js` each time the app is opened online, so phones pick up a deploy the next time they open it.
+- **Footer.** The page asks the active worker for its version and shows `Version … · saved for offline use`. Compare it with the deploy log (**Stamp PSAT offline version** step) to check a phone has the new version.
+- **Installing.** iPhone: Safari → Share → Add to Home Screen. Android: Chrome menu → Add to Home screen / Install app. On iPhone this matters for progress: Safari can clear a site's storage after 7 days without a visit, home screen apps are exempt. On Android the app also calls `navigator.storage.persist()`.
+- In standalone (home screen) mode the house icon is hidden, since the landing page is not saved offline.
+- **Testing locally.** `npm start` in `psat/`, open http://localhost:3004, then stop the server and reload: the cards still load. `server.js` hashes the files on every request for `sw.js`, so after an edit a reload installs a new `dev-` version and the page reloads itself onto it.
 
 ## Settings checkboxes
 

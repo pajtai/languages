@@ -4,6 +4,8 @@
 
 The workflow copies each app's `public/` folder and CSV (two CSVs for PSAT) into `_site/<app>/` and the landing page `index.html` into `_site/`, then uploads and deploys `_site`. The site has the landing page at the root and the apps at `/mandarin/`, `/french/`, `/spanish/`, `/hungarian/` and `/psat/`.
 
+The checkout uses full history (`fetch-depth: 0`) so the **Stamp PSAT offline version** step can find the last commit that changed `psat/` and write its date and hash into `_site/psat/sw.js`. The PSAT app's service worker only downloads new files when that version changes (see [apps.md](apps.md#offline-use-psat-only)).
+
 In the repo settings, Pages must be set to **Source: GitHub Actions**.
 
 ## If a deploy fails
