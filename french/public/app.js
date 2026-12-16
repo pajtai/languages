@@ -591,7 +591,7 @@
       }
     });
     document.addEventListener('keydown', (e) => {
-      if (e.target.tagName === 'INPUT' || guide.open) return;
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'SUMMARY' || guide.open) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === ' ') { e.preventDefault(); flip(); }
       else if (e.key === 's' || e.key === 'S') { e.preventDefault(); speak(current); }
@@ -635,5 +635,41 @@
   }
   window.addEventListener('pageshow', restoreCheckboxes);
 
+  // Offline use (see sw.js). The footer shows the version of the saved copy the page runs on,
+  // so after an update you can check that the new one is installed.
+  function showVersion(text) {
+    document.getElementById('version').textContent = text;
+  }
+
+  function askVersion(worker) {
+    const channel = new MessageChannel();
+    channel.port1.onmessage = (e) => showVersion(`Version ${e.data} · saved for offline use`);
+    worker.postMessage('version', [channel.port2]);
+  }
+
+  function setupOffline() {
+    if (!('serviceWorker' in navigator)) {
+      showVersion('Version: this browser cannot save the app for offline use');
+      return;
+    }
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloading = false;
+    if (hadController) askVersion(navigator.serviceWorker.controller);
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      // A new version took over: reload so the page runs the files it just saved.
+      // Settings and progress are in localStorage, so the same card comes back.
+      if (hadController) {
+        if (!reloading) { reloading = true; location.reload(); }
+      } else {
+        askVersion(navigator.serviceWorker.controller);
+      }
+    });
+    navigator.serviceWorker.register('sw.js')
+      .catch(() => showVersion('Version: could not save the app for offline use'));
+    // Asks the browser not to clear saved data when space runs low (Android/Chrome; ignored elsewhere).
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+  }
+
   init();
+  setupOffline();
 })();

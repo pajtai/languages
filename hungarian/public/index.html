@@ -4,6 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hungarian Flashcards</title>
+  <meta name="theme-color" content="#9a3412">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Hungarian">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -51,6 +56,14 @@
     <p class="hint" id="hint-round" hidden>Click the card (or press Space) to flip. Press ← for the previous card and → or Enter for the next. Press S or 🔊 to hear the Hungarian.</p>
     <p class="hint">Answers include the word type. Verbs are given in the infinitive (<i>enni</i> "to eat"). Not sure how a word sounds? Read the <button type="button" id="guide-link" class="link">Hungarian pronunciation guide</button>.</p>
   </main>
+  <footer>
+    <details class="offline">
+      <summary>Use offline</summary>
+      <p>Open this page once while online, then add it to your home screen. iPhone: Safari → Share → <b>Add to Home Screen</b>. Android: Chrome → ⋮ menu → <b>Add to Home screen</b> (or <b>Install app</b>). Open it from the home screen icon; the cards and your progress are kept on this device and work without a connection. On iPhone, use the home screen app rather than Safari, since Safari can clear a site's saved progress after a week without a visit.</p>
+      <p>Audio uses your device's own voices. iPhone voices are already on the phone. On Android, make sure the Hungarian voice is downloaded so it works offline: Settings → Accessibility → <b>Text-to-speech output</b> → engine settings → <b>Install voice data</b>.</p>
+    </details>
+    <p id="version">Version: not saved for offline use yet</p>
+  </footer>
 
   <dialog id="pron-guide" class="guide" aria-labelledby="guide-title">
     <div class="guide-head">

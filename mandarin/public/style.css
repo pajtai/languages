@@ -229,3 +229,22 @@ fieldset label {
 }
 
 .say:hover { background: #f4f1ea; }
+
+footer {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px 16px 32px;
+  border-top: 1px solid #d6d0c4;
+  color: #888;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+footer p { margin: 0 0 8px; }
+.offline summary { font-weight: 600; cursor: pointer; margin-bottom: 8px; width: fit-content; }
+.offline summary:hover { color: #555; }
+#version { font-variant-numeric: tabular-nums; }
+
+/* Opened from the home screen: the landing page is not part of the offline app. */
+@media (display-mode: standalone) {
+  .home { display: none; }
+}
