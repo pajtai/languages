@@ -35,7 +35,7 @@ psat/
 - Not every word has a good synonym or antonym. A word is only shown on sides it has, so with only Synonym checked, words without a synonym leave the deck. The status line counts the cards in play. If no card matches, the card says so.
 - The levels are Foundational, Intermediate and Advanced. Each level checkbox shows its number of words and word parts.
 - The card grows to fit the back side: the two faces share one grid cell instead of being absolutely positioned in a fixed-height card.
-- **Works offline** and can be installed to a phone's home screen (see below). The footer explains how and shows the version.
+- **Works offline** and can be installed to a phone's home screen (see below). The footer has a collapsed **Use offline** note (tap to open) and always shows the version.
 
 ### Offline use (PSAT only)
 

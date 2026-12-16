@@ -531,7 +531,7 @@
       }
     });
     document.addEventListener('keydown', (e) => {
-      if (e.target.tagName === 'INPUT') return;
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'SUMMARY') return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === ' ') { e.preventDefault(); flip(); }
       else if (useSrs()) {
