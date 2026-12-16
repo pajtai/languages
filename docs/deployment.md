@@ -2,7 +2,7 @@
 
 `.github/workflows/pages.yml` deploys to GitHub Pages on every push to `main`. It can also be started by hand from the Actions tab (**Run workflow**).
 
-The workflow copies each app's `public/` folder and CSV into `_site/<language>/` and the landing page `index.html` into `_site/`, then uploads and deploys `_site`. The site has the landing page at the root and the apps at `/mandarin/`, `/french/`, `/spanish/` and `/hungarian/`.
+The workflow copies each app's `public/` folder and CSV (two CSVs for PSAT) into `_site/<app>/` and the landing page `index.html` into `_site/`, then uploads and deploys `_site`. The site has the landing page at the root and the apps at `/mandarin/`, `/french/`, `/spanish/`, `/hungarian/` and `/psat/`.
 
 In the repo settings, Pages must be set to **Source: GitHub Actions**.
 

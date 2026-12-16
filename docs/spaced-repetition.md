@@ -28,29 +28,29 @@ Due words always come before new words, so if you answer Got it to the first 20 
 
 **The clock:** each language has one card counter for all its levels. Words in unselected levels keep falling due. When their level is selected again, they are shown first, most overdue first. A word's next gap is based on its scheduled gap, not on how long it actually waited.
 
-**Reset progress** forgets the selected levels' words, so they come back as new words. Other levels keep their schedule.
+**Reset progress** forgets the selected levels' words, so they come back as new words. Other levels keep their schedule. In the PSAT app it forgets the cards in play, which also depends on the **Show on front** boxes.
 
-**Tuning:** `MIN_GAP` (5) and `NEW_GAP` (20) are in the spaced-repetition section of each app's `public/app.js`, and the doubling is in `grade()`. Change all four apps together.
+**Tuning:** `MIN_GAP` (5) and `NEW_GAP` (20) are in the spaced-repetition section of each app's `public/app.js`, and the doubling is in `grade()`. Change all five apps together.
 
 ## One pass
 
 With the checkbox unchecked, the app works as it did before spaced repetition. The selected levels are shuffled and each word is shown once before the deck is reshuffled. **← Previous card** and **Next card →** (keys ← and → / Enter) move through the round.
 
-Each level (or list) combination keeps its own round, so switching levels and back resumes it. **Reset progress** starts a new shuffled round for the selected levels.
+Each level (or list) combination keeps its own round, so switching levels and back resumes it. In the PSAT app the **Show on front** boxes also decide which cards are in the deck, so the round is kept per combination of levels and front sides. **Reset progress** starts a new shuffled round for the selected levels.
 
 ## Saved progress
 
-Everything is in `localStorage`, one set of keys per app. The prefixes are `tocfl-flashcards`, `french-cefr-flashcards`, `spanish-cefr-flashcards` and `hungarian-flashcards`.
+Everything is in `localStorage`, one set of keys per app. The prefixes are `tocfl-flashcards`, `french-cefr-flashcards`, `spanish-cefr-flashcards`, `hungarian-flashcards` and `psat-flashcards`.
 
 | Key | Contents |
 |---|---|
-| `<prefix>-settings` | `languages`, `levels` (`lists` for Hungarian), `autoplay`, `srs` (the mode checkbox; missing means on) |
+| `<prefix>-settings` | `languages`, `levels` (`lists` for Hungarian), `autoplay`, `srs` (the mode checkbox; missing means on). PSAT: `fronts`, `levels`, `srs` |
 | `<prefix>-srs` | `count` (cards graded, the clock), `cards` (`{ key: [due, gap] }` for every word graded at least once), `current` and `prompt` (the card on screen and its front side) |
 | `<prefix>-progress` | One-pass rounds by level combination: `size`, `remaining` ids, `current`, `prompt`, and `history` for Previous |
 
 The modes keep separate progress, so switching modes resumes the other mode where it was.
 
-**Size:** each graded word takes about 20 bytes, so Spanish's 5,974 words take about 130 KB once all are seen. Browsers allow about 5 MB per site. On GitHub Pages all four apps share one site (`pajtai.github.io`).
+**Size:** each graded word takes about 20 bytes, so Spanish's 5,974 words take about 130 KB once all are seen. Browsers allow about 5 MB per site. On GitHub Pages all five apps share one site (`pajtai.github.io`).
 
 **Limitations:**
 
