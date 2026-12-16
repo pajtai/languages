@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # Full history, so the PSAT version can come from the last commit that changed psat/.
+          # Full history, so each app's version can come from the last commit that changed its folder.
           fetch-depth: 0
 
       # Each app is static: its public/ files plus its word list CSV.
@@ -44,14 +44,16 @@ jobs:
           cp -R psat/public/. _site/psat/
           cp psat/psat-words.csv psat/psat-word-parts.csv _site/psat/
 
-      # The PSAT app works offline: its service worker keeps the files until its version changes.
-      # The version is the date and hash of the last commit that touched psat/, shown in the app's footer.
-      - name: Stamp PSAT offline version
+      # Each app works offline: its service worker keeps the files until its version changes.
+      # The version is the date and hash of the last commit that touched the app's folder, shown in its footer.
+      - name: Stamp offline versions
         run: |
-          VERSION=$(git log -1 --date=format:%Y.%m.%d --format=%cd-%h -- psat)
-          sed -i "s/__VERSION__/$VERSION/" _site/psat/sw.js
-          grep -q "const VERSION = '$VERSION'" _site/psat/sw.js
-          echo "PSAT version $VERSION"
+          for app in mandarin french spanish hungarian psat; do
+            VERSION=$(git log -1 --date=format:%Y.%m.%d --format=%cd-%h -- "$app")
+            sed -i "s/__VERSION__/$VERSION/" "_site/$app/sw.js"
+            grep -q "const VERSION = '$VERSION'" "_site/$app/sw.js"
+            echo "$app version $VERSION"
+          done
 
       - uses: actions/configure-pages@v5
 
