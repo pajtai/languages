@@ -438,6 +438,7 @@
       const label = document.createElement('label');
       const input = document.createElement('input');
       input.type = 'checkbox';
+      input.autocomplete = 'off';
       input.value = level;
       input.checked = settings.levels.includes(level);
       label.append(input, ` ${level} `, el('count', `(${count})`));
@@ -569,6 +570,29 @@
     loadSrs();
     applyMode();
   }
+
+  // A mobile browser that reloads a tab after it was in the background can
+  // restore checkbox states by position once the page has loaded. The level
+  // checkboxes are added by script, so the positions shift and, for example,
+  // Auto-play can come back checked. The saved settings are the truth.
+  function restoreCheckboxes() {
+    const s = loadSettings();
+    autoplayEl.checked = !!s.autoplay;
+    let languagesChanged = false;
+    for (const input of languagesEl.querySelectorAll('input')) {
+      const on = s.languages.includes(input.value);
+      if (input.checked !== on) { input.checked = on; languagesChanged = true; }
+    }
+    const srs = s.srs !== false;
+    if (srsEl.checked !== srs) {
+      srsEl.checked = srs;
+      if (words.length) applyMode();
+    } else if (languagesChanged && current) {
+      renderCard(pickPrompt());
+      saveState();
+    }
+  }
+  window.addEventListener('pageshow', restoreCheckboxes);
 
   init();
 })();

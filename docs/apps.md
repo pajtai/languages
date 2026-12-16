@@ -17,6 +17,10 @@ The four apps are near-copies of each other. They differ in field names, renderi
 
 The Hungarian app uses themed lists (`listsEl`, `w.list`) where the others use levels (`levelsEl`, `w.level`), and it has a **Select all lists** link.
 
+## Settings checkboxes
+
+Settings are saved in `localStorage` and applied on load. Browsers also restore checkbox states by position when a page comes back from history or after a mobile browser reloaded a background tab. The level checkboxes are created by script, so the positions do not line up and a level's state could land on **Auto-play** or **Spaced repetition**. All checkboxes therefore have `autocomplete="off"`. As a fallback, a `pageshow` handler (`restoreCheckboxes` in `app.js`) puts the saved settings back.
+
 ## Ports
 
 | App | Port |
